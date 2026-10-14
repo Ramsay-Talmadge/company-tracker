@@ -1,0 +1,367 @@
+[
+  {
+    "id": "x-bow",
+    "name": "X-Bow",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: X-Bow Systems.",
+    "website": "https://www.xbowsystems.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.xbowsystems.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Albuquerque",
+        "region": "NM",
+        "country": "United States"
+      },
+      "source": "https://www.xbowsystems.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Corporate Headquarters – New Mexico\", with sites in Socorro, NM; Rancho Cordova, CA; Luling, TX; Salt Lake City, UT."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.xbowsystems.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://xbowsystems.applicantpro.com/jobs/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.xbowsystems.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "anduril",
+    "name": "Anduril",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Anduril Industries.",
+    "website": "https://www.anduril.com/",
+    "summary": {
+      "value": "Defense technology company. Own description: \"Transforming U.S. Defense Capabilities with Advanced Technology.\"",
+      "source": "https://www.anduril.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Costa Mesa",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/andurilindustries",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from where most roles are listed; headquarters not stated on the pages opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/andurilindustries",
+      "asOf": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/andurilindustries",
+      "asOf": "2026-10-08",
+      "note": "No open role lists a New York location."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "andurilindustries",
+      "url": "https://job-boards.greenhouse.io/andurilindustries",
+      "checkedOn": "2026-10-08"
+    }
+  },
+  {
+    "id": "hermeus",
+    "name": "Hermeus",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.hermeus.com/",
+    "summary": {
+      "value": "Hypersonic aircraft; site tagline \"Fast Planes, Fast.\"",
+      "source": "https://www.hermeus.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.hermeus.com/",
+      "asOf": "2026-10-08",
+      "note": "The site's locations list names Los Angeles, CA as \"Hermeus Headquarters\"; the job board also lists Atlanta, GA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.hermeus.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "hermeus",
+      "url": "https://jobs.lever.co/hermeus",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/hermeus",
+      "asOf": "2026-10-08",
+      "note": "None of the 83 open roles is in New York."
+    }
+  },
+  {
+    "id": "firehawk",
+    "name": "Firehawk",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Firehawk Aerospace; its site is now firehawkdefense.com.",
+    "website": "https://firehawkdefense.com/",
+    "summary": {
+      "value": "\"Scalable solid rocket motors and additive propulsion systems that secure the U.S. supply chain.\"",
+      "source": "https://firehawkdefense.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Addison",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.signalhire.com/companies/firehawk-aerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.signalhire.com/companies/firehawk-aerospace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://firehawkdefense.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://firehawkdefense.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "castelion",
+    "name": "Castelion",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.castelion.com/",
+    "summary": {
+      "value": "Builds long-range strike weapons for the U.S. Department of Defense.",
+      "source": "https://www.castelion.com/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from the company's own timeline page."
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.castelion.com/",
+      "asOf": "2026-10-08",
+      "note": "The site reports a move into a new 90,000 sq ft headquarters in Torrance, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.castelion.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.castelion.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.castelion.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "mach",
+    "name": "Mach",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Mach Industries.",
+    "website": "https://machindustries.com/",
+    "summary": {
+      "value": null,
+      "source": "https://machindustries.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Huntington Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/machindustries",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Huntington Beach, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/machindustries",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "machindustries",
+      "url": "https://job-boards.greenhouse.io/machindustries",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/machindustries",
+      "asOf": "2026-10-08",
+      "note": "None of the 149 open roles is in New York."
+    }
+  },
+  {
+    "id": "hypersonica",
+    "name": "Hypersonica",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.hypersonica.com/",
+    "summary": {
+      "value": "\"Anglo-German defence and aerospace company developing next-generation hypersonic systems.\"",
+      "source": "https://www.hypersonica.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Germany"
+      },
+      "source": "https://www.hypersonica.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Describes itself as Anglo-German (Hypersonica GmbH); city not stated on the page read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.hypersonica.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "bravo-ordnance",
+    "name": "Bravo Ordnance",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://warhead.co/",
+    "summary": {
+      "value": null,
+      "source": "https://warhead.co/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site was not read. Search results describe a maker of custom warheads and explosives."
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/bravo-ordnance",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; Cedar Creek, TX is also reported."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/bravo-ordnance",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/bravo/jobs",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://warhead.co/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  }
+]

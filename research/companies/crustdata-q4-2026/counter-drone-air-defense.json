@@ -1,0 +1,638 @@
+[
+  {
+    "id": "epirus",
+    "name": "Epirus",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.epirusinc.com/",
+    "summary": {
+      "value": "Makes Leonidas, a high-power microwave system for defeating drone swarms.",
+      "source": "https://www.epirusinc.com/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from the site title."
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.epirusinc.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site reports opening its corporate headquarters in Torrance, California."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.epirusinc.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "epirus",
+      "url": "https://job-boards.greenhouse.io/epirus",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/epirus",
+      "asOf": "2026-10-08",
+      "note": "None of the 42 open roles is in New York."
+    }
+  },
+  {
+    "id": "d-fend",
+    "name": "D-Fend",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: D-Fend Solutions. A search result reports Motorola Solutions agreed to acquire it in June 2026.",
+    "website": "https://d-fendsolutions.com/",
+    "summary": {
+      "value": "Counter-drone takeover technology for controlling rogue drones safely.",
+      "source": "https://d-fendsolutions.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Ra'anana",
+        "country": "Israel"
+      },
+      "source": "https://www.highperformr.ai/company/d-fend-solutions",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.highperformr.ai/company/d-fend-solutions",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result reports an office in McLean, Virginia; not confirmed on the company pages read."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://d-fendsolutions.com/about-us/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://d-fendsolutions.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "regulus",
+    "name": "Regulus",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Also known as Regulus Cyber.",
+    "website": "https://regulus.com/",
+    "summary": {
+      "value": "Counter-drone systems: \"detect, track, identify, and neutralize. From soft-kill GNSS spoofing to kinetic interception.\"",
+      "source": "https://regulus.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Haifa",
+        "country": "Israel"
+      },
+      "source": "https://regulus.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://regulus.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site gives only its Haifa headquarters."
+    }
+  },
+  {
+    "id": "hidden-level",
+    "name": "Hidden Level",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Hidden Level, Inc.",
+    "website": "https://www.hiddenlevel.com/",
+    "summary": {
+      "value": "Builds RF sensing technology for drone detection and airspace awareness: \"advanced RF sensing technology that protects military troops, critical infrastructure, and urban communities worldwide.\"",
+      "source": "https://www.hiddenlevel.com/careers",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Syracuse",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.hiddenlevel.com/about",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site says \"Corporate HQ established at Geddes St.\" without naming the city; Syracuse comes from a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.hiddenlevel.com/about",
+      "asOf": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.hiddenlevel.com/about",
+      "asOf": "2026-10-08",
+      "note": "Headquarters is in Syracuse, upstate New York, about 250 miles from New York City. No New York City area office or role found."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.hiddenlevel.com/careers",
+      "checkedOn": "2026-10-08"
+    }
+  },
+  {
+    "id": "fortem",
+    "name": "Fortem",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Fortem Technologies.",
+    "website": "https://fortemtech.com/",
+    "summary": {
+      "value": "Airspace awareness and counter-drone defense.",
+      "source": "https://fortemtech.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Lindon",
+        "region": "UT",
+        "country": "United States"
+      },
+      "source": "https://fortemtech.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquartered in Lindon, Utah.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://fortemtech.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/fortem-technologies.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://fortemtech.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "allen-control",
+    "name": "Allen Control",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Allen Control Systems.",
+    "website": "https://www.allencontrolsystems.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.allencontrolsystems.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.allencontrolsystems.com/",
+      "asOf": "2026-10-08",
+      "note": "Addresses on the site: Austin, TX and Alexandria, VA. The site also reports an engineering office in Silicon Valley."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.allencontrolsystems.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "allen-control-systems",
+      "url": "https://jobs.ashbyhq.com/allen-control-systems",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/allen-control-systems",
+      "asOf": "2026-10-08",
+      "note": "None of the 41 open roles is in New York."
+    }
+  },
+  {
+    "id": "sensorz",
+    "name": "Sensorz",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.sensorz.io/",
+    "summary": {
+      "value": "Wireless network defense; its product is SWORD (\"Defend your wireless network\").",
+      "source": "https://www.sensorz.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Israel"
+      },
+      "source": "https://calcalistech.com/tags/Sensorz",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from Israeli press coverage in search results; not stated on the page read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://calcalistech.com/tags/Sensorz",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "origin-robotics",
+    "name": "Origin Robotics",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://origin-robotics.com/",
+    "summary": {
+      "value": null,
+      "source": "https://origin-robotics.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site did not answer."
+    },
+    "hq": {
+      "value": {
+        "city": "Riga",
+        "country": "Latvia"
+      },
+      "source": "https://liaa.business.gov.lv/en/news/estonia-latvia-and-belgium-take-delivery-blaze-interceptor-drones-origin-robotics",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://liaa.business.gov.lv/en/news/estonia-latvia-and-belgium-take-delivery-blaze-interceptor-drones-origin-robotics",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "zeromark",
+    "name": "ZeroMark",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.zeromark.com/",
+    "summary": {
+      "value": "\"AI Targeting Layer for Intelligent Defense.\"",
+      "source": "https://www.zeromark.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.zeromark.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists its headquarters as New York City, New York."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.zeromark.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "Zeromark",
+      "url": "https://jobs.ashbyhq.com/Zeromark",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.zeromark.com/",
+      "asOf": "2026-10-08",
+      "note": "Headquartered in New York City; 7 of 10 open roles are in New York, NY."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$7M",
+        "date": "2024-05"
+      },
+      "source": "https://www.startuphub.ai/startups/zeromark",
+      "asOf": "2026-10-08",
+      "note": "A search result reports a later Series A in November 2025 with the amount undisclosed; that was not confirmed on a page opened."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.startuphub.ai/startups/zeromark",
+      "asOf": "2026-10-08",
+      "note": "\"Approximately 15 people on record\"; likely an undercount given 10 open roles."
+    }
+  },
+  {
+    "id": "frankenburg",
+    "name": "Frankenburg",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: Frankenburg Technologies.",
+    "website": "https://frankenburg.tech/",
+    "summary": {
+      "value": "Guided missile systems.",
+      "source": "https://frankenburg.tech/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Tallinn",
+        "country": "Estonia"
+      },
+      "source": "https://frankenburg.tech/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquartered in Tallinn, Estonia\"; operates in the United Kingdom, Latvia and elsewhere in Europe."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://frankenburg.tech/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists European locations only."
+    }
+  },
+  {
+    "id": "cambridge-aero",
+    "name": "Cambridge Aerospace",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "mapName": "Cambridge Aero",
+    "website": "https://www.cambridgeaerospace.com/",
+    "summary": {
+      "value": "Interceptor systems; mission \"to eliminate the risk of existential war in Europe.\"",
+      "source": "https://www.cambridgeaerospace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.startuphub.ai/startups/cambridge-aerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.startuphub.ai/startups/cambridge-aerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "aurelius",
+    "name": "Aurelius",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Aurelius Systems.",
+    "website": "https://www.aureliussystems.com/",
+    "summary": {
+      "value": "\"Builds AI-powered directed energy laser defense platforms protecting troops, bases, and infrastructure from UAS drone threats.\"",
+      "source": "https://www.aureliussystems.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/aureliussystems",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where roles are listed in San Francisco."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/aureliussystems",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "aureliussystems",
+      "url": "https://jobs.ashbyhq.com/aureliussystems",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/aureliussystems",
+      "asOf": "2026-10-08",
+      "note": "None of the 11 open roles is in New York."
+    }
+  },
+  {
+    "id": "perseus-defense",
+    "name": "Perseus Defense",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.perseusdefense.com/",
+    "summary": {
+      "value": "\"Low Cost Missiles Built for Drone Warfare.\"",
+      "source": "https://www.perseusdefense.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.ycombinator.com/companies/perseus-defense/jobs",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Sources disagree (Buda, TX or San Francisco); jobs are posted in Austin, TX. None of the pages was opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.ycombinator.com/companies/perseus-defense/jobs",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.ycombinator.com/companies/perseus-defense/jobs",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.perseusdefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Nothing on the company site either way."
+    }
+  },
+  {
+    "id": "indraajal",
+    "name": "Indrajaal",
+    "nameCheck": "corrected",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "mapName": "Indraajal",
+    "nameNote": "You first confirmed the spelling \"Indraajal\"; the company's own site spells it Indrajaal. You confirmed this is the right company on 2026-10-09.",
+    "website": "https://indrajaal.in/",
+    "summary": {
+      "value": "\"AI-native drone defense for ports, refineries and critical infrastructure with India's first autonomous defense dome technology.\"",
+      "source": "https://indrajaal.in/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://indrajaal.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "City not stated on the pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://indrajaal.in/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "tytan",
+    "name": "TYTAN",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: TYTAN Technologies.",
+    "website": "https://www.tytan-technologies.com/",
+    "summary": {
+      "value": "Interceptor drones: \"Building the new era of European Air Defense.\"",
+      "source": "https://www.tytan-technologies.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Germany"
+      },
+      "source": "https://www.tytan-technologies.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's German job board (TYTAN Technologies GmbH); city not stated on the pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.tytan-technologies.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  }
+]

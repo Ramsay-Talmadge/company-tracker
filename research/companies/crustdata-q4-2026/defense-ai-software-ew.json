@@ -1,0 +1,2525 @@
+[
+  {
+    "id": "vannevar",
+    "name": "Vannevar",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "nameNote": "Also known as Vannevar Labs.",
+    "website": "https://www.vannevarlabs.com/",
+    "summary": {
+      "value": "Builds agentic AI for national security missions: \"pre-trained for national security missions and delivering decision advantage.\"",
+      "source": "https://www.vannevarlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.vannevarlabs.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the company site. Third-party listings (not opened) give Palo Alto or Arlington and describe the company as remote-first."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/vannevarlabs",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "vannevarlabs",
+      "url": "https://job-boards.greenhouse.io/vannevarlabs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://job-boards.greenhouse.io/vannevarlabs",
+      "asOf": "2026-10-08",
+      "note": "One open role is listed in New York, New York. A Built In listing (not opened) mentions a New York satellite office."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$65M",
+        "date": "2024-01"
+      },
+      "source": "https://www.techstackipo.com/company/vannevar-labs",
+      "asOf": "2026-10-08",
+      "note": "The same page gives total raised as $255M."
+    },
+    "headcount": {
+      "value": "201-500",
+      "source": "https://rocketlist.ai/companies/vannevar-labs",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result gives 230 employees; the page was not opened."
+    }
+  },
+  {
+    "id": "parry-labs",
+    "name": "Parry Labs",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://parrylabs.com/",
+    "summary": {
+      "value": "Digital systems integration for defense: \"redefining the edge for the modern battle space with digital systems integration.\"",
+      "source": "https://parrylabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Alexandria",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://parrylabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://parrylabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://parrylabs.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://parrylabs.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "quantx-labs",
+    "name": "QuantX Labs",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://quantxlabs.com/",
+    "summary": {
+      "value": "Quantum sensing and precision timing technologies.",
+      "source": "https://quantxlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Adelaide",
+        "region": "South Australia",
+        "country": "Australia"
+      },
+      "source": "https://quantxlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://quantxlabs.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site gives only its Adelaide headquarters; no US entity or office mentioned."
+    }
+  },
+  {
+    "id": "tangram-flex",
+    "name": "Tangram Flex",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://tangramflex.com/",
+    "summary": {
+      "value": "Software for defense system integration: \"We make defense system integration verifiable, standards-compliant, and reconfigurable.\"",
+      "source": "https://tangramflex.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Dayton",
+        "region": "OH",
+        "country": "United States"
+      },
+      "source": "https://tangramflex.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://tangramflex.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://tangramflex.bamboohr.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://tangramflex.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "circle-optics",
+    "name": "Circle Optics",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://circleoptics.com/",
+    "summary": {
+      "value": "Makes stitch-less 360-degree camera systems.",
+      "source": "https://circleoptics.com/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from the site title, \"Stitch-less 360 Camera\"."
+    },
+    "hq": {
+      "value": {
+        "city": "Rochester",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://circleoptics.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://circleoptics.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://circleoptics.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://circleoptics.com/",
+      "asOf": "2026-10-08",
+      "note": "Headquarters in Rochester and an office in Syracuse, both upstate New York. Nothing in the New York City area."
+    }
+  },
+  {
+    "id": "shift5",
+    "name": "Shift5",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://shift5.io/",
+    "summary": {
+      "value": "\"The Operational Intelligence platform for America's defense and transportation systems\": turns data from vehicles, aircraft and weapon systems into insight for performance and cyber resilience.",
+      "source": "https://shift5.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington (Rosslyn)",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://shift5.io/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://shift5.io/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "shift5",
+      "url": "https://job-boards.greenhouse.io/shift5",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/shift5",
+      "asOf": "2026-10-08",
+      "note": "None of the 13 open roles is in New York (Rosslyn, VA and remote)."
+    }
+  },
+  {
+    "id": "infinidome",
+    "name": "InfiniDome",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "nameNote": "Styled infiniDome.",
+    "website": "https://infinidome.com/",
+    "summary": {
+      "value": "GPS protection and anti-jamming for drones, fleets and critical infrastructure.",
+      "source": "https://infinidome.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Caesarea",
+        "country": "Israel"
+      },
+      "source": "https://infinidome.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://infinidome.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists a US address in South Hackensack, NJ 07606 and refers to US-made infiniDome products."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Use the contact form at infinidome.com or the company's LinkedIn page.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://infinidome.com/",
+      "asOf": "2026-10-08",
+      "note": "US address in South Hackensack, New Jersey, about 10 miles from Manhattan."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$9M",
+        "date": "2023-04"
+      },
+      "source": "https://raising.fi/company/infinidome",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The page opened confirms a round dated April 24, 2023 and total funding of $10M+; the round name and amount come from a search result. Later, smaller rounds in 2024 are also reported."
+    },
+    "headcount": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No headcount figure was found."
+    }
+  },
+  {
+    "id": "reveal",
+    "name": "Reveal",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Reveal Technology.",
+    "website": "https://revealtech.ai/",
+    "summary": {
+      "value": "Mission software for the tactical edge: \"enables warriors to plan, execute, and win at the tactical edge.\"",
+      "source": "https://revealtech.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bozeman",
+        "region": "MT",
+        "country": "United States"
+      },
+      "source": "https://revealtech.ai/",
+      "asOf": "2026-10-08",
+      "note": "Offices in Washington, D.C. and San Francisco."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://revealtech.ai/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "revealtech",
+      "url": "https://jobs.lever.co/revealtech",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/revealtech",
+      "asOf": "2026-10-08",
+      "note": "All 3 open roles are remote (USA); no New York office listed."
+    }
+  },
+  {
+    "id": "raft",
+    "name": "Raft",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://teamraft.com/",
+    "summary": {
+      "value": "Defense software company: \"scalable AI, data integration, and resilience, enhancing mission clarity and operational success.\"",
+      "source": "https://teamraft.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "McLean",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://teamraft.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://teamraft.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "raft",
+      "url": "https://job-boards.greenhouse.io/raft",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/raft",
+      "asOf": "2026-10-08",
+      "note": "Some roles list Rome, NY, which is upstate. Nothing in the New York City area."
+    }
+  },
+  {
+    "id": "sedaro",
+    "name": "Sedaro",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://sedaro.com/",
+    "summary": {
+      "value": "Mission simulation software for national security.",
+      "source": "https://sedaro.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/sedaro",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; not stated on the company pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/sedaro",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://sedarotech.bamboohr.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://sedaro.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "onebrief",
+    "name": "Onebrief",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.onebrief.com/",
+    "summary": {
+      "value": "Military planning software: \"a mission-driven organization dedicated to improving the efficiency and effectiveness of military planning.\"",
+      "source": "https://www.onebrief.com/careers",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Honolulu",
+        "region": "HI",
+        "country": "United States"
+      },
+      "source": "https://www.vcnewsdaily.com/Onebrief/venture-capital-funding/dsjcfrzlpt",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Sources disagree (Honolulu or Austin) and neither page was opened. The job board lists roles in Washington, D.C. and Fort Leavenworth, KS."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/onebrief",
+      "asOf": "2026-10-08"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://www.unifygtm.com/insights-headcount/onebrief",
+      "asOf": "2026-10-08",
+      "note": "Third-party profile data (updated Sept 10, 2026) places about 2% of located staff in New York, NY. No New York office or open New York role found."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "onebrief",
+      "url": "https://jobs.ashbyhq.com/onebrief",
+      "checkedOn": "2026-10-08"
+    },
+    "funding": {
+      "value": {
+        "round": "Series D",
+        "amount": "$200M",
+        "date": "2026-01"
+      },
+      "source": "https://www.vcnewsdaily.com/Onebrief/venture-capital-funding/dsjcfrzlpt",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result summary; the page itself was not opened."
+    },
+    "headcount": {
+      "value": "201-500",
+      "source": "https://www.unifygtm.com/insights-headcount/onebrief",
+      "asOf": "2026-10-08",
+      "note": "378 observed employee profiles; a coverage measure, not a company-reported total."
+    }
+  },
+  {
+    "id": "virtualitics",
+    "name": "Virtualitics",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://virtualitics.com/",
+    "summary": {
+      "value": "AI applications for defense, government and enterprise readiness.",
+      "source": "https://virtualitics.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Pasadena",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://virtualitics.com/",
+      "asOf": "2026-10-08",
+      "note": "Offices in Pasadena, CA and Washington, D.C.; describes itself as remote-first."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://virtualitics.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "virtualitics",
+      "url": "https://jobs.lever.co/virtualitics",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/virtualitics",
+      "asOf": "2026-10-08",
+      "note": "None of the 33 open roles is in New York (D.C. and remote)."
+    }
+  },
+  {
+    "id": "asi",
+    "name": "Air Space Intelligence",
+    "nameCheck": "corrected",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "ASI",
+    "nameNote": "The list's \"ASI\" is Air Space Intelligence. Confirmed by you on 2026-10-09.",
+    "website": "https://www.airspace-intelligence.com/",
+    "summary": {
+      "value": "Software for complex operations in aviation, energy and defense; site tagline \"AI for Mission-Critical Operations\".",
+      "source": "https://www.airspace-intelligence.com/",
+      "asOf": "2026-10-09",
+      "note": "Sectors taken from its open roles (civil aviation, energy, defense)."
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/air-space-intelligence/jobs",
+      "asOf": "2026-10-09",
+      "note": "Built In lists \"HQ Boston\" and two offices; the company site mentions a commercial office in Gdansk, Poland. The company's own site does not state its headquarters."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/air-space-intelligence/jobs",
+      "asOf": "2026-10-09"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.airspace-intelligence.com/careers",
+      "checkedOn": "2026-10-09"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/air-space-intelligence/jobs",
+      "asOf": "2026-10-09",
+      "note": "No New York office found. Its three US roles listed on Built In are all remote (Deployment Lead, Civil Aviation; Growth Lead, Energy; Growth Lead, Defense), so they are open to someone based in New York."
+    }
+  },
+  {
+    "id": "strider",
+    "name": "Strider",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Strider Technologies.",
+    "website": "https://striderintel.com/",
+    "summary": {
+      "value": "\"Transforms publicly available data into strategic intelligence to secure and advance innovation.\"",
+      "source": "https://striderintel.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Salt Lake City",
+        "region": "UT",
+        "country": "United States"
+      },
+      "source": "https://striderintel.com/",
+      "asOf": "2026-10-08",
+      "note": "Offices in Washington, D.C., Tokyo, London and Sydney."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://striderintel.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "strider-technologies",
+      "url": "https://jobs.ashbyhq.com/strider-technologies",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/strider-technologies",
+      "asOf": "2026-10-08",
+      "note": "None of the 13 open roles is in New York."
+    }
+  },
+  {
+    "id": "qusecure",
+    "name": "QuSecure",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.qusecure.com/",
+    "summary": {
+      "value": "Post-quantum cryptography: upgrades the cryptography critical systems use to NIST post-quantum algorithms.",
+      "source": "https://www.qusecure.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Petaluma",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.qusecure.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquartered in Petaluma, California, with team members across the U.S.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.qusecure.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.qusecure.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.qusecure.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "axon-vision",
+    "name": "Axon Vision",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.axon-vision.com/",
+    "summary": {
+      "value": "AI-based perception and decision-making applications for vision systems and autonomous platforms.",
+      "source": "https://www.axon-vision.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Tel Aviv",
+        "country": "Israel"
+      },
+      "source": "https://craft.co/axon-vision",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://craft.co/axon-vision",
+      "asOf": "2026-10-08",
+      "note": "No US office on the company site. A search result mentions a cooperation agreement with Leonardo DRS for the US market, which is not an office."
+    }
+  },
+  {
+    "id": "turbineone",
+    "name": "TurbineOne",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.turbineone.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.turbineone.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://yespress.io/turbineone.md",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/turbineone",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "turbineone",
+      "url": "https://job-boards.greenhouse.io/turbineone",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/turbineone",
+      "asOf": "2026-10-08",
+      "note": "All 6 open roles are remote; none lists New York."
+    }
+  },
+  {
+    "id": "picogrid",
+    "name": "Picogrid",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://picogrid.com/",
+    "summary": {
+      "value": "\"Integrated systems for modern missions, connecting sensors, platforms, and operators across land, sea, air, and space.\"",
+      "source": "https://picogrid.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://picogrid.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://picogrid.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "picogrid",
+      "url": "https://jobs.ashbyhq.com/picogrid",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/picogrid",
+      "asOf": "2026-10-08",
+      "note": "None of the 19 open roles is in New York."
+    }
+  },
+  {
+    "id": "chaos",
+    "name": "CHAOS",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: CHAOS Industries.",
+    "website": "https://www.chaosinc.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.chaosinc.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/chaosindustries",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from where most roles are listed; not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/chaosindustries",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "chaosindustries",
+      "url": "https://job-boards.greenhouse.io/chaosindustries",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/chaosindustries",
+      "asOf": "2026-10-08",
+      "note": "None of the 134 open roles is in New York."
+    }
+  },
+  {
+    "id": "intelic",
+    "name": "Intelic",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Formerly Avalor AI.",
+    "website": "https://intelic.ai/",
+    "summary": {
+      "value": "Autonomy software for defense that connects air and ground unmanned vehicles for military missions.",
+      "source": "https://intelic.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Amsterdam",
+        "country": "Netherlands"
+      },
+      "source": "https://mtsprout.nl/ranking/challenger50-van-2025/bedrijf/intelic-voorheen-avalor-ai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://mtsprout.nl/ranking/challenger50-van-2025/bedrijf/intelic-voorheen-avalor-ai",
+      "asOf": "2026-10-08",
+      "note": "The company site (\"Building A Stronger Europe\") mentions no US entity or office."
+    }
+  },
+  {
+    "id": "delian",
+    "name": "Delian Alliance Industries",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "mapName": "Delian",
+    "website": "https://delian.ai/",
+    "summary": {
+      "value": "\"Builds autonomous defence systems for GNSS-denied navigation.\"",
+      "source": "https://delian.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Athens",
+        "country": "Greece"
+      },
+      "source": "https://delian.ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site lists London, Kyiv and Athens without naming a headquarters; search results give Athens."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://delian.ai/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists London, Kyiv and Athens only."
+    }
+  },
+  {
+    "id": "tycho-ai",
+    "name": "Tycho.AI",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://tycho.ai/",
+    "summary": {
+      "value": "\"Autonomous Intelligence at the Edge.\"",
+      "source": "https://tycho.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Cambridge",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://tycho.ai/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://tycho.ai/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "tycho-ai",
+      "url": "https://jobs.ashbyhq.com/tycho-ai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/tycho-ai",
+      "asOf": "2026-10-08",
+      "note": "All 10 open roles are in Cambridge, MA."
+    }
+  },
+  {
+    "id": "sisir-radar",
+    "name": "Sisir Radar",
+    "nameCheck": "user-confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://sisirradar.com/",
+    "summary": {
+      "value": "Radar technology for high-resolution Earth observation.",
+      "source": "https://inc42.com/company/sisir-radar/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Kolkata",
+        "country": "India"
+      },
+      "source": "https://inc42.com/company/sisir-radar/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://inc42.com/company/sisir-radar/",
+      "asOf": "2026-10-08",
+      "note": "No US office or subsidiary mentioned on the company site or its Inc42 profile."
+    }
+  },
+  {
+    "id": "aethero",
+    "name": "Aethero",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.aethero.com/",
+    "summary": {
+      "value": "Space computing: builds computers for processing data on orbit.",
+      "source": "https://www.aethero.com/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from the site (\"Space Data, Re-Imagined\"; \"spacecraft computing\")."
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.aethero.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquartered in San Francisco and keeps its engineering roots in Ann Arbor.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.aethero.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Contact info@aethero.com.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.aethero.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address on the company site."
+    }
+  },
+  {
+    "id": "modern-intelligence",
+    "name": "Modern Intelligence",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.modernintelligence.ai/",
+    "summary": {
+      "value": null,
+      "source": "https://www.modernintelligence.ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/ModernIntelligence",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from where roles are listed (Austin, TX; Washington, DC)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/ModernIntelligence",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "ModernIntelligence",
+      "url": "https://jobs.lever.co/ModernIntelligence",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/ModernIntelligence",
+      "asOf": "2026-10-08",
+      "note": "None of the 7 open roles is in New York."
+    }
+  },
+  {
+    "id": "helsing",
+    "name": "Helsing",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://helsing.ai/",
+    "summary": {
+      "value": null,
+      "source": "https://helsing.ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site could not be read automatically."
+    },
+    "hq": {
+      "value": {
+        "city": "Munich",
+        "country": "Germany"
+      },
+      "source": "https://job-boards.greenhouse.io/helsing",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Munich."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://job-boards.greenhouse.io/helsing",
+      "asOf": "2026-10-08",
+      "note": "The job board lists about a dozen roles in Washington, DC and Martinsburg, WV."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "helsing",
+      "url": "https://job-boards.greenhouse.io/helsing",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/helsing",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York; US roles are in Washington, DC and West Virginia."
+    }
+  },
+  {
+    "id": "defense-unicorns",
+    "name": "Defense Unicorns",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://defenseunicorns.com/",
+    "summary": {
+      "value": "\"The Airgap Software Company\": software delivery for disconnected and classified environments, promoting data independence and portability.",
+      "source": "https://defenseunicorns.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://defenseunicorns.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read; most roles are remote in the United States."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/defenseunicorns",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "defenseunicorns",
+      "url": "https://job-boards.greenhouse.io/defenseunicorns",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/defenseunicorns",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York; most are remote within the United States."
+    }
+  },
+  {
+    "id": "two-six",
+    "name": "Two Six",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Two Six Technologies.",
+    "website": "https://twosixtech.com/",
+    "summary": {
+      "value": null,
+      "source": "https://twosixtech.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://twosixtech.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://twosixtech.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "twosixtechnologies",
+      "url": "https://job-boards.greenhouse.io/twosixtechnologies",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/twosixtechnologies",
+      "asOf": "2026-10-08",
+      "note": "None of the 83 open roles is in New York."
+    }
+  },
+  {
+    "id": "legion",
+    "name": "Legion Intelligence",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "Legion",
+    "nameNote": "Formerly Yurts.",
+    "website": "https://www.legionintel.com/",
+    "summary": {
+      "value": "\"Agentic AI for National Security.\"",
+      "source": "https://www.legionintel.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://yespress.io/legion-intelligence.md",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/yurtsai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "yurtsai",
+      "url": "https://job-boards.greenhouse.io/yurtsai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/yurtsai",
+      "asOf": "2026-10-08",
+      "note": "None of the 7 open roles is in New York (Washington, D.C. and remote)."
+    }
+  },
+  {
+    "id": "obviant",
+    "name": "Obviant",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.obviant.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.obviant.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/obviant",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is listed in Arlington."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/obviant",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "obviant",
+      "url": "https://jobs.ashbyhq.com/obviant",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/obviant",
+      "asOf": "2026-10-08",
+      "note": "None of the 6 open roles is in New York."
+    }
+  },
+  {
+    "id": "armada",
+    "name": "Armada",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.armada.ai/",
+    "summary": {
+      "value": "Edge computing platform that \"combines connectivity, compute, and real-world AI.\"",
+      "source": "https://www.armada.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/armada",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (\"Bellevue Office\"); not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/armada",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "armada",
+      "url": "https://job-boards.greenhouse.io/armada",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/armada",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York; many are remote within the United States."
+    }
+  },
+  {
+    "id": "nominal",
+    "name": "Nominal",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://nominal.io/",
+    "summary": {
+      "value": null,
+      "source": "https://nominal.io/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site blocks automated reading."
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.tamradar.com/funding-rounds/nominal-series-b-80m",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; another source says San Francisco."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.tamradar.com/funding-rounds/nominal-series-b-80m",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://nominal.io/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://nominal.io/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site could not be read, so New York presence was not checked against it."
+    }
+  },
+  {
+    "id": "istari-digital",
+    "name": "Istari Digital",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.istaridigital.com/",
+    "summary": {
+      "value": "Digital engineering infrastructure.",
+      "source": "https://www.istaridigital.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.istaridigital.com/",
+      "asOf": "2026-10-08",
+      "note": "\"We're headquartered in Arlington, VA — with a distributed team.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.istaridigital.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "istaridigital.ai",
+      "url": "https://jobs.lever.co/istaridigital.ai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/istaridigital.ai",
+      "asOf": "2026-10-08",
+      "note": "None of the 29 open roles is in New York."
+    }
+  },
+  {
+    "id": "aalyria",
+    "name": "Aalyria",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.aalyria.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.aalyria.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Livermore",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://hoodline.com/2026/02/livermore-space-startup-snags-100m-hits-1-3-billion-valuation/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://hoodline.com/2026/02/livermore-space-startup-snags-100m-hits-1-3-billion-valuation/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/aalyria-careers/jobs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.aalyria.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "enabled-intelligence",
+    "name": "Enabled Intelligence",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://enabledintelligence.net/",
+    "summary": {
+      "value": "AI data labeling: \"Accurate AI Data Labeling, Human Expertise, Reliable AI Solutions.\"",
+      "source": "https://enabledintelligence.net/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Falls Church",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.cbinsights.com/company/enabled-intelligence",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; an Arlington, VA address is also reported."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cbinsights.com/company/enabled-intelligence",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://enabledintelligence.net/join-us/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://enabledintelligence.net/",
+      "asOf": "2026-10-08",
+      "note": "No New York address or mention on the company site."
+    }
+  },
+  {
+    "id": "distributed-spectrum",
+    "name": "Distributed Spectrum",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.distributedspectrum.com/",
+    "summary": {
+      "value": "Radio-frequency sensing: software and sensors that find and identify the radio signals that matter. Company tagline: \"Radio Signals Are Everywhere—We Find The Ones That Matter.\"",
+      "source": "https://www.distributedspectrum.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.distributedspectrum.com/",
+      "asOf": "2026-10-08",
+      "note": "99 Madison Ave, New York, NY 10016, as listed on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.distributedspectrum.com/",
+      "asOf": "2026-10-08"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.distributedspectrum.com/",
+      "asOf": "2026-10-08",
+      "note": "Office at 99 Madison Ave; every role on the job board is listed in New York City."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "distributed-spectrum",
+      "url": "https://jobs.ashbyhq.com/distributed-spectrum",
+      "checkedOn": "2026-10-08"
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$25M",
+        "date": "2025-03"
+      },
+      "source": "https://www.trysignalbase.com/news/funding/distributed-spectrum-secures-25m-in-series-a-funding-to-revolutionize-radio-spectrum-sensing",
+      "asOf": "2026-10-08"
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/distributed-spectrum",
+      "asOf": "2026-10-08",
+      "note": "Built In NYC lists 33 total employees."
+    }
+  },
+  {
+    "id": "nema",
+    "name": "Nema",
+    "nameCheck": "not-found",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "pending",
+    "nameNote": "No defense company called Nema was found. NODA AI (Austin, TX), which builds software for coordinating autonomous systems, is a possible match for a misread name; please check the map."
+  },
+  {
+    "id": "cx2",
+    "name": "CX2",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "LinkedIn name: CX2 Industries.",
+    "website": "https://www.cx2.com/",
+    "summary": {
+      "value": "Electronic warfare company; site tagline \"Spectrum Dominance\".",
+      "source": "https://www.cx2.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/cx2",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is listed in El Segundo, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/cx2",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "cx2",
+      "url": "https://jobs.lever.co/cx2",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/cx2",
+      "asOf": "2026-10-08",
+      "note": "None of the 5 open roles is in New York."
+    }
+  },
+  {
+    "id": "rune",
+    "name": "Rune",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Rune Technologies.",
+    "website": "https://runetech.co/",
+    "summary": {
+      "value": "Military sustainment and logistics software: \"Military Sustainment Mission Command Technology.\"",
+      "source": "https://runetech.co/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington (Rosslyn)",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://runetech.co/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://runetech.co/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://runetech.co/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://runetech.co/",
+      "asOf": "2026-10-08",
+      "note": "No New York address on the company site."
+    }
+  },
+  {
+    "id": "askari-defense",
+    "name": "Askari Defense",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://askaridefense.com/",
+    "summary": {
+      "value": null,
+      "source": "https://askaridefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site carries no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/askari-defense",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; Peachtree City, GA is also reported."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/askari-defense",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://askaridefense.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://askaridefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Nothing on the company site either way."
+    }
+  },
+  {
+    "id": "deterrence",
+    "name": "Deterrence",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Deterrence Defense, Inc.",
+    "website": "https://deterrence.com/",
+    "summary": {
+      "value": "\"Builds autonomous manufacturing systems that learn, adapt, and scale in real time across the U.S. defense industrial base.\"",
+      "source": "https://deterrence.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.employbl.com/companies/Deterrence",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; open roles are in Fremont and Dallas, TX."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/deterrencedefenseinc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "deterrencedefenseinc",
+      "url": "https://job-boards.greenhouse.io/deterrencedefenseinc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/deterrencedefenseinc",
+      "asOf": "2026-10-08",
+      "note": "None of the 5 open roles is in New York."
+    }
+  },
+  {
+    "id": "breaker",
+    "name": "Breaker",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Breaker Industries.",
+    "website": "https://breakerindustries.com/",
+    "summary": {
+      "value": "\"The agentic orchestrator for the tactical layer of war\": software that lets one operator direct teams of robots.",
+      "source": "https://breakerindustries.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney",
+        "region": "NSW",
+        "country": "Australia"
+      },
+      "source": "https://www.thesaasnews.com/news/breaker-raises-2m-in-pre-seed-round",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.thesaasnews.com/news/breaker-raises-2m-in-pre-seed-round",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result reports an office in Austin, Texas; not confirmed on the company site."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://breakerindustries.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://breakerindustries.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "diffraction",
+    "name": "Diffraqtion",
+    "nameCheck": "corrected",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "Diffraction",
+    "nameNote": "The list's \"Diffraction\" is Diffraqtion, spelled with a q. Confirmed by you on 2026-10-09.",
+    "website": "https://diffraqtion.com/",
+    "summary": {
+      "value": "\"Quantum camera platform that enables satellites and machines to see further and think faster.\"",
+      "source": "https://diffraqtion.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Somerville",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.fastaijobs.com/companies/diffraqtion",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.fastaijobs.com/companies/diffraqtion",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://diffraqtion.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://diffraqtion.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "wraithwatch",
+    "name": "Wraithwatch",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.wraithwatch.com/",
+    "summary": {
+      "value": "Cyber defense software that \"simulates attacks, prioritizes risk, and guides remediation in real time.\"",
+      "source": "https://www.wraithwatch.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.wraithwatch.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read; roles are listed as United States and Washington DC."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/wraithwatch",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "wraithwatch",
+      "url": "https://jobs.ashbyhq.com/wraithwatch",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/wraithwatch",
+      "asOf": "2026-10-08",
+      "note": "None of the 6 open roles is in New York."
+    }
+  },
+  {
+    "id": "comand-ai",
+    "name": "Comand AI",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.comand.ai/",
+    "summary": {
+      "value": "\"Next generation command and control for defense & security operations.\"",
+      "source": "https://www.comand.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Paris",
+        "country": "France"
+      },
+      "source": "https://www.comand.ai/",
+      "asOf": "2026-10-08",
+      "note": "\"Offices in Paris, France and London, United Kingdom.\""
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.comand.ai/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists offices in Paris and London only; its job board has no US role."
+    }
+  },
+  {
+    "id": "airis-labs",
+    "name": "Airis Labs",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.airis-labs.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.airis-labs.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site carries no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Tel Aviv",
+        "country": "Israel"
+      },
+      "source": "https://finder.startupnationcentral.org/company_page/airis-labs",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://fundraiseinsider.com/blog/airis-labs-exits-stealth-with-31m-series-b-for-defense-ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result describes the company as based in Washington, D.C. as well as Tel Aviv; not confirmed on the company site."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Contact through airis-labs.com.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.airis-labs.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Nothing on the company site either way."
+    }
+  },
+  {
+    "id": "smack",
+    "name": "Smack",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Smack Technologies.",
+    "website": "https://smacktechnologies.com/",
+    "summary": {
+      "value": "\"The first Frontier AI Lab for National Security, built to deliver decision dominance to the U.S. DoW, its allies and partners.\"",
+      "source": "https://smacktechnologies.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinla.com/company/smack-technologies-inc",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinla.com/company/smack-technologies-inc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://smacktechnologies.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://smacktechnologies.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "twenty",
+    "name": "Twenty",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "nameNote": "Also written Twenty Technologies.",
+    "website": "https://twenty.io/",
+    "summary": {
+      "value": "Defense software company; site tagline \"Software that wins in war\".",
+      "source": "https://twenty.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.thesaasnews.com/news/twenty-raises-100m-series-b/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/twenty",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "twenty",
+      "url": "https://jobs.ashbyhq.com/twenty",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://jobs.ashbyhq.com/twenty",
+      "asOf": "2026-10-08",
+      "note": "9 of 37 open roles are listed in New York, NY. An office is likely but not confirmed."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$100M",
+        "date": "2026-06"
+      },
+      "source": "https://www.thesaasnews.com/news/twenty-raises-100m-series-b/",
+      "asOf": "2026-10-08",
+      "note": "Led by Accel; reported June 17, 2026."
+    },
+    "headcount": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No headcount figure was found."
+    }
+  },
+  {
+    "id": "rilian",
+    "name": "Rilian",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.rilian.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.rilian.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site carries no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "McLean",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/rilian-technologies",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/rilian-technologies",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/riliantech.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.rilian.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Nothing on the company site either way."
+    }
+  },
+  {
+    "id": "kela",
+    "name": "Kela",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://kela.io/",
+    "summary": {
+      "value": null,
+      "source": "https://kela.io/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site could not be read."
+    },
+    "hq": {
+      "value": {
+        "city": "Tel Aviv",
+        "country": "Israel"
+      },
+      "source": "https://en.globes.co.il/en/article-1001505016",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://en.globes.co.il/en/article-1001505016",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Reports mention plans to deploy to American agencies, but no US office was found."
+    }
+  },
+  {
+    "id": "galatian-ai",
+    "name": "Gallatin AI",
+    "nameCheck": "corrected",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "Galatian AI",
+    "nameNote": "The list's \"Galatian AI\" is Gallatin AI, a defense logistics software company. Confirmed by you on 2026-10-09.",
+    "website": "https://www.gallatin.ai/",
+    "summary": {
+      "value": null,
+      "source": "https://www.gallatin.ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Washington",
+        "region": "DC",
+        "country": "United States"
+      },
+      "source": "https://www.gallatin.ai/",
+      "asOf": "2026-10-08",
+      "note": "\"Offices in Washington, DC, Austin, TX, and El Segundo, CA.\" No single headquarters is named."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.gallatin.ai/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "gallatin",
+      "url": "https://jobs.ashbyhq.com/gallatin",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/gallatin",
+      "asOf": "2026-10-08",
+      "note": "None of the 24 open roles is in New York."
+    }
+  },
+  {
+    "id": "line5",
+    "name": "LINE5",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://line5.ai/",
+    "summary": {
+      "value": null,
+      "source": "https://line5.ai/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site carries no plain description."
+    },
+    "hq": {
+      "value": {
+        "country": "Israel"
+      },
+      "source": "https://finder.startupnationcentral.org/company_page/line5",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; reported as Modi'in or Givatayim."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://finder.startupnationcentral.org/company_page/line5",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "project-q",
+    "name": "Project Q",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.project-q.ai/",
+    "summary": {
+      "value": "Defence integration software; its product is Hydris, an \"open-core defence integration platform\".",
+      "source": "https://www.project-q.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Berlin",
+        "country": "Germany"
+      },
+      "source": "https://sifted.eu/articles/battlefield-software-project-q-fundraise",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; described as Munich- and Berlin-based."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://sifted.eu/articles/battlefield-software-project-q-fundraise",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "arkenstone",
+    "name": "Arkenstone",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Arkenstone Defense.",
+    "website": "https://www.arkenstonedefense.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.arkenstonedefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site blocks automated reading."
+    },
+    "hq": {
+      "value": {
+        "city": "Menlo Park",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/arkenstone-defense",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/arkenstone-defense",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.arkenstonedefense.com/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.arkenstonedefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site could not be read."
+    }
+  },
+  {
+    "id": "conductorai",
+    "name": "ConductorAI",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.conductorai.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.conductorai.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company page read carries no plain description."
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.conductorai.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the page read. Half of the open roles are in New York City."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/conductorai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "conductorai",
+      "url": "https://jobs.ashbyhq.com/conductorai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://jobs.ashbyhq.com/conductorai",
+      "asOf": "2026-10-08",
+      "note": "3 of 6 open roles are listed in New York City. An office is likely but not confirmed."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$15M",
+        "date": "2025-04"
+      },
+      "source": "https://finder.techleap.nl/news/feed/conductor-ai-raises-15m-for-ai-compliance",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result (led by Lux Capital); the page could not be opened."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://finder.techleap.nl/news/feed/conductor-ai-raises-15m-for-ai-compliance",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result gives about 20 employees as of September 2025, and a headquarters in Biddeford, Maine, with a Brooklyn location also mentioned. Not confirmed."
+    }
+  }
+]

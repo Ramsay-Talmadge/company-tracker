@@ -1,0 +1,515 @@
+[
+  {
+    "id": "terradepth",
+    "name": "Terradepth",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.terradepth.com/",
+    "summary": {
+      "value": "\"Seabed-to-cloud ocean data solutions through autonomous vehicles.\"",
+      "source": "https://www.terradepth.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Cedar Park",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.terradepth.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.terradepth.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/All/ce28f66e-1b03-4839-ab7c-ba91bea99e01/Terradepth-Inc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.terradepth.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "thayermahan",
+    "name": "ThayerMahan",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://thayermahan.com/",
+    "summary": {
+      "value": "\"The premier provider in acoustic sensing capabilities for unmanned platforms.\"",
+      "source": "https://thayermahan.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Groton",
+        "region": "CT",
+        "country": "United States"
+      },
+      "source": "https://thayermahan.com/",
+      "asOf": "2026-10-08",
+      "note": "Other addresses on the site: Arlington, VA; Virginia Beach, VA; Lowell, MA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://thayermahan.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://thayermahan.bamboohr.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://thayermahan.com/",
+      "asOf": "2026-10-08",
+      "note": "Groton, Connecticut is about 130 miles from New York City, outside the commutable area."
+    }
+  },
+  {
+    "id": "saronic",
+    "name": "Saronic",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Saronic Technologies.",
+    "website": "https://www.saronic.com/",
+    "summary": {
+      "value": "Autonomous surface vessels: \"the most advanced and capable autonomous vessels in the maritime domain.\"",
+      "source": "https://www.saronic.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/saronic",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Austin, TX."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/saronic",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "saronic",
+      "url": "https://jobs.ashbyhq.com/saronic",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/saronic",
+      "asOf": "2026-10-08",
+      "note": "None of the roughly 210 open roles is in New York."
+    }
+  },
+  {
+    "id": "overland-ai",
+    "name": "Overland AI",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.overland.ai/",
+    "summary": {
+      "value": "Autonomous ground vehicles: \"Building America's Fully Autonomous Ground Force.\"",
+      "source": "https://www.overland.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/overland-ai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/overland-ai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/overland-ai/jobs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.overland.ai/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "arx-robotics",
+    "name": "ARX Robotics",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.arx-robotics.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.arx-robotics.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Munich",
+        "country": "Germany"
+      },
+      "source": "https://www.highperformr.ai/company/arx-robotics",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.highperformr.ai/company/arx-robotics",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found; expansion reported in Germany, Ukraine and the United Kingdom."
+    }
+  },
+  {
+    "id": "seasats",
+    "name": "Seasats",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.seasats.com/",
+    "summary": {
+      "value": "Autonomous surface vehicles: \"Ocean Autonomy That Works.\"",
+      "source": "https://www.seasats.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.spacetalent.org/companies/seasats",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.spacetalent.org/companies/seasats",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://seasats.breezy.hr/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.seasats.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "havocai",
+    "name": "HavocAI",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.havocai.com/",
+    "summary": {
+      "value": "\"All-domain collaborative autonomy software\" for autonomous systems across sea, air and land.",
+      "source": "https://www.havocai.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Providence",
+        "region": "RI",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/havocai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/havocai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "havocai",
+      "url": "https://jobs.ashbyhq.com/havocai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/havocai",
+      "asOf": "2026-10-08",
+      "note": "None of the 25 open roles is in New York; many are remote."
+    }
+  },
+  {
+    "id": "vatn",
+    "name": "Vatn Systems",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "Vatn",
+    "website": "https://www.vatn.com/",
+    "summary": {
+      "value": "Builds attritable autonomous underwater vehicles for defense.",
+      "source": "https://www.vatn.com/careers",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "region": "RI",
+        "country": "United States"
+      },
+      "source": "https://www.vatn.com/careers",
+      "asOf": "2026-10-08",
+      "note": "Site says \"Waterfront R&D facility and World Headquarters in Rhode Island\"; the job board lists roles in Bristol, RI."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vatn.com/careers",
+      "asOf": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/vatnsystems",
+      "asOf": "2026-10-08",
+      "note": "None of the 25 open roles is in New York (Rhode Island and Washington, D.C.)."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "vatnsystems",
+      "url": "https://job-boards.greenhouse.io/vatnsystems",
+      "checkedOn": "2026-10-08"
+    }
+  },
+  {
+    "id": "scout-ai",
+    "name": "Scout AI",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://scoutco.ai/",
+    "summary": {
+      "value": "\"Foundation Model for Defense Robotics.\"",
+      "source": "https://scoutco.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Sunnyvale",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/scoutai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Sunnyvale and Paso Robles, CA)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/scoutai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "scoutai",
+      "url": "https://job-boards.greenhouse.io/scoutai",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/scoutai",
+      "asOf": "2026-10-08",
+      "note": "None of the 27 open roles is in New York."
+    }
+  },
+  {
+    "id": "swarmbotics",
+    "name": "Swarmbotics",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Swarmbotics AI.",
+    "website": "https://www.swarmbotics.ai/",
+    "summary": {
+      "value": "\"Ground swarm robotics.\"",
+      "source": "https://www.swarmbotics.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Scottsdale",
+        "region": "AZ",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/swarmbotics-ai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; Phoenix is also reported."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/swarmbotics-ai",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/swarmbotics-ai.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.swarmbotics.ai/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "quartermaster",
+    "name": "Quartermaster",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "full",
+    "nameNote": "Full name: Quartermaster AI.",
+    "website": "https://www.quartermaster.us/",
+    "summary": {
+      "value": "Maritime domain awareness: sensor units mounted on commercial vessels, with onboard AI.",
+      "source": "https://virginiabusiness.com/arlington-maritime-startup-140m-series-b-funding/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from press coverage; the company site was not read."
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://virginiabusiness.com/arlington-maritime-startup-140m-series-b-funding/",
+      "asOf": "2026-10-08",
+      "note": "Headquartered in Arlington County, Virginia, and seeking more office space in the Washington, D.C. area."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/quartermaster",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "quartermaster",
+      "url": "https://jobs.ashbyhq.com/quartermaster",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://jobs.ashbyhq.com/quartermaster",
+      "asOf": "2026-10-08",
+      "note": "One of 17 open roles is listed in New York City."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$140M",
+        "date": "2026-10"
+      },
+      "source": "https://virginiabusiness.com/arlington-maritime-startup-140m-series-b-funding/",
+      "asOf": "2026-10-08",
+      "note": "Led by Insight Partners; reported October 5, 2026."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://virginiabusiness.com/arlington-maritime-startup-140m-series-b-funding/",
+      "asOf": "2026-10-08",
+      "note": "\"Approximately 100 full-time employees, with more than 40 hired in 2026.\""
+    }
+  }
+]

@@ -1,0 +1,150 @@
+// Shapes of the research files (research/*.json) and of the user's own data.
+// Research is public, sourced fact. The user's fields are kept in a separate file
+// (see src/store.ts), so re-researching can never overwrite them.
+
+/** A researched fact with its evidence. `unverified` means it could not be confirmed. */
+export interface Sourced<T> {
+  value: T | null
+  /** URL the value was read from. */
+  source?: string
+  /** Date the source was checked (YYYY-MM-DD). */
+  asOf?: string
+  unverified?: boolean
+  note?: string
+}
+
+export interface Sector {
+  id: string
+  name: string
+}
+
+/** A list companies were added from, e.g. a market map or a VC portfolio. */
+export interface Group {
+  id: string
+  name: string
+  addedOn: string
+  note?: string
+}
+
+/**
+ * How much has been researched:
+ * pending = not yet looked at; stub = foreign with no US footprint, nothing more gathered;
+ * core = careers link and New York level; full = also funding and headcount.
+ */
+export type Depth = 'pending' | 'stub' | 'core' | 'full'
+
+/** us-hq: headquartered in the US. us-entity: foreign HQ with a US entity or office. */
+export type UsPresence = 'us-hq' | 'us-entity' | 'none-found'
+
+/**
+ * Presence in the New York City area (the five boroughs plus commutable New Jersey, Long
+ * Island, Westchester and southern Connecticut; upstate New York does not count):
+ * 1 = confirmed office, 2 = employees or open roles but no office, 3 = none found.
+ */
+export type NyLevel = 1 | 2 | 3
+
+export type Ats = 'greenhouse' | 'lever' | 'ashby' | 'workable'
+
+export interface Careers {
+  /** ats: a job-board system the app can read. page: a careers page it can't. none: no careers page. */
+  kind: 'ats' | 'page' | 'none'
+  ats?: Ats
+  /** The company's id on that job board. */
+  board?: string
+  /** Unfiltered link to the board or careers page. */
+  url?: string
+  /** Best way to make contact when there is no careers page. */
+  contact?: string
+  /** When the link was last checked (YYYY-MM-DD). */
+  checkedOn: string
+  unverified?: boolean
+}
+
+export interface Hq {
+  city?: string
+  region?: string
+  country: string
+}
+
+export interface Funding {
+  /** e.g. "Series B". */
+  round: string
+  amount?: string
+  /** YYYY-MM or YYYY-MM-DD. */
+  date?: string
+}
+
+export type HeadcountBand = '1-10' | '11-50' | '51-200' | '201-500' | '501-1000' | '1000+'
+
+export type NameCheck =
+  /** Not yet checked against the company's own site. */
+  | 'unchecked'
+  /** Spelling confirmed by the user before research. */
+  | 'user-confirmed'
+  /** Matches the company's own site. */
+  | 'confirmed'
+  /** The seed spelling was wrong; `name` is the corrected one and `mapName` the original. */
+  | 'corrected'
+  /** No real company found under this name. */
+  | 'not-found'
+
+export interface Company {
+  id: string
+  name: string
+  /** The name as it appeared in the source list, when different. */
+  mapName?: string
+  nameCheck: NameCheck
+  nameNote?: string
+  sector: string
+  /** Which lists it came from; relevance is set for lists that were filtered. */
+  groups: { id: string; relevance?: 'high' | 'medium' }[]
+  depth: Depth
+  website?: string
+  /** One or two sentences on what the company does. */
+  summary?: Sourced<string>
+  hq?: Sourced<Hq>
+  us?: Sourced<UsPresence>
+  ny?: Sourced<NyLevel>
+  careers?: Careers
+  funding?: Sourced<Funding>
+  headcount?: Sourced<HeadcountBand>
+}
+
+/** The user's own fields for one company. All start blank. */
+export interface Mine {
+  status: string
+  rolesThatFit: string
+  warmConnections: string
+  nextStep: string
+  notes: string
+  /** Ask for funding and headcount to be researched. */
+  flagged: boolean
+  /** When the status last changed (YYYY-MM-DD). */
+  statusChangedOn?: string
+}
+
+// ── Open roles read from job boards (server/jobs.ts) ──
+
+export interface Job {
+  id: string
+  title: string
+  location: string
+  remote: boolean
+  url: string
+  /** When the app first saw this role (YYYY-MM-DD). */
+  firstSeen: string
+}
+
+export interface BoardSnapshot {
+  /** ISO timestamp of the last attempt. */
+  checkedAt: string
+  ok: boolean
+  error?: string
+  jobs: Job[]
+}
+
+export interface JobsCache {
+  /** ISO timestamp of the last full refresh, or null if never run. */
+  lastRun: string | null
+  boards: Record<string, BoardSnapshot>
+}

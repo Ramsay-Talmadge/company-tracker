@@ -1,0 +1,34 @@
+[
+  {
+    "id": "drones-air-autonomy",
+    "name": "Drones and Air Autonomy"
+  },
+  {
+    "id": "maritime-ground-robots",
+    "name": "Maritime and Ground Robots"
+  },
+  {
+    "id": "counter-drone-air-defense",
+    "name": "Counter Drone and Air Defense"
+  },
+  {
+    "id": "munitions-propulsion",
+    "name": "Munitions and Propulsion"
+  },
+  {
+    "id": "defense-ai-software-ew",
+    "name": "Defense AI, Software and EW"
+  },
+  {
+    "id": "manufacturing-energy",
+    "name": "Manufacturing and Energy"
+  },
+  {
+    "id": "launch-in-space-mobility",
+    "name": "Launch and In-Space Mobility"
+  },
+  {
+    "id": "satellites-space-intel",
+    "name": "Satellites and Space Intel"
+  }
+]

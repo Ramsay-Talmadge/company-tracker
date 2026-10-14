@@ -1,0 +1,125 @@
+import { checkResearch } from '../../scripts/check-research.ts'
+import { expect, openApp, reload, RESEARCH, rows, saved, test, view, writeSaved } from './helpers.ts'
+
+const ds = RESEARCH.companies.find((c) => c.id === 'distributed-spectrum')!
+
+test('the research files follow the sourcing rules', () => {
+  expect(checkResearch()).toEqual([])
+})
+
+test('opens on NYC targets: US entity and New York level 1 or 2', async ({ page }) => {
+  await openApp(page)
+  await expect(view(page, 'NYC targets')).toHaveAttribute('aria-pressed', 'true')
+  await expect(view(page, 'NYC targets')).toContainText(String(RESEARCH.nyTargets.length))
+  await expect(rows(page)).toHaveCount(RESEARCH.nyTargets.length)
+  for (const c of RESEARCH.nyTargets.slice(0, 5)) await expect(page.getByRole('button', { name: c.name, exact: true })).toBeVisible()
+})
+
+test('views and sector chips narrow the list', async ({ page }) => {
+  await openApp(page)
+  await view(page, 'Everything').click()
+  await expect(rows(page)).toHaveCount(RESEARCH.companies.length)
+  await view(page, 'All US').click()
+  await expect(rows(page)).toHaveCount(RESEARCH.us.length)
+  await view(page, 'No US footprint').click()
+  await expect(rows(page)).toHaveCount(RESEARCH.noUs.length)
+  await view(page, 'Not yet researched').click()
+  await expect(rows(page)).toHaveCount(RESEARCH.pending.length)
+
+  await view(page, 'Everything').click()
+  const sector = RESEARCH.sectors[1]
+  await page.getByRole('group', { name: 'Sectors' }).getByRole('button', { name: sector.name }).click()
+  await expect(rows(page)).toHaveCount(RESEARCH.companies.filter((c) => c.sector === sector.id).length)
+
+  await page.getByPlaceholder('Search companies and your notes…').fill('zzz-no-such-company')
+  await expect(page.getByText('No companies match this view.')).toBeVisible()
+})
+
+test('a company page shows each fact with its source, and marks what is unverified', async ({ page }) => {
+  await openApp(page)
+  await page.getByRole('button', { name: ds.name, exact: true }).click()
+  const panel = page.getByRole('complementary', { name: ds.name })
+  await expect(panel.getByText('Level 1: confirmed office in the New York City area')).toBeVisible()
+  await expect(panel.getByRole('link', { name: 'Source ↗' }).first()).toHaveAttribute('href', ds.summary!.source!)
+  await expect(panel.getByRole('link', { name: /job board ↗/ })).toHaveAttribute('href', ds.careers!.url!)
+
+  const unverified = RESEARCH.companies.find((c) => c.hq?.unverified)
+  if (unverified) {
+    await view(page, 'Everything').click()
+    await page.getByRole('button', { name: unverified.name, exact: true }).click()
+    await expect(page.getByRole('complementary', { name: unverified.name }).getByText('unverified').first()).toBeVisible()
+  }
+})
+
+test('your fields start blank, save, and survive a reload; the board groups by status', async ({ page }) => {
+  await openApp(page)
+  await page.getByRole('button', { name: ds.name, exact: true }).click()
+  const mine = page.getByRole('region', { name: 'My fields' })
+  await expect(mine.getByLabel('Status')).toHaveValue('')
+  await expect(mine.getByLabel('Next step')).toHaveValue('')
+
+  await mine.getByLabel('Status').selectOption('Applied')
+  await mine.getByLabel('Next step').fill('Follow up Friday')
+  await mine.getByLabel('Warm connections').fill('A friend')
+  await expect(view(page, 'My pipeline')).toContainText('1')
+
+  await reload(page)
+  const { state } = await saved(page)
+  expect(state.mine[ds.id]).toMatchObject({ status: 'Applied', nextStep: 'Follow up Friday', warmConnections: 'A friend', statusChangedOn: '2026-10-08' })
+  // Nothing was written for any other company.
+  expect(Object.keys(state.mine)).toEqual([ds.id])
+
+  await view(page, 'My pipeline').click()
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'board' }).click()
+  await expect(page.getByRole('region', { name: 'Applied' }).getByRole('button', { name: new RegExp(ds.name) })).toBeVisible()
+})
+
+test('open roles from the job board show counts, New York or remote, and what is new', async ({ page, jobs }) => {
+  // Every readable board has been read today, so opening the app should not re-read them.
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  jobs.cache.boards[ds.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [
+      { id: '1', title: 'Mission Operations', location: 'New York City', remote: false, url: 'https://example.com/1', firstSeen: '2026-10-06' },
+      { id: '2', title: 'RF Engineer', location: 'Austin, TX', remote: false, url: 'https://example.com/2', firstSeen: '2026-08-01' },
+      { id: '3', title: 'Field Engineer', location: 'Anywhere in the US', remote: true, url: 'https://example.com/3', firstSeen: '2026-08-01' },
+    ],
+  }
+  await openApp(page)
+  const row = rows(page).filter({ hasText: ds.name })
+  await expect(row).toContainText('3 open')
+  await expect(row).toContainText('2 NY/remote')
+  await expect(row).toContainText('1 new')
+  expect(jobs.refreshes).toBe(0) // read today already, so no re-read on open
+
+  await row.click()
+  const panel = page.getByRole('complementary', { name: ds.name })
+  await expect(panel.getByRole('link', { name: 'RF Engineer' })).toBeVisible()
+  await panel.getByLabel(/New York or remote only/).check()
+  await expect(panel.getByRole('link', { name: 'RF Engineer' })).toHaveCount(0)
+  await expect(panel.getByRole('link', { name: 'Mission Operations' })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Check roles now' }).click()
+  await expect.poll(() => jobs.refreshes).toBe(1)
+})
+
+test('job boards are re-read on opening when the last read is over a day old', async ({ page, jobs }) => {
+  jobs.cache.lastRun = '2026-10-06T08:00:00.000Z'
+  await openApp(page)
+  await expect.poll(() => jobs.refreshes).toBeGreaterThanOrEqual(1)
+})
+
+test('needs attention lists next steps and applications that have stalled', async ({ page }) => {
+  await openApp(page)
+  const other = RESEARCH.us.find((c) => c.id !== ds.id)!
+  await writeSaved(page, {
+    [ds.id]: { status: 'Applied', statusChangedOn: '2026-09-20' }, // 18 days before the pinned date
+    [other.id]: { nextStep: 'Ask for an intro' },
+  })
+  await expect(view(page, 'Needs attention')).toContainText('2')
+  await view(page, 'Needs attention').click()
+  await expect(rows(page)).toHaveCount(2)
+  await page.getByRole('button', { name: ds.name, exact: true }).click()
+  await expect(page.getByRole('complementary', { name: ds.name }).getByText('Applied 18 days ago with no update')).toBeVisible()
+})

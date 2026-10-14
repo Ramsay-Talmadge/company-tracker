@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "stoke-space",
+    "name": "Stoke Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.stokespace.com/",
+    "summary": {
+      "value": "Reusable rockets: \"harnessing the power of full and rapid reusability with Nova, our 100% reusable rocket.\"",
+      "source": "https://www.stokespace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Kent",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.stokespace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The site lists addresses in Kent, WA; Moses Lake, WA; and Cape Canaveral, FL, without naming the headquarters."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.stokespace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.stokespace.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.stokespace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "agile-space",
+    "name": "Agile Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Agile Space Industries.",
+    "website": "https://agilespaceindustries.com/",
+    "summary": {
+      "value": "\"An in-space propulsion solution provider, specializing in additively manufactured hypergolic chemical systems.\"",
+      "source": "https://agilespaceindustries.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Durango",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://agilespaceindustries.com/",
+      "asOf": "2026-10-08",
+      "note": "The site reports a Durango headquarters expansion; a second address is in Mt Pleasant, PA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://agilespaceindustries.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://agilespaceindustries.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://agilespaceindustries.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "dawn-aerospace",
+    "name": "Dawn Aerospace",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.dawnaerospace.com/",
+    "summary": {
+      "value": "\"Develops reusable spaceplanes and refuellable satellite propulsion.\"",
+      "source": "https://www.dawnaerospace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Christchurch",
+        "country": "New Zealand"
+      },
+      "source": "https://job-boards.greenhouse.io/dawnaerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Christchurch."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://job-boards.greenhouse.io/dawnaerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "One open role is listed in Huntsville, Alabama; a US entity or office was not otherwise confirmed."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "dawnaerospace",
+      "url": "https://job-boards.greenhouse.io/dawnaerospace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/dawnaerospace",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York."
+    }
+  },
+  {
+    "id": "agnikul",
+    "name": "AgniKul",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: Agnikul Cosmos.",
+    "website": "https://www.agnikul.in/",
+    "summary": {
+      "value": "\"Designs and manufactures orbital-class launch vehicles powered by 3D-printed engines.\"",
+      "source": "https://www.agnikul.in/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://www.agnikul.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "City not stated on the pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.agnikul.in/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "orbit-fab",
+    "name": "Orbit Fab",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.orbitfab.com/",
+    "summary": {
+      "value": "\"In-space spacecraft refueling services.\"",
+      "source": "https://www.orbitfab.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Lafayette",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.orbitfab.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Colorado, USA Headquarters\"; a UK office in Harwell."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.orbitfab.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/orbitfab/jobs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.orbitfab.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "enpulsion",
+    "name": "ENPULSION",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.enpulsion.com/",
+    "summary": {
+      "value": "Electric propulsion systems for small satellites.",
+      "source": "https://www.enpulsion.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Wiener Neustadt",
+        "country": "Austria"
+      },
+      "source": "https://www.twoinstitute.com/ent/enpulsion/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.twoinstitute.com/ent/enpulsion/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "radian",
+    "name": "Radian",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Radian Aerospace.",
+    "website": "https://www.radianaerospace.com/",
+    "summary": {
+      "value": "Developing a single-stage-to-orbit spaceplane.",
+      "source": "https://www.radianaerospace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://en.wikipedia.org/wiki/Radian_Aerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://en.wikipedia.org/wiki/Radian_Aerospace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://radianaerospace.bamboohr.com/jobs/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.radianaerospace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York office on the company site."
+    }
+  },
+  {
+    "id": "space-forge",
+    "name": "Space Forge",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.spaceforge.com/",
+    "summary": {
+      "value": "\"An advanced materials company producing high-quality compound-semiconductor substrates, manufactured in the space environment.\"",
+      "source": "https://www.spaceforge.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "United Kingdom"
+      },
+      "source": "https://www.spaceforge.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A UK company (company number shown on the site); city not stated on the pages read."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.spaceforge.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Space Forge Inc. is a US company headquartered in Florida, incorporated in Delaware.\""
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.spaceforge.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.spaceforge.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "manastu-space",
+    "name": "Manastu Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://manastuspace.com/",
+    "summary": {
+      "value": "Green propulsion systems for satellites.",
+      "source": "https://manastuspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://manastuspace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "City not stated on the pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://manastuspace.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "cislunar",
+    "name": "CisLunar Industries",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "mapName": "CisLunar",
+    "website": "https://www.cislunarindustries.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.cislunarindustries.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Loveland",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://creativedestructionlab.com/companies/cislunar-industries/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://creativedestructionlab.com/companies/cislunar-industries/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.cislunarindustries.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.cislunarindustries.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "sidereus",
+    "name": "Sidereus Space Dynamics",
+    "mapName": "Sidereus",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.sidereus.space/",
+    "summary": {
+      "value": "Launch vehicle technology: \"one of Europe's most ambitious privately funded launch vehicle programs.\"",
+      "source": "https://www.sidereus.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Italy"
+      },
+      "source": "https://www.sidereus.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's Italian LinkedIn listing (Sidereus Space Dynamics srl); city not stated."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.sidereus.space/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "zenno",
+    "name": "Zenno Astronautics",
+    "mapName": "Zenno",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.zennoastronautics.com/",
+    "summary": {
+      "value": "\"Space Superconductor Company.\"",
+      "source": "https://www.zennoastronautics.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "New Zealand"
+      },
+      "source": "https://www.zennoastronautics.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country not stated on the pages read; widely described as a New Zealand company."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://jobs.ashbyhq.com/zenno",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The job board lists a role at an address in Torrance, CA; a US entity was not otherwise confirmed."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "zenno",
+      "url": "https://jobs.ashbyhq.com/zenno",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/zenno",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York."
+    }
+  },
+  {
+    "id": "aliena",
+    "name": "Aliena Pte Ltd",
+    "mapName": "Aliena",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.aliena.sg/",
+    "summary": {
+      "value": "Hall thruster systems for satellites.",
+      "source": "https://www.aliena.sg/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Singapore",
+        "country": "Singapore"
+      },
+      "source": "https://www.aliena.sg/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the company's Singapore web address and name (Pte Ltd)."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.aliena.sg/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "space-machines",
+    "name": "Space Machines",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Space Machines Company.",
+    "website": "https://www.spacemachines.com/",
+    "summary": {
+      "value": "\"Space security through autonomous threat detection and rapid response orbital vehicles.\"",
+      "source": "https://www.spacemachines.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney (Botany)",
+        "region": "NSW",
+        "country": "Australia"
+      },
+      "source": "https://apply.workable.com/spacemachines/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Botany, New South Wales."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://apply.workable.com/spacemachines/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site lists an address in Denver, CO; no US role is open."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "spacemachines",
+      "url": "https://apply.workable.com/spacemachines/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://apply.workable.com/spacemachines/",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York."
+    }
+  },
+  {
+    "id": "isar-aerospace",
+    "name": "Isar Aerospace",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://isaraerospace.com/",
+    "summary": {
+      "value": "Launch services: \"By enabling access to space.\"",
+      "source": "https://isaraerospace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Ottobrunn",
+        "country": "Germany"
+      },
+      "source": "https://job-boards.greenhouse.io/isaraerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Parsdorf and Ottobrunn, Bavaria)."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://job-boards.greenhouse.io/isaraerospace",
+      "asOf": "2026-10-08",
+      "note": "None of the 111 open roles is in the United States."
+    }
+  },
+  {
+    "id": "relativity-space",
+    "name": "Relativity Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.relativityspace.com/",
+    "summary": {
+      "value": "\"Builds reusable rockets that make access to space more reliable and routine.\"",
+      "source": "https://www.relativityspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Long Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/relativity",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Long Beach, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/relativity",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "relativity",
+      "url": "https://job-boards.greenhouse.io/relativity",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/relativity",
+      "asOf": "2026-10-08",
+      "note": "None of the roughly 350 open roles is in New York."
+    }
+  },
+  {
+    "id": "skyroot",
+    "name": "Skyroot",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: Skyroot Aerospace.",
+    "website": "https://www.skyroot.in/",
+    "summary": {
+      "value": "On-demand space launch vehicles.",
+      "source": "https://www.skyroot.in/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Hyderabad",
+        "region": "Telangana",
+        "country": "India"
+      },
+      "source": "https://www.skyroot.in/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.skyroot.in/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "reaction-dynamics",
+    "name": "Reaction Dynamics",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.reactiondynamics.space/",
+    "summary": {
+      "value": "\"A new generation of rocket.\"",
+      "source": "https://www.reactiondynamics.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Canada"
+      },
+      "source": "https://www.reactiondynamics.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country not stated on the pages read; known as a Quebec company, not confirmed here."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.reactiondynamics.space/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "impulse-space",
+    "name": "Impulse Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.impulsespace.com/",
+    "summary": {
+      "value": "\"Efficient in-space mobility that moves payloads from low Earth orbit to any destination.\"",
+      "source": "https://www.impulsespace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://dealroom.co/companies/impulse-space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://dealroom.co/companies/impulse-space/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.impulsespace.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.impulsespace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "inversion",
+    "name": "Inversion",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Also written Inversion Space.",
+    "website": "https://www.inversionspace.com/",
+    "summary": {
+      "value": "\"Making Space a Transportation Layer for Earth.\"",
+      "source": "https://www.inversionspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles (Playa Vista)",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/inversionspace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where nearly every role is in Playa Vista, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/inversionspace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "inversionspace",
+      "url": "https://job-boards.greenhouse.io/inversionspace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/inversionspace",
+      "asOf": "2026-10-08",
+      "note": "None of the 81 open roles is in New York."
+    }
+  },
+  {
+    "id": "portal-space",
+    "name": "Portal Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Portal Space Systems. The address portalspace.com belongs to a different business.",
+    "summary": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not confirmed."
+    },
+    "hq": {
+      "value": {
+        "city": "Bothell",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/portalspacesystems",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is in Bothell, WA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/portalspacesystems",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "portalspacesystems",
+      "url": "https://job-boards.greenhouse.io/portalspacesystems",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/portalspacesystems",
+      "asOf": "2026-10-08",
+      "note": "None of the 17 open roles is in New York."
+    }
+  },
+  {
+    "id": "magdrive",
+    "name": "Magdrive",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://magdrive.space/",
+    "summary": {
+      "value": null,
+      "source": "https://magdrive.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "country": "United Kingdom"
+      },
+      "source": "https://magdrive.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's UK LinkedIn listing (Magdrive Ltd); city not stated."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://magdrive.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "vast",
+    "name": "Vast",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.vastspace.com/",
+    "summary": {
+      "value": "Commercial space stations: \"Building Next-Generation Space Infrastructure.\"",
+      "source": "https://www.vastspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Long Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.vastspace.com/",
+      "asOf": "2026-10-08",
+      "note": "Addresses on the site: Long Beach, Hawthorne and Mojave, CA; Washington, DC; Houston, TX."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vastspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "vast",
+      "url": "https://job-boards.greenhouse.io/vast",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/vast",
+      "asOf": "2026-10-08",
+      "note": "None of the 200 open roles is in New York."
+    }
+  },
+  {
+    "id": "varda",
+    "name": "Varda",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Varda Space Industries.",
+    "website": "https://www.varda.com/",
+    "summary": {
+      "value": "In-space manufacturing: \"Space born, Earth bound.\"",
+      "source": "https://www.varda.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.varda.com/",
+      "asOf": "2026-10-08",
+      "note": "The site also mentions an office in Washington, D.C."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.varda.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "vardaspace",
+      "url": "https://job-boards.greenhouse.io/vardaspace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/vardaspace",
+      "asOf": "2026-10-08",
+      "note": "None of the 111 open roles is in New York."
+    }
+  },
+  {
+    "id": "gravitics",
+    "name": "Gravitics",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.gravitics.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.gravitics.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Marysville",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/graviticsinc",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Greater Seattle and Marysville, Washington; some Denver)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/graviticsinc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "graviticsinc",
+      "url": "https://job-boards.greenhouse.io/graviticsinc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/graviticsinc",
+      "asOf": "2026-10-08",
+      "note": "None of the 22 open roles is in New York."
+    }
+  },
+  {
+    "id": "space-kinetic",
+    "name": "Space Kinetic",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.spacekinetic.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.spacekinetic.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/spacekinetic",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is in El Segundo, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/spacekinetic",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "spacekinetic",
+      "url": "https://job-boards.greenhouse.io/spacekinetic",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/spacekinetic",
+      "asOf": "2026-10-08",
+      "note": "None of the 44 open roles is in New York."
+    }
+  },
+  {
+    "id": "argo-space",
+    "name": "Argo Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Argo Space Corp.",
+    "website": "https://www.argospace.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.argospace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/argo-space",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/argo-space",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.argospace.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.argospace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "spacefields",
+    "name": "SpaceFields",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://spacefields.in/",
+    "summary": {
+      "value": null,
+      "source": "https://spacefields.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://spacefields.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "City not stated on the pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://spacefields.in/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "sierra-space",
+    "name": "Sierra Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.sierraspace.com/",
+    "summary": {
+      "value": "\"A Defense Tech leader developing satellites, subsystems, spaceplanes, hypersonics & infrastructure for national security.\"",
+      "source": "https://www.sierraspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Louisville",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.sierraspace.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquartered in Colorado\"; other addresses in Madison, WI; Arlington, VA; Durham, NC."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.sierraspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.sierraspace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "auriga-space",
+    "name": "Auriga Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.aurigaspace.com/",
+    "summary": {
+      "value": "\"Electromagnetic Launch for Space and Defense.\"",
+      "source": "https://www.aurigaspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Garden Grove",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.aurigaspace.com/",
+      "asOf": "2026-10-08",
+      "note": "A job listing on the site refers to \"our headquarters in Garden Grove, California\"."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.aurigaspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.aurigaspace.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.aurigaspace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "orbital-operations",
+    "name": "Orbital Operations",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "summary": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site did not answer."
+    },
+    "hq": {
+      "value": {
+        "city": "Long Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/orbitaloperations",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is in Long Beach, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/orbitaloperations",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "orbitaloperations",
+      "url": "https://job-boards.greenhouse.io/orbitaloperations",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/orbitaloperations",
+      "asOf": "2026-10-08",
+      "note": "None of the 5 open roles is in New York."
+    }
+  },
+  {
+    "id": "orbotix",
+    "name": "Orbotix",
+    "nameCheck": "not-found",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "pending",
+    "nameNote": "No space company called Orbotix was found. The only company by that name is the maker of Sphero toy robots (now Sphero). The name may have been misread from the map; please check it."
+  },
+  {
+    "id": "exlabs",
+    "name": "ExLabs",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://exlabs.space/",
+    "summary": {
+      "value": "\"Full-stack deep space mission services\", including rideshare missions to asteroids.",
+      "source": "https://exlabs.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Long Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://lbpost.com/news/business/asteroid-mining-exlabs-long-beach",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://lbpost.com/news/business/asteroid-mining-exlabs-long-beach",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Contact through exlabs.space.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://exlabs.space/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "catalyx-space",
+    "name": "Catalyx Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.catalyx.space/",
+    "summary": {
+      "value": null,
+      "source": "https://www.catalyx.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://www.catalyx.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's Indian job board; city not stated."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.catalyx.space/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "revolution-space",
+    "name": "Revolution Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://revolutionspace.com/",
+    "summary": {
+      "value": null,
+      "source": "https://revolutionspace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not read."
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/revolution-space",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/revolution-space",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://revolutionspace.com/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://revolutionspace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  },
+  {
+    "id": "max-space",
+    "name": "Max Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.max.space/",
+    "summary": {
+      "value": null,
+      "source": "https://www.max.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site did not answer. Search results describe expandable space habitats."
+    },
+    "hq": {
+      "value": {
+        "city": "Cape Canaveral",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://commercialspace.org/member/max-space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://commercialspace.org/member/max-space/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.max.space/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.max.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  }
+]

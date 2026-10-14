@@ -1,0 +1,752 @@
+[
+  {
+    "id": "cambium",
+    "name": "Cambium",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://cambium-usa.com/",
+    "summary": {
+      "value": null,
+      "source": "https://cambium-usa.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not read. Search results describe an advanced-materials company building defense products."
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinla.com/company/cambium",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinla.com/company/cambium",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://cambium-usa.com/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://cambium-usa.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  },
+  {
+    "id": "hypercraft",
+    "name": "Hypercraft",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://hypercraft.systems/",
+    "summary": {
+      "value": "\"Builds the open-architecture platform for ground defense, delivering intelligent, software-defined UGVs.\"",
+      "source": "https://hypercraft.systems/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://hypercraft.systems/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://hypercraft.systems/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Contact through hypercraft.systems.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://hypercraft.systems/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "red-6",
+    "name": "Red 6",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Also written Red 6 AR.",
+    "website": "https://red6ar.com/",
+    "summary": {
+      "value": "Augmented reality for flight training: \"AR technology that works outdoors.\"",
+      "source": "https://red6ar.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://red6ar.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read; most open roles are in Denver, with some in Santa Monica."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/Red6",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "Red6",
+      "url": "https://jobs.ashbyhq.com/Red6",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/Red6",
+      "asOf": "2026-10-08",
+      "note": "None of the 14 open roles is in New York."
+    }
+  },
+  {
+    "id": "atomic-6",
+    "name": "ATOMIC-6",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://atomic-6.com/",
+    "summary": {
+      "value": "Composite materials: \"The World's Finest Composite Solutions.\"",
+      "source": "https://atomic-6.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://builtin.com/company/atomic-6",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://builtin.com/company/atomic-6",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/atomic-6.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://atomic-6.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "mesodyne",
+    "name": "Mesodyne",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.mesodyne.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.mesodyne.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Somerville",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/mesodyne",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/mesodyne",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.mesodyne.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.mesodyne.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "machina-labs",
+    "name": "Machina Labs",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://machinalabs.ai/",
+    "summary": {
+      "value": "\"Intelligent, software-defined factories that deliver complex metal structures for aerospace, defense, and advanced mobility programs.\"",
+      "source": "https://machinalabs.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Chatsworth",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://machinalabs.ai/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://machinalabs.ai/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "MachinaLabs",
+      "url": "https://jobs.lever.co/MachinaLabs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/MachinaLabs",
+      "asOf": "2026-10-08",
+      "note": "All 29 open roles are in Chatsworth, CA."
+    }
+  },
+  {
+    "id": "hadrian",
+    "name": "Hadrian",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.hadrian.co/",
+    "summary": {
+      "value": "Automated precision manufacturing: \"rapidly scaling our country's manufacturing output through advanced software, automation, and human skill.\"",
+      "source": "https://www.hadrian.co/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/hadrian-automation",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where roles are listed in Los Angeles, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/hadrian-automation",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "hadrian-automation",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/hadrian-automation",
+      "asOf": "2026-10-08",
+      "note": "None of the 138 open roles is in New York."
+    }
+  },
+  {
+    "id": "karman",
+    "name": "Karman",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Karman Space & Defense.",
+    "website": "https://karman-sd.com/",
+    "summary": {
+      "value": "\"Concept-to-production solutions for Defense and Space missions.\"",
+      "source": "https://karman-sd.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://karman-sd.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not confirmed from the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://karman-sd.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://karman-sd.com/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://karman-sd.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "cosmic-shielding",
+    "name": "Cosmic Shielding",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Its site now redirects to cosmicsystems.com.",
+    "website": "https://www.cosmicsystems.com/",
+    "summary": {
+      "value": "Radiation shielding: \"The new standard in radiation shielding.\"",
+      "source": "https://www.cosmicsystems.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.cosmicsystems.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cosmicsystems.com/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "cosmic-shielding",
+      "url": "https://apply.workable.com/cosmic-shielding/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://apply.workable.com/cosmic-shielding/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "fabri",
+    "name": "Fabri",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "summary": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not found. Search results describe software-defined investment casting foundries for aerospace and defense parts."
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://pitchbook.com/profiles/company/529868-80",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://pitchbook.com/profiles/company/529868-80",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No official site or careers page was found.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://pitchbook.com/profiles/company/529868-80",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against a company site; no official site was found. The source is the page the headquarters lead came from."
+    }
+  },
+  {
+    "id": "antares",
+    "name": "Antares",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Also written Antares Nuclear or Antares Industries.",
+    "website": "https://antaresindustries.com/",
+    "summary": {
+      "value": "\"Factory-produced, deployable fission microreactors to provide strategic energy for mission-critical systems.\"",
+      "source": "https://antaresindustries.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/Antares",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Los Angeles."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/Antares",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "Antares",
+      "url": "https://jobs.ashbyhq.com/Antares",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/Antares",
+      "asOf": "2026-10-08",
+      "note": "None of the 87 open roles is in New York."
+    }
+  },
+  {
+    "id": "chariot",
+    "name": "Chariot",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Chariot Defense.",
+    "website": "https://www.chariotdefense.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.chariotdefense.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company page read carries no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "San Bruno",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/chariotdefense",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where roles are listed in San Bruno, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/chariotdefense",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "chariotdefense",
+      "url": "https://job-boards.greenhouse.io/chariotdefense",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/chariotdefense",
+      "asOf": "2026-10-08",
+      "note": "None of the 9 open roles is in New York."
+    }
+  },
+  {
+    "id": "volund",
+    "name": "Volund",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Volund Manufacturing.",
+    "website": "https://www.volundmfg.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.volundmfg.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not read. Search results describe a maker of small turbojet engines for missiles and unmanned aircraft."
+    },
+    "hq": {
+      "value": {
+        "city": "Huntington Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.citybiz.co/article/858659/volund-manufacturing-raises-12-million-seed-round-to-scale-defense-propulsion-production/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.citybiz.co/article/858659/volund-manufacturing-raises-12-million-seed-round-to-scale-defense-propulsion-production/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.volundmfg.com/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.volundmfg.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  },
+  {
+    "id": "vulcan-elements",
+    "name": "Vulcan Elements",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://vulcanelements.com/",
+    "summary": {
+      "value": "\"Manufactures rare earth magnets for EVs and defense.\"",
+      "source": "https://vulcanelements.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Research Triangle Park",
+        "region": "NC",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/vulcanelements",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Research Triangle Park and Benson, NC)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/vulcanelements",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "vulcanelements",
+      "url": "https://job-boards.greenhouse.io/vulcanelements",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/vulcanelements",
+      "asOf": "2026-10-08",
+      "note": "None of the 56 open roles is in New York."
+    }
+  },
+  {
+    "id": "rivet",
+    "name": "Rivet",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Rivet Industries.",
+    "website": "https://www.rivet.us/",
+    "summary": {
+      "value": "\"Mobile, connected toolsets so frontline pros and their organizations can solve the world's toughest work challenges.\"",
+      "source": "https://www.rivet.us/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Washington",
+        "region": "DC",
+        "country": "United States"
+      },
+      "source": "https://www.employbl.com/companies/rivet-industries",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; open roles are in San Jose, CA and Washington, DC."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.employbl.com/companies/rivet-industries",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "rivet",
+      "url": "https://jobs.ashbyhq.com/rivet",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/rivet",
+      "asOf": "2026-10-08",
+      "note": "None of the 26 open roles is in New York."
+    }
+  },
+  {
+    "id": "union",
+    "name": "UNION",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: UNION Technologies.",
+    "summary": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not found. Search results describe automated munitions factories, starting with 155mm artillery shells."
+    },
+    "hq": {
+      "value": {
+        "city": "Dallas",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://dallasinnovates.com/dallas-based-union-launches-from-stealth-with-50m-and-factories-as-a-stockpile-defense-manufacturing-mission/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://dallasinnovates.com/dallas-based-union-launches-from-stealth-with-50m-and-factories-as-a-stockpile-defense-manufacturing-mission/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No official site or careers page was found.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://dallasinnovates.com/dallas-based-union-launches-from-stealth-with-50m-and-factories-as-a-stockpile-defense-manufacturing-mission/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against a company site; no official site was found. The source is the page the headquarters lead came from."
+    }
+  }
+]

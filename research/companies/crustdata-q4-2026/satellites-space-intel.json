@@ -1,0 +1,1476 @@
+[
+  {
+    "id": "cesiumastro",
+    "name": "CesiumAstro",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.cesiumastro.com/",
+    "summary": {
+      "value": "\"Communications Systems for Space, Air, and Ground Missions.\"",
+      "source": "https://www.cesiumastro.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bee Cave (Austin)",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.cesiumastro.com/",
+      "asOf": "2026-10-08",
+      "note": "The site describes its Texas location in Bee Cave, near Austin; the job board also lists Westminster, CO and El Segundo, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cesiumastro.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "CesiumAstro",
+      "url": "https://jobs.lever.co/CesiumAstro",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/CesiumAstro",
+      "asOf": "2026-10-08",
+      "note": "None of the roughly 330 open roles is in New York."
+    }
+  },
+  {
+    "id": "capella",
+    "name": "Capella",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Capella Space.",
+    "website": "https://www.capellaspace.com/",
+    "summary": {
+      "value": "Radar satellite imagery: \"Trusted All-Weather Earth Intelligence from Space.\"",
+      "source": "https://www.capellaspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.capellaspace.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Headquarters in San Francisco and Boulder County, Colorado.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.capellaspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.capellaspace.com/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.capellaspace.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "pixxel",
+    "name": "Pixxel",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.pixxel.space/",
+    "summary": {
+      "value": "\"A space data company and spacecraft manufacturer redefining Earth observation through high-resolution hyperspectral imaging.\"",
+      "source": "https://www.pixxel.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "India"
+      },
+      "source": "https://www.pixxel.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The site lists Bengaluru and El Segundo, CA addresses without naming the headquarters."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.pixxel.space/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists an address in El Segundo, CA."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.pixxel.space/careers",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.pixxel.space/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "loft-orbital",
+    "name": "Loft Orbital",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://loftorbital.com/",
+    "summary": {
+      "value": "\"Builds space infrastructure to let any company, government, or institution harness the benefits of space.\"",
+      "source": "https://loftorbital.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://loftorbital.com/",
+      "asOf": "2026-10-08",
+      "note": "The site lists San Francisco, CA and Golden, CO addresses; many roles are in Toulouse, France."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://loftorbital.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "loftorbital",
+      "url": "https://jobs.lever.co/loftorbital",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/loftorbital",
+      "asOf": "2026-10-08",
+      "note": "None of the 58 open roles is in New York."
+    }
+  },
+  {
+    "id": "aerospacelab",
+    "name": "Aerospacelab",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.aerospacelab.com/",
+    "summary": {
+      "value": "Satellite platforms and constellations: \"makes access to space scalable.\"",
+      "source": "https://www.aerospacelab.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Belgium"
+      },
+      "source": "https://www.aerospacelab.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country not stated on the pages read; known as a Belgian company, not confirmed here."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://bisnow.com/news/los-angeles/industrial/aerospacelab-lease-torrance-headquarters-manufacturing-satellites-126022",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result reports a US headquarters and factory in Torrance, CA; the page was not opened."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.aerospacelab.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.aerospacelab.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "slingshot",
+    "name": "Slingshot",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Slingshot Aerospace.",
+    "website": "https://www.slingshot.space/",
+    "summary": {
+      "value": "\"Space Ops Intelligence.\"",
+      "source": "https://www.slingshot.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.slingshot.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "\"Remote-first culture with offices in Windsor, CO and Cornwall, UK\"; no headquarters named."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.slingshot.space/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "slingshot-aerospace",
+      "url": "https://jobs.ashbyhq.com/slingshot-aerospace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/slingshot-aerospace",
+      "asOf": "2026-10-08",
+      "note": "None of the 13 open roles is in New York."
+    }
+  },
+  {
+    "id": "leolabs",
+    "name": "LeoLabs",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://leolabs.space/",
+    "summary": {
+      "value": "\"Orbital Intelligence operators need to detect, track, characterize, and respond to threats in space.\"",
+      "source": "https://leolabs.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Menlo Park",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/leolabsinc",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Menlo Park, CA; remote; Denver, CO)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/leolabsinc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "leolabsinc",
+      "url": "https://job-boards.greenhouse.io/leolabsinc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/leolabsinc",
+      "asOf": "2026-10-08",
+      "note": "None of the 25 open roles is in New York."
+    }
+  },
+  {
+    "id": "kuva-space",
+    "name": "Kuva Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://kuvaspace.com/en",
+    "summary": {
+      "value": "Hyperspectral satellite network: \"near real-time intelligence from space.\"",
+      "source": "https://kuvaspace.com/en",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Finland"
+      },
+      "source": "https://kuvaspace.com/en",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country from a search result; not stated on the pages read."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://satellitemarkets.com/executive-moves/kuva-space-appoints-jerry-welsh-head-us-office",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "A search result reports a US business arm in Fairfax, Virginia; the page was not opened."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://kuvaspace.com/en/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://kuvaspace.com/en",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "array-labs",
+    "name": "Array Labs",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.arraylabs.io/",
+    "summary": {
+      "value": "\"Creates powerful, modular, and flexible radar systems designed for mass production\" for space.",
+      "source": "https://www.arraylabs.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Redwood City",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/arraylabs.io",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where nearly every role is in Redwood City, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/arraylabs.io",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "arraylabs.io",
+      "url": "https://jobs.lever.co/arraylabs.io",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/arraylabs.io",
+      "asOf": "2026-10-08",
+      "note": "None of the 36 open roles is in New York."
+    }
+  },
+  {
+    "id": "simera-sense",
+    "name": "Simera Sense",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://simera-sense.com/",
+    "summary": {
+      "value": "Satellite imaging cameras and optical payloads.",
+      "source": "https://simera-sense.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Leuven",
+        "country": "Belgium"
+      },
+      "source": "https://simera-sense.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Leuven, Belgium: Global headquarters\"; engineering in Cape Town, South Africa; an office in Toulouse, France."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://simera-sense.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists offices in Belgium, South Africa and France only."
+    }
+  },
+  {
+    "id": "aldoria",
+    "name": "Aldoria",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.aldoria.com/",
+    "summary": {
+      "value": "Space situational awareness: \"Protecting space assets.\"",
+      "source": "https://www.aldoria.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "France"
+      },
+      "source": "https://www.aldoria.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country not stated on the pages read; known as a French company, not confirmed here."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.aldoria.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists an address on Barton Springs Rd, Austin, Texas."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.aldoria.com/join-us/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.aldoria.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "scepter",
+    "name": "SCEPTER",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Styled Scepter.",
+    "website": "https://sceptercorp.com/",
+    "summary": {
+      "value": "\"Multi-sensor atmospheric and Earth-observation intelligence to detect anomalies in real time.\"",
+      "source": "https://sceptercorp.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://sceptercorp.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the page read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://sceptercorp.com/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/scepterair.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://sceptercorp.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "thorium-space",
+    "name": "Thorium Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://thorium.space/",
+    "summary": {
+      "value": null,
+      "source": "https://thorium.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not read. Search results describe a builder of satellite telecommunications systems."
+    },
+    "hq": {
+      "value": {
+        "city": "Wroclaw",
+        "country": "Poland"
+      },
+      "source": "https://www.vcbacked.co/company/thorium-space",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.vcbacked.co/company/thorium-space",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "novo-space",
+    "name": "Novo Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.novo.space/",
+    "summary": {
+      "value": "\"High performance space systems.\"",
+      "source": "https://www.novo.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.novo.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.novo.space/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://novospace.bamboohr.com/jobs/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.novo.space/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "supersharp",
+    "name": "SuperSharp",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.supersharp.space/",
+    "summary": {
+      "value": "Space telescopes for Earth observation: \"a space tech company based in Cambridge, UK.\"",
+      "source": "https://www.supersharp.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.supersharp.space/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.supersharp.space/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "kayhan-space",
+    "name": "Kayhan Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://kayhan.space/",
+    "summary": {
+      "value": "\"Next-generation automation to satellite operations and spaceflight safety.\"",
+      "source": "https://kayhan.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://kayhan.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://kayhan.space/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://kayhan.breezy.hr/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://kayhan.space/",
+      "asOf": "2026-10-08",
+      "note": "No New York office on the company site."
+    }
+  },
+  {
+    "id": "predasar",
+    "name": "PredaSAR",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.predasar.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.predasar.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site did not answer. Search results describe a radar-satellite data provider."
+    },
+    "hq": {
+      "value": {
+        "city": "Melbourne",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://craft.co/predasar",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://craft.co/predasar",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "The company site did not answer; no careers page was found.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.predasar.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  },
+  {
+    "id": "true-anomaly",
+    "name": "True Anomaly",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.trueanomaly.space/",
+    "summary": {
+      "value": "\"Delivering Decisive Capabilities for Space Superiority.\"",
+      "source": "https://www.trueanomaly.space/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/trueanomalyinc",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board (Denver, CO and Long Beach, CA)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/trueanomalyinc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "trueanomalyinc",
+      "url": "https://job-boards.greenhouse.io/trueanomalyinc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/trueanomalyinc",
+      "asOf": "2026-10-08",
+      "note": "None of the roughly 200 open roles is in New York."
+    }
+  },
+  {
+    "id": "k2-space",
+    "name": "K2 Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.k2space.com/",
+    "summary": {
+      "value": "\"Building the largest satellites in orbit\": high-power satellite platforms.",
+      "source": "https://www.k2space.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.k2space.com/",
+      "asOf": "2026-10-08",
+      "note": "The site lists a Torrance, CA address and reports an engineering office in the Seattle area."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.k2space.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.k2space.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.k2space.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "apex",
+    "name": "Apex",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.apexspace.com/",
+    "summary": {
+      "value": "\"Productized Satellite Platforms.\"",
+      "source": "https://www.apexspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/apex-technology-inc",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where nearly every role is in Los Angeles."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/apex-technology-inc",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "apex-technology-inc",
+      "url": "https://jobs.ashbyhq.com/apex-technology-inc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/apex-technology-inc",
+      "asOf": "2026-10-08",
+      "note": "None of the 131 open roles is in New York."
+    }
+  },
+  {
+    "id": "constellr",
+    "name": "constellr",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.constellr.com/",
+    "summary": {
+      "value": "Thermal imaging from space: \"The world's most accurate thermal intelligence.\"",
+      "source": "https://www.constellr.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "Germany"
+      },
+      "source": "https://www.constellr.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's German job board (constellr GmbH); city not stated."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.constellr.com/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists an address in Washington, DC."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://job-boards.eu.greenhouse.io/constellrgmbh",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.constellr.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "digantara",
+    "name": "Digantara",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.digantara.co.in/",
+    "summary": {
+      "value": "\"A space surveillance and intelligence company delivering advanced detection, tracking, and analytics.\"",
+      "source": "https://www.digantara.co.in/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "India"
+      },
+      "source": "https://www.digantara.co.in/",
+      "asOf": "2026-10-08",
+      "note": "Other addresses on the site: Singapore and Colorado Springs, CO."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.digantara.co.in/",
+      "asOf": "2026-10-08",
+      "note": "The company site lists an address in Colorado Springs, CO."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.digantara.co.in/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.digantara.co.in/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "galaxeye",
+    "name": "GalaxEye",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.galaxeye.space/",
+    "summary": {
+      "value": "Earth-observation satellites combining optical and radar imaging.",
+      "source": "https://www.galaxeye.space/",
+      "asOf": "2026-10-08",
+      "note": "Summarised from the site title, \"World's First OptoSAR EO Satellite\"."
+    },
+    "hq": {
+      "value": {
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "India"
+      },
+      "source": "https://www.galaxeye.space/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.galaxeye.space/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "look-up",
+    "name": "Look Up",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Also written Look Up Space.",
+    "website": "https://www.lookupspace.com/",
+    "summary": {
+      "value": "Space situational awareness, using ground-based space surveillance radars.",
+      "source": "https://www.lookupspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Paris",
+        "country": "France"
+      },
+      "source": "https://www.lookupspace.com/",
+      "asOf": "2026-10-08",
+      "note": "\"Based in Paris and Toulouse.\""
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.lookupspace.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "turion",
+    "name": "Turion",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Turion Space.",
+    "website": "https://www.turionspace.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.turionspace.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description beyond a slogan."
+    },
+    "hq": {
+      "value": {
+        "city": "Irvine",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/turion-space",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, whose one open role is in Irvine, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/turion-space",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "turion-space",
+      "url": "https://jobs.ashbyhq.com/turion-space",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/turion-space",
+      "asOf": "2026-10-08",
+      "note": "No role lists New York."
+    }
+  },
+  {
+    "id": "spaceflux",
+    "name": "Spaceflux",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.spaceflux.io/",
+    "summary": {
+      "value": "\"Optical Space Intelligence\": space situational awareness from a global network of optical sensors.",
+      "source": "https://www.spaceflux.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "country": "United Kingdom"
+      },
+      "source": "https://creativedestructionlab.com/companies/spaceflux-ltd/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened; city not confirmed."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://creativedestructionlab.com/companies/spaceflux-ltd/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "proteus-space",
+    "name": "Proteus Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.proteus.space/",
+    "summary": {
+      "value": null,
+      "source": "https://www.proteus.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site did not answer. Search results describe rapid custom satellite design."
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.einpresswire.com/article/660702526/proteus-space-raises-4-2-million-and-opens-rapid-satellite-facility-in-la",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.einpresswire.com/article/660702526/proteus-space-raises-4-2-million-and-opens-rapid-satellite-facility-in-la",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "The company site did not answer; no careers page was found.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.proteus.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  },
+  {
+    "id": "fossa",
+    "name": "FOSSA",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: FOSSA Systems.",
+    "website": "https://fossa.systems/",
+    "summary": {
+      "value": "Satellite IoT connectivity.",
+      "source": "https://fossa.systems/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Madrid",
+        "country": "Spain"
+      },
+      "source": "https://www.twoinstitute.com/ent/fossa-systems/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.twoinstitute.com/ent/fossa-systems/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site; it reports a new office in Japan."
+    }
+  },
+  {
+    "id": "albedo",
+    "name": "Albedo",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://albedo.com/",
+    "summary": {
+      "value": null,
+      "source": "https://albedo.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Broomfield",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/albedo",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is in Broomfield, CO."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/albedo",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "albedo",
+      "url": "https://job-boards.greenhouse.io/albedo",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/albedo",
+      "asOf": "2026-10-08",
+      "note": "None of the 6 open roles is in New York."
+    }
+  },
+  {
+    "id": "muon-space",
+    "name": "Muon Space",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.muonspace.com/",
+    "summary": {
+      "value": "\"Design, build, and operate mission-optimized satellite constellations.\"",
+      "source": "https://www.muonspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Jose",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.muonspace.com/",
+      "asOf": "2026-10-08",
+      "note": "\"San Jose, CA Headquarters and Production Facility\"; also Mountain View, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.muonspace.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "muonspace",
+      "url": "https://job-boards.greenhouse.io/muonspace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/muonspace",
+      "asOf": "2026-10-08",
+      "note": "None of the roughly 137 open roles is in New York."
+    }
+  },
+  {
+    "id": "northwood",
+    "name": "Northwood",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Also written Northwood Space.",
+    "website": "https://www.northwoodspace.io/",
+    "summary": {
+      "value": "Ground infrastructure for space missions; site tagline \"Take space missions further faster\".",
+      "source": "https://www.northwoodspace.io/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/NorthwoodSpace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Torrance, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/NorthwoodSpace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "NorthwoodSpace",
+      "url": "https://jobs.ashbyhq.com/NorthwoodSpace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/NorthwoodSpace",
+      "asOf": "2026-10-08",
+      "note": "None of the 72 open roles is in New York."
+    }
+  },
+  {
+    "id": "starcloud",
+    "name": "Starcloud",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.starcloud.com/",
+    "summary": {
+      "value": "\"Data Centers in Space.\"",
+      "source": "https://www.starcloud.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Redmond",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.starcloud.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.starcloud.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/starcloudinc.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.starcloud.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "lux-aeterna",
+    "name": "Lux Aeterna",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.luxaeterna.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.luxaeterna.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.luxaeterna.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.luxaeterna.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://luxaeterna.applytojob.com/apply",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.luxaeterna.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York location on the company site."
+    }
+  },
+  {
+    "id": "piersight",
+    "name": "PierSight",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: PierSight Space.",
+    "website": "https://www.piersight.space/",
+    "summary": {
+      "value": null,
+      "source": "https://www.piersight.space/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site did not answer. Search results describe radar satellites for maritime monitoring."
+    },
+    "hq": {
+      "value": {
+        "city": "Ahmedabad",
+        "region": "Gujarat",
+        "country": "India"
+      },
+      "source": "https://elevationcapital.com/piersight",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://elevationcapital.com/piersight",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  }
+]

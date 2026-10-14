@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "orqa-fpv",
+    "name": "Orqa FPV",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Also written Orqa.",
+    "website": "https://orqafpv.com/",
+    "summary": {
+      "value": "FPV drones and aerial robotics.",
+      "source": "https://orqafpv.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Osijek",
+        "country": "Croatia"
+      },
+      "source": "https://orqafpv.com/",
+      "asOf": "2026-10-08",
+      "note": "The site says the company is located in Osijek, where its development and production are based."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://orqafpv.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "elroy-air",
+    "name": "Elroy Air",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://elroyair.com/",
+    "summary": {
+      "value": "\"We develop autonomous heavy-cargo drones to enable delivery of critical cargo for defense, commercial, and rapid response.\"",
+      "source": "https://elroyair.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Byron",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/elroyair",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where every role is in Byron, CA; headquarters not stated on the pages read."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/elroyair",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "elroyair",
+      "url": "https://jobs.lever.co/elroyair",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/elroyair",
+      "asOf": "2026-10-08",
+      "note": "None of the 7 open roles is in New York."
+    }
+  },
+  {
+    "id": "kelluu",
+    "name": "Kelluu",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://kelluu.com/",
+    "summary": {
+      "value": "Autonomous airships for persistent aerial data.",
+      "source": "https://kelluu.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Joensuu",
+        "country": "Finland"
+      },
+      "source": "https://jobs.ashbyhq.com/kelluu",
+      "asOf": "2026-10-08",
+      "note": "The job board names \"Joensuu HQ\"."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://jobs.ashbyhq.com/kelluu",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "pdw",
+    "name": "PDW",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Performance Drone Works.",
+    "website": "https://www.pdw.ai/",
+    "summary": {
+      "value": "\"Mission-ready drones and aerial robotic systems for defense and public safety, engineered, tested and built at scale in the U.S.\"",
+      "source": "https://www.pdw.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Huntsville",
+        "region": "AL",
+        "country": "United States"
+      },
+      "source": "https://www.waff.com/2025/08/20/pdw-hosts-ribbon-cutting-new-huntsville-drone-manufacturing-facility/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.waff.com/2025/08/20/pdw-hosts-ribbon-cutting-new-huntsville-drone-manufacturing-facility/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/pdwcareers/jobs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.pdw.ai/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "kepler-aero",
+    "name": "Kepler Aero",
+    "nameCheck": "not-found",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "pending",
+    "nameNote": "No drone company called Kepler Aero was found. Two different companies called Kepler Aerospace exist (one in Bengaluru building satellites, one at kepleraero.com running ground stations and satellite subsystems), and neither is a clear match for the Drones sector. Please check the map."
+  },
+  {
+    "id": "dronehub",
+    "name": "Dronehub",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://dronehub.ai/",
+    "summary": {
+      "value": "Autonomous drone-in-a-box systems, sold or licensed.",
+      "source": "https://dronehub.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Research Triangle",
+        "region": "NC",
+        "country": "United States"
+      },
+      "source": "https://dronehub.ai/",
+      "asOf": "2026-10-08",
+      "note": "\"Founded 2015 in Aviation Valley, Rzeszów. Today, US-owned and headquartered in the Research Triangle, North Carolina.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://dronehub.ai/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. Contact through dronehub.ai.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://dronehub.ai/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "auterion",
+    "name": "Auterion",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://auterion.com/",
+    "summary": {
+      "value": "\"The leading platform for autonomous systems.\"",
+      "source": "https://auterion.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://auterion.com/",
+      "asOf": "2026-10-08",
+      "note": "The site lists an Arlington, VA address; the job board also lists Munich and Zurich."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://auterion.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "auterion",
+      "url": "https://job-boards.greenhouse.io/auterion",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/auterion",
+      "asOf": "2026-10-08",
+      "note": "None of the 19 open roles is in New York."
+    }
+  },
+  {
+    "id": "merlin",
+    "name": "Merlin",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Merlin Labs.",
+    "website": "https://merlinlabs.com/",
+    "summary": {
+      "value": "Autonomous flight: \"Building Autonomous Aerospace today.\"",
+      "source": "https://merlinlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://merlinlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://merlinlabs.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "merlinlabs",
+      "url": "https://jobs.lever.co/merlinlabs",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/merlinlabs",
+      "asOf": "2026-10-08",
+      "note": "None of the 26 open roles is in New York."
+    }
+  },
+  {
+    "id": "xtend",
+    "name": "XTEND",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://xtend.me/",
+    "summary": {
+      "value": "\"The operating system for physical AI, powering autonomous robotic platforms for commercial security, homeland security, and defense.\"",
+      "source": "https://xtend.me/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Tampa",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://xtend.me/",
+      "asOf": "2026-10-08",
+      "note": "The site lists \"Headquarters Tampa, Florida, USA\", with operations in the United Kingdom, Latvia and elsewhere."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://xtend.me/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://xtend.me/careers/",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://xtend.me/",
+      "asOf": "2026-10-08",
+      "note": "No New York office listed on the company site."
+    }
+  },
+  {
+    "id": "heven-aerotech",
+    "name": "Heven AeroTech",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://hevenaerotech.com/",
+    "summary": {
+      "value": "\"Hydrogen-powered, runway-independent UAS for defense, national security, and public safety. Built and manufactured in the USA.\"",
+      "source": "https://hevenaerotech.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Dulles",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://hevenaerotech.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The site lists addresses in Dulles, VA and Bingen, WA and reports a new US headquarters; which one is the headquarters was not confirmed."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://hevenaerotech.com/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "hevenaerotech",
+      "url": "https://job-boards.greenhouse.io/hevenaerotech",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/hevenaerotech",
+      "asOf": "2026-10-08",
+      "note": "None of the 29 open roles is in New York."
+    }
+  },
+  {
+    "id": "ig-defence",
+    "name": "IG Defence",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.igdefence.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.igdefence.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site carries no plain description beyond \"Built in Bharat.\""
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://www.igdefence.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country from the site's own description; city not stated."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.igdefence.com/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "aevex",
+    "name": "AEVEX",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Also known as AEVEX Aerospace.",
+    "website": "https://aevex.com/",
+    "summary": {
+      "value": "\"Designs and delivers autonomous precision strike systems.\"",
+      "source": "https://aevex.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://aevex.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read; most open roles are in Tampa, FL."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/aevexaerospace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "aevexaerospace",
+      "url": "https://job-boards.greenhouse.io/aevexaerospace",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/aevexaerospace",
+      "asOf": "2026-10-08",
+      "note": "None of the 59 open roles is in New York."
+    }
+  },
+  {
+    "id": "raphe-mphibr",
+    "name": "Raphe mPhibr",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.raphe.co.in/",
+    "summary": {
+      "value": null,
+      "source": "https://www.raphe.co.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site could not be read in plain form."
+    },
+    "hq": {
+      "value": {
+        "country": "India"
+      },
+      "source": "https://www.raphe.co.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Country inferred from the company's Indian web address; city not confirmed."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.raphe.co.in/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "newspace-research",
+    "name": "NewSpace Research",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: NewSpace Research and Technologies.",
+    "website": "https://newspace.co.in/",
+    "summary": {
+      "value": "\"India's fastest growing Aerospace & Defence R&D company\", building unmanned aerospace systems.",
+      "source": "https://newspace.co.in/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "country": "India"
+      },
+      "source": "https://newspace.co.in/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://newspace.co.in/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "destinus",
+    "name": "Destinus",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.destinus.com/",
+    "summary": {
+      "value": null,
+      "source": "https://www.destinus.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.destinus.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not stated on the pages read. A European company."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.destinus.com/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "No US entity or office found."
+    }
+  },
+  {
+    "id": "darkhive",
+    "name": "Darkhive",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.darkhive.com/",
+    "summary": {
+      "value": "Defense drones and software: \"the most integrated, scalable, and adaptive military defense system.\"",
+      "source": "https://www.darkhive.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Antonio",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.employbl.com/companies/Darkhive",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.employbl.com/companies/Darkhive",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/All/333acf0f-a1a9-4185-a438-2564055c2764/Darkhive-Inc",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.darkhive.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "firestorm",
+    "name": "Firestorm",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Firestorm Labs.",
+    "website": "https://launchfirestorm.com/",
+    "summary": {
+      "value": "\"Radically-affordable, mission-adaptable power for air, land, and sea.\"",
+      "source": "https://launchfirestorm.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://komo.ai/directory/firestorm-labs-offices",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://komo.ai/directory/firestorm-labs-offices",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://launchfirestorm.com/careers",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://launchfirestorm.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "swarm-aero",
+    "name": "Swarm Aero",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.swarm.aero/",
+    "summary": {
+      "value": "Autonomous aircraft; site tagline \"Redefining Air Power\".",
+      "source": "https://www.swarm.aero/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Oxnard",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.swarm.aero/",
+      "asOf": "2026-10-08"
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.swarm.aero/",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "swarmaero",
+      "url": "https://jobs.ashbyhq.com/swarmaero",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/swarmaero",
+      "asOf": "2026-10-08",
+      "note": "None of the 44 open roles is in New York."
+    }
+  },
+  {
+    "id": "neros",
+    "name": "Neros",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Full name: Neros Technologies.",
+    "website": "https://www.neros.tech/",
+    "summary": {
+      "value": null,
+      "source": "https://www.neros.tech/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company pages read carry no plain description."
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/nerostechnologies",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board; El Segundo, CA is also reported."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/nerostechnologies",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "nerostechnologies",
+      "url": "https://job-boards.greenhouse.io/nerostechnologies",
+      "checkedOn": "2026-10-08"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/nerostechnologies",
+      "asOf": "2026-10-08",
+      "note": "None of the 107 open roles is in New York."
+    }
+  },
+  {
+    "id": "stark",
+    "name": "STARK",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: STARK Defence.",
+    "website": "https://stark-defence.com/en",
+    "summary": {
+      "value": "\"A European defence-tech company delivering software-driven unmanned systems across multiple domains.\"",
+      "source": "https://stark-defence.com/en",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://stark-defence.com/en",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Describes itself as European; country and city not stated on the page read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://stark-defence.com/en",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "harmattan-ai",
+    "name": "Harmattan AI",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.harmattan.ai/",
+    "summary": {
+      "value": "\"Building Autonomous Forces.\"",
+      "source": "https://www.harmattan.ai/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Paris",
+        "country": "France"
+      },
+      "source": "https://jobs.ashbyhq.com/harmattan-ai",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Paris."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://jobs.ashbyhq.com/harmattan-ai",
+      "asOf": "2026-10-08",
+      "note": "No US role on the job board and no US office on the company site."
+    }
+  },
+  {
+    "id": "alta-ares",
+    "name": "Alta Ares",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "summary": {
+      "value": null,
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The official site was not found. Search results describe AI-guided interceptors for drones and cruise missiles."
+    },
+    "hq": {
+      "value": {
+        "city": "Paris",
+        "country": "France"
+      },
+      "source": "https://jobs.ashbyhq.com/alta-ares",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Inferred from the job board, where most roles are in Paris and Toulouse."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://jobs.ashbyhq.com/alta-ares",
+      "asOf": "2026-10-08",
+      "note": "No US role on the job board."
+    }
+  },
+  {
+    "id": "enigma-aerospace",
+    "name": "Enigma Aerospace",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Site name: Enigma Aero.",
+    "website": "https://enigma.aero/",
+    "summary": {
+      "value": "\"A software-defined, autonomous aircraft built to carry any mission to the most remote, austere and contested places on earth.\"",
+      "source": "https://enigma.aero/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Burlington",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.employbl.com/companies/Enigma-Aerospace",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.employbl.com/companies/Enigma-Aerospace",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/enigma-aerospace.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://enigma.aero/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "twentyfour",
+    "name": "Twentyfour",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "stub",
+    "nameNote": "Full name: Twentyfour Industries.",
+    "website": "https://twentyfour.industries/",
+    "summary": {
+      "value": "\"Designs, manufactures, and deploys drones for European and allied partners.\"",
+      "source": "https://twentyfour.industries/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://twentyfour.industries/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Describes itself as European; country and city not stated on the page read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://twentyfour.industries/",
+      "asOf": "2026-10-08",
+      "note": "No US entity or office mentioned on the company site."
+    }
+  },
+  {
+    "id": "wild-west-systems",
+    "name": "Wild West Systems",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://wildwestsystems.com/",
+    "summary": {
+      "value": "\"Autonomous drone solutions designed to protect critical assets.\"",
+      "source": "https://wildwestsystems.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://siliconvalleyinvestclub.com/companies/wildwestsystems/tear-sheet.pdf",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://siliconvalleyinvestclub.com/companies/wildwestsystems/tear-sheet.pdf",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/wild-west-systems-inc.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://wildwestsystems.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "positive-aviation",
+    "name": "Positive Aviation",
+    "nameCheck": "not-found",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "pending",
+    "nameNote": "No company called Positive Aviation was found in a search. The name may have been misread from the map; please check it."
+  },
+  {
+    "id": "thor-dynamics",
+    "name": "Thor Dynamics",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.thordynamics.com/",
+    "summary": {
+      "value": "\"Directed Energy Systems for Counter-Drone Defense.\"",
+      "source": "https://www.thordynamics.com/",
+      "asOf": "2026-10-08"
+    },
+    "hq": {
+      "value": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.idga.org/events-counteruas-usa/sponsors/thor-dynamics",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.idga.org/events-counteruas-usa/sponsors/thor-dynamics",
+      "asOf": "2026-10-08"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site. LinkedIn: linkedin.com/company/thor-dynamics.",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.thordynamics.com/",
+      "asOf": "2026-10-08",
+      "note": "No New York mention on the company site."
+    }
+  },
+  {
+    "id": "grid-aero",
+    "name": "Grid Aero",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "crustdata-q4-2026"
+      }
+    ],
+    "depth": "core",
+    "website": "https://grid.aero/",
+    "summary": {
+      "value": null,
+      "source": "https://grid.aero/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "The company site did not answer. Search results describe autonomous long-range cargo aircraft."
+    },
+    "hq": {
+      "value": {
+        "city": "San Leandro",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.suasnews.com/2025/08/grid-aero-launches-with-6m-and-breakthrough-autonomous-cargo-aircraft-built-in-6-months/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "From a search result that was not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.suasnews.com/2025/08/grid-aero-launches-with-6m-and-breakthrough-autonomous-cargo-aircraft-built-in-6-months/",
+      "asOf": "2026-10-08",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://grid.aero/",
+      "checkedOn": "2026-10-08",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://grid.aero/",
+      "asOf": "2026-10-08",
+      "unverified": true,
+      "note": "Not checked against the company site."
+    }
+  }
+]
