@@ -1,0 +1,49 @@
+[
+  {
+    "id": "saildrone",
+    "name": "Saildrone",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.saildrone.com/",
+    "summary": {
+      "value": "Autonomous uncrewed surface vehicles for maritime defense and ocean intelligence.",
+      "source": "https://www.saildrone.com/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "Alameda",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.saildrone.com/careers",
+      "asOf": "2026-10-22",
+      "note": "\"Headquartered in Alameda, CA, with an office in Washington, DC\"; added a Copenhagen headquarters for Europe in 2026."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.saildrone.com/careers",
+      "asOf": "2026-10-22"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "saildroneinc",
+      "url": "https://job-boards.greenhouse.io/saildroneinc",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/saildroneinc",
+      "asOf": "2026-10-22",
+      "note": "None of the 41 open roles is in New York (Alameda and Washington, DC)."
+    }
+  }
+]

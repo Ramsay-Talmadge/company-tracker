@@ -1,0 +1,49 @@
+[
+  {
+    "id": "whisper-aero",
+    "name": "Whisper Aero",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.whisper.aero/",
+    "summary": {
+      "value": "Ultra-quiet, efficient, scalable electric propulsion.",
+      "source": "https://www.whisper.aero/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Nashville",
+        "region": "TN",
+        "country": "United States"
+      },
+      "source": "https://www.whisper.aero/careers",
+      "asOf": "2026-10-23",
+      "note": "\"Our corporate office is based in Nashville\"; roles also in Crossville, TN."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.whisper.aero/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "whisperaero",
+      "url": "https://job-boards.greenhouse.io/whisperaero",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/whisperaero",
+      "asOf": "2026-10-23",
+      "note": "None of the 8 open roles is in New York."
+    }
+  }
+]

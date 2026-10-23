@@ -30,5 +30,13 @@
   {
     "id": "satellites-space-intel",
     "name": "Satellites and Space Intel"
+  },
+  {
+    "id": "quantum-photonics-sensing",
+    "name": "Quantum, Photonics and Sensing"
+  },
+  {
+    "id": "cyber-secure-comms",
+    "name": "Cyber and Secure Communications"
   }
 ]

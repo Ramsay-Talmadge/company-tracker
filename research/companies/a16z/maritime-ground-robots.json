@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ulysses",
+    "name": "Ulysses",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.theoceancompany.com/",
+    "summary": {
+      "value": "\"Builds autonomous vehicles that keep our oceans safe, healthy and prosperous\"; dual-domain (defense and ocean) systems.",
+      "source": "https://www.theoceancompany.com/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.theoceancompany.com/about",
+      "asOf": "2026-10-22",
+      "note": "About page: San Francisco, CA; founded 2023. Careers page: \"Built in San Francisco.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.theoceancompany.com/about",
+      "asOf": "2026-10-22"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.theoceancompany.com/careers",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.theoceancompany.com/careers",
+      "asOf": "2026-10-22",
+      "note": "No New York mention; team is in San Francisco."
+    }
+  }
+]

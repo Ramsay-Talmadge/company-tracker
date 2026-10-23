@@ -1,0 +1,48 @@
+[
+  {
+    "id": "onodrim-industries",
+    "name": "Onodrim Industries",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      },
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://onodrim.com"
+  },
+  {
+    "id": "pacific-fusion",
+    "name": "Pacific Fusion",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://pacificfusion.com"
+  },
+  {
+    "id": "re-build-manufacturing",
+    "name": "Re:Build Manufacturing",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://rebuildmanufacturing.com"
+  }
+]

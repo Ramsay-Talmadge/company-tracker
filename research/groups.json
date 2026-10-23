@@ -4,5 +4,47 @@
     "name": "Crustdata Defense Tech Market Map, Q4 2026",
     "addedOn": "2026-10-08",
     "note": "Seed list, read by the user from a low-resolution image of the map; spellings were checked against company sites during research."
+  },
+  {
+    "id": "iqt",
+    "name": "In-Q-Tel portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from In-Q-Tel's public portfolio list. Companies with no description there were kept or dropped after reading their own homepage. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "a16z",
+    "name": "a16z American Dynamism",
+    "addedOn": "2026-10-22",
+    "note": "The American Dynamism tag on a16z's site could not be read, so the full a16z portfolio was filtered by the same rule. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "founders-fund",
+    "name": "Founders Fund portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from the Founders Fund site. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "8vc",
+    "name": "8VC portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from the 8VC portfolio job board. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "lux",
+    "name": "Lux Capital portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from the Lux portfolio job board. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "general-catalyst",
+    "name": "General Catalyst portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from the General Catalyst portfolio job board. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "shield-capital",
+    "name": "Shield Capital portfolio",
+    "addedOn": "2026-10-22",
+    "note": "Read from the Shield Capital portfolio job board. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
   }
 ]

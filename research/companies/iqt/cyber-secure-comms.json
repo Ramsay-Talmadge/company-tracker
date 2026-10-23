@@ -1,0 +1,871 @@
+[
+  {
+    "id": "andesite",
+    "name": "Andesite",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://andesite.ai/",
+    "summary": {
+      "value": "Helps cybersecurity teams automate and speed up investigations, connect data silos and cut response time.",
+      "source": "https://andesite.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "McLean",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://andesite.ai/",
+      "asOf": "2026-10-23",
+      "note": "\"Our headquarters are in 1800 Tysons Blvd. McLean Virginia 22102.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://andesite.ai/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "andesite",
+      "url": "https://job-boards.greenhouse.io/andesite",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/andesite",
+      "asOf": "2026-10-23",
+      "note": "None of the 4 open roles is in New York (McLean, DC area or remote)."
+    }
+  },
+  {
+    "id": "armadin",
+    "name": "Armadin",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      },
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://armadin.com/",
+    "summary": {
+      "value": "AI-driven security company focused on autonomous red teaming and real-time threat hunting; founded in 2025 by Mandiant founder Kevin Mandia. Raised about $190M (seed and Series A, led by Accel) in March 2026.",
+      "source": "https://www.analyticsinsight.net/amp/story/news/mandiant-founder-kevin-mandia-raises-1899m-for-armadin-security-startup",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/armadin",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: 13 of 25 open roles are in Palo Alto; one directory says Menlo Park. The site did not load."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/armadin",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "armadin",
+      "url": "https://jobs.ashbyhq.com/armadin",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/armadin",
+      "asOf": "2026-10-23",
+      "note": "None of the 25 open roles is in New York now. An earlier \"Regional Sales Manager, New York City\" posting appeared on Seedtable, so check again later."
+    }
+  },
+  {
+    "id": "bastille-networks",
+    "name": "Bastille Networks",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://bastille.net/",
+    "summary": {
+      "value": "Wireless intrusion detection system (WIDS) that secures the wireless airspace of enterprises and AI data centers.",
+      "source": "https://bastille.net/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://bastille.net/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site lists addresses in San Francisco, CA 94104 and San Diego, CA 92101 without naming a headquarters."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://bastille.net/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://bastille.net/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://bastille.net/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "cigent",
+    "name": "Cigent",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.cigent.com/",
+    "summary": {
+      "value": "Protects sensitive and classified data at the edge with CSfC-listed secure SSDs, pre-boot authentication and data-at-rest protection.",
+      "source": "https://www.cigent.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Fort Myers",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://www.cigent.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquarters: 2211 Widman Way, Suite 150, Fort Myers, Florida 33901.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cigent.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.cigent.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.cigent.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "cloudburst",
+    "name": "Cloudburst Technologies",
+    "nameCheck": "corrected",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://burst.cloud/",
+    "mapName": "Cloudburst",
+    "nameNote": "In-Q-Tel lists it as \"Cloudburst\".",
+    "summary": {
+      "value": "Off-chain intelligence for financial crime and threat investigations: gathers data from chat platforms and the deep and dark web to trace crypto fraud. Founded in 2022 by Flashpoint's founder, Evan Kohlmann; serves banks, threat-intel teams and national-security agencies.",
+      "source": "https://burst.cloud/about/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://burst.cloud/spearheads-innovation/",
+      "asOf": "2026-10-23",
+      "note": "\"Founded in 2022 and is headquartered in New York\" (own press release, datelined New York, NY). No street address found."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://burst.cloud/spearheads-innovation/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through the demo form at https://burst.cloud/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://burst.cloud/spearheads-innovation/",
+      "asOf": "2026-10-23",
+      "note": "Headquartered in New York City."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$7M",
+        "date": "2025-09"
+      },
+      "source": "https://www.caplight.com/company/cloudburst-technologies",
+      "asOf": "2026-10-23",
+      "note": "Caplight lists a Series A on Sept 23, 2025 and $10M raised in total; the $7M amount and Borderless Capital as lead come from a CB Insights search summary. Investors include In-Q-Tel and Coinbase Ventures."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://yespress.io/cloudburst-technologies.md",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Directory estimates range from about 18 to about 40 people; not opened."
+    }
+  },
+  {
+    "id": "cylake",
+    "name": "Cylake",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://cylake.com/",
+    "summary": {
+      "value": "AI-native cybersecurity platform that gives full visibility, sets fine-grained policy and stops attacks in fully air-gapped, sovereign environments. Founded 2026; backed by Greylock, IQT and Lightspeed.",
+      "source": "https://cylake.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sunnyvale",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://cylake.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquarters Sunnyvale, California.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://cylake.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "cylake-inc",
+      "url": "https://jobs.ashbyhq.com/cylake-inc",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/cylake-inc",
+      "asOf": "2026-10-23",
+      "note": "None of the 14 open roles is in New York."
+    }
+  },
+  {
+    "id": "delphos-labs",
+    "name": "Delphos Labs",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://delphoslabs.com/",
+    "summary": {
+      "value": "Analyzes malware, vulnerabilities, third-party and supply-chain risk in compiled software, with no source code.",
+      "source": "https://delphoslabs.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Leander",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.highergov.com/awardee/delphos-labs-inc-1055876867",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of a federal contractor listing; not opened. Site footer: Delphos Labs Inc."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://delphoslabs.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://delphoslabs.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://delphoslabs.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "dreadnode",
+    "name": "Dreadnode",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://dreadnode.io/",
+    "summary": {
+      "value": "Offensive AI security: \"Deploy agentic cyber capabilities with confidence.\" Founded by Nvidia's former AI red-team lead; $14M Series A in 2025 with In-Q-Tel.",
+      "source": "https://www.vcbacked.co/company/dreadnode",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Bozeman",
+        "region": "MT",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/dreadnode",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Directory page; another directory says New Castle, DE (probably the registered address)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/dreadnode",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://dreadnode.io/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://dreadnode.io/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "echomark",
+    "name": "EchoMark",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.echomark.com/",
+    "summary": {
+      "value": "Identifies insider threats and leakers with forensic watermarking: embeds unique, invisible marks in documents.",
+      "source": "https://www.echomark.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/echomark",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: 3 of 5 open roles are in Bellevue."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/echomark",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "echomark",
+      "url": "https://jobs.ashbyhq.com/echomark",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/echomark",
+      "asOf": "2026-10-23",
+      "note": "None of the 5 open roles is in New York."
+    }
+  },
+  {
+    "id": "elve",
+    "name": "Elve",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://elvespeed.com/",
+    "nameNote": "Also styled Elve Speed.",
+    "summary": {
+      "value": "Designs high-efficiency mmWave traveling-wave tube amplifiers (TWTAs) for communications, defense and space.",
+      "source": "https://elvespeed.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Davis",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://elvespeed.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Located in Davis, CA, United States.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://elvespeed.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "elvespeed",
+      "url": "https://apply.workable.com/elvespeed/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://apply.workable.com/elvespeed/",
+      "asOf": "2026-10-23",
+      "note": "None of the 19 open roles is in New York."
+    }
+  },
+  {
+    "id": "kovr",
+    "name": "Kovr",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://fortreum.com/kovr/",
+    "nameNote": "Kovr is now a product of Fortreum, a compliance and cybersecurity firm (kovr.ai redirects to fortreum.com/kovr).",
+    "summary": {
+      "value": "AI-native compliance automation for FedRAMP, CMMC, NIST, DoD SRG, GovRAMP and PCI DSS readiness.",
+      "source": "https://fortreum.com/kovr/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Ashburn",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://craft.co/fortreum",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Fortreum's HQ per a search-result summary of a directory; not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://fortreum.com/kovr/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://fortreum.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://fortreum.com/kovr/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "kry10",
+    "name": "Kry10",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.kry10.com/",
+    "summary": {
+      "value": "Secure operating system for software-defined machines, built on the seL4 microkernel: self-healing, no downtime.",
+      "source": "https://www.kry10.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "New Zealand"
+      },
+      "source": "https://www.kry10.com/about",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Team page points to New Zealand; no address stated."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.kry10.com/about",
+      "asOf": "2026-10-23",
+      "note": "No US office found on the site or in search."
+    }
+  },
+  {
+    "id": "lime-microsystems",
+    "name": "Lime Microsystems",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://limemicro.com/",
+    "summary": {
+      "value": "Software-defined radio technology for wireless networks.",
+      "source": "https://limemicro.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "http://www.limemicro.com/",
+      "asOf": "2026-10-23",
+      "note": "Lime Microsystems Ltd., First Central 200, 2 Lakeside Drive, London NW10 7FQ (site footer); directories say Guildford, Surrey."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "http://www.limemicro.com/",
+      "asOf": "2026-10-23",
+      "note": "No current US office found; only a US-based marketing hire reported in 2011."
+    }
+  },
+  {
+    "id": "red-balloon",
+    "name": "Red Balloon Security",
+    "nameCheck": "corrected",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://redballoonsecurity.com/",
+    "mapName": "Red Balloon",
+    "nameNote": "In-Q-Tel lists it as \"Red Balloon\"; full name Red Balloon Security, Inc.",
+    "summary": {
+      "value": "Protects embedded devices against cyber threats through runtime defenses and firmware hardening for critical systems. Founded in 2011 by Columbia University researchers.",
+      "source": "https://www.cyberdb.co/vendor/redballoonsecurity/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.cyberdb.co/vendor/redballoonsecurity/",
+      "asOf": "2026-10-23",
+      "note": "336 W 37th Street, New York, NY 10018 (directory listing; the company site does not print an address). Caplight also lists New York City."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cyberdb.co/vendor/redballoonsecurity/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://redballoonsecurity.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.cyberdb.co/vendor/redballoonsecurity/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters in Midtown Manhattan."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$21.9M",
+        "date": "2018-04"
+      },
+      "source": "https://www.securityweek.com/iot-security-firm-red-balloon-raises-22-million",
+      "asOf": "2026-10-23",
+      "note": "Led by Bain Capital Ventures, with Greycroft, American Family Ventures and In-Q-Tel. Since then only government grants (latest June 2023, per Caplight); about $31M raised in total."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.cyberdb.co/vendor/redballoonsecurity/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Directory estimate (11 to 50)."
+    }
+  },
+  {
+    "id": "second-front-systems",
+    "name": "Second Front Systems",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.secondfront.com/",
+    "summary": {
+      "value": "Gets software DoD authorization (ATO) or FedRAMP authorization in weeks; DevSecOps platform for deploying software securely to government.",
+      "source": "https://www.secondfront.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Wilmington",
+        "region": "DE",
+        "country": "United States"
+      },
+      "source": "https://www.secondfront.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Only address on the site is in Wilmington, DE 19806 (likely a registered address); almost all roles are remote."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.secondfront.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "Second-Front-Systems",
+      "url": "https://jobs.ashbyhq.com/Second-Front-Systems",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/Second-Front-Systems",
+      "asOf": "2026-10-23",
+      "note": "None of the 25 open roles is in New York; 23 are remote, which may include New York."
+    }
+  },
+  {
+    "id": "sonitus-technologies",
+    "name": "Sonitus Technologies",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "summary": {
+      "value": "Maker of the Molar Mic, a two-way radio that clips to the back teeth, developed under a Defense Department contract and field-tested by Air National Guard pararescuemen.",
+      "source": "https://www.smithsonianmag.com/smart-news/military-invests-molar-mic-communications-180970284/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Mateo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.smithsonianmag.com/smart-news/military-invests-molar-mic-communications-180970284/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From 2018 press coverage via a search summary. No working website found; the company may no longer operate."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.smithsonianmag.com/smart-news/military-invests-molar-mic-communications-180970284/",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No website or careers page found; the company may no longer operate.",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.sonitustechnologies.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No current information."
+    }
+  },
+  {
+    "id": "unknown-cyber",
+    "name": "Unknown Cyber",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://unknowncyber.com/",
+    "summary": {
+      "value": null,
+      "source": "https://unknowncyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "The site is a login app (\"Unknown Cyber Magic\") with no readable description."
+    },
+    "hq": {
+      "value": null,
+      "source": "https://unknowncyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location on the pages opened or in search."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://unknowncyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Assumed US (In-Q-Tel portfolio); not confirmed."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://unknowncyber.com/careers",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://unknowncyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location information."
+    }
+  },
+  {
+    "id": "vector-35",
+    "name": "Vector 35",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://binary.ninja/",
+    "summary": {
+      "value": "Makes Binary Ninja, a reverse-engineering platform with a scriptable, extensible decompiler.",
+      "source": "https://binary.ninja/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Melbourne",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://binary.ninja/",
+      "asOf": "2026-10-23",
+      "note": "Address in Melbourne, FL 32902 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://binary.ninja/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://binary.ninja/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://binary.ninja/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

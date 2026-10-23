@@ -1,0 +1,268 @@
+[
+  {
+    "id": "getreal-security",
+    "name": "GetReal Security",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.getrealsecurity.com/",
+    "summary": {
+      "value": "Deepfake detection and protection against malicious manipulated content for enterprises (formerly GetReal Labs).",
+      "source": "https://www.getrealsecurity.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Mateo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.cbinsights.com/company/getreal-labs",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Per a search-result summary of CB Insights; another directory says Austin, TX."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cbinsights.com/company/getreal-labs",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://www.getrealsecurity.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.getrealsecurity.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "hadean",
+    "name": "Hadean",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://hadean.com/",
+    "summary": {
+      "value": "Synthetic environments for training, real-time situational understanding and predictive intelligence for governments, national security and commercial enterprises.",
+      "source": "https://hadean.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.joinef.com/companies/hadean/?pagenum=2",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "UK company per its accelerator profile; the site gives no address."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://hadean.com/careers",
+      "asOf": "2026-10-23",
+      "note": "No US office found on the site or in search."
+    }
+  },
+  {
+    "id": "locus-lock",
+    "name": "Locus Lock",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://locuslock.com/",
+    "summary": {
+      "value": "Software-defined GNSS receivers for precise, resilient positioning in contested environments (Leo200 platform).",
+      "source": "https://locuslock.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Westminster",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://locuslock.com/",
+      "asOf": "2026-10-23",
+      "note": "\"A venture-backed, woman-owned small business headquartered in Westminster, Colorado.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://locuslock.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://locuslock.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://locuslock.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "primer",
+    "name": "Primer",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "lux",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.primer.ai/",
+    "summary": {
+      "value": "AI for defense, intelligence and civilian agencies: intelligence-analysis acceleration, counter-UAS threat intelligence, and information-environment monitoring.",
+      "source": "https://www.primer.ai/company/careers",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.primer.ai/company/careers",
+      "asOf": "2026-10-23",
+      "note": "Office locations: San Francisco, Pasadena, Washington D.C.; headquarters not named."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.primer.ai/company/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.primer.ai/company/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.primer.ai/company/careers",
+      "asOf": "2026-10-23",
+      "note": "No New York office. (The Ashby board named \"primer\" belongs to a school network, not this company.)"
+    }
+  },
+  {
+    "id": "rendered-ai",
+    "name": "Rendered.AI",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://rendered.ai/",
+    "summary": {
+      "value": "Synthetic data and engineering for computer-vision development, including advanced sensor types.",
+      "source": "https://rendered.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://rendered.ai/",
+      "asOf": "2026-10-23",
+      "note": "Address in Bellevue, WA 98004 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://rendered.ai/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://rendered.ai/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://rendered.ai/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "trx-systems",
+    "name": "TRX Systems",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.trxsystems.com/",
+    "summary": {
+      "value": "Military-grade PNT (DAPS II) for warfighters where GPS is unavailable, inaccurate or denied.",
+      "source": "https://www.trxsystems.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Greenbelt",
+        "region": "MD",
+        "country": "United States"
+      },
+      "source": "https://www.trxsystems.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Greenbelt, MD 20770 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.trxsystems.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.trxsystems.com/careers.html",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.trxsystems.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "autonomous-cyber",
+    "name": "Autonomous Cyber",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.acyber.com/",
+    "summary": {
+      "value": "AI-native platform (FUZZ-E) for offensive cyber operations: vulnerability discovery, exploit development and penetration testing, for government and commercial customers. Founded by former NSA and US Army staff.",
+      "source": "https://www.fastaijobs.com/companies/autonomous-cyber",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://www.acyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Sources conflict: Sacramento, CA or Cambridge, MA (an old SBIR record). Site gives no address."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://inknowvation.com/sbir/companies/autonomous-cyber-inc",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "US SBIR awardee (Autonomous Cyber, Inc.); not on an opened page."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://portfoliocareers.shieldcap.com/companies/autonomous-cyber-2",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.acyber.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location information."
+    }
+  }
+]

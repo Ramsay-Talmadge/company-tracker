@@ -1,0 +1,650 @@
+[
+  {
+    "id": "advanced-navigation",
+    "name": "Advanced Navigation",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.advancednavigation.com/"
+  },
+  {
+    "id": "advanced-photonix",
+    "name": "Advanced Photonix",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.advancedphotonix.com/"
+  },
+  {
+    "id": "agile-analog",
+    "name": "Agile Analog",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.agileanalog.com/"
+  },
+  {
+    "id": "anello",
+    "name": "Anello",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.anellophotonics.com/"
+  },
+  {
+    "id": "atomionics",
+    "name": "Atomionics",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.atomionics.com/"
+  },
+  {
+    "id": "ayar-labs",
+    "name": "Ayar Labs",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://ayarlabs.com/"
+  },
+  {
+    "id": "bounce-imaging",
+    "name": "Bounce Imaging",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://bounceimaging.com/"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.cerebras.net/"
+  },
+  {
+    "id": "chempower",
+    "name": "ChEmpower",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.chempower-corp.com/"
+  },
+  {
+    "id": "circuit-mind",
+    "name": "Circuit Mind",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.circuitmind.io/"
+  },
+  {
+    "id": "digilens",
+    "name": "Digilens",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.digilens.com/"
+  },
+  {
+    "id": "diraq",
+    "name": "Diraq",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://diraq.com/"
+  },
+  {
+    "id": "efficient",
+    "name": "Efficient",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.efficient.computer/"
+  },
+  {
+    "id": "electroninks",
+    "name": "Electroninks",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.electroninks.com/"
+  },
+  {
+    "id": "emesent",
+    "name": "Emesent",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.emesent.io/"
+  },
+  {
+    "id": "euv-tech",
+    "name": "EUV Tech",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.euvtech.com/"
+  },
+  {
+    "id": "finwave",
+    "name": "Finwave",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.finwavesemi.com/"
+  },
+  {
+    "id": "fonontech",
+    "name": "Fonontech",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.fonontech.com/"
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://groq.com/"
+  },
+  {
+    "id": "maybell-quantum",
+    "name": "Maybell Quantum",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.maybellquantum.com/"
+  },
+  {
+    "id": "mueon",
+    "name": "Mueon",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://mueon.com/"
+  },
+  {
+    "id": "multibeam",
+    "name": "Multibeam",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://multibeamcorp.com/"
+  },
+  {
+    "id": "mythic",
+    "name": "Mythic",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.mythic-ai.com/"
+  },
+  {
+    "id": "nanolumi",
+    "name": "Nanolumi",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.nanolumi.com/"
+  },
+  {
+    "id": "nextsilicon",
+    "name": "NextSilicon",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.nextsilicon.com/"
+  },
+  {
+    "id": "nsc",
+    "name": "nsc",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.nscinnovation.com/"
+  },
+  {
+    "id": "onenav",
+    "name": "oneNav",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://onenav.ai/"
+  },
+  {
+    "id": "paragraf",
+    "name": "Paragraf",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.paragraf.com/"
+  },
+  {
+    "id": "pragmatic",
+    "name": "PragmatIC",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.pragmaticsemi.com/"
+  },
+  {
+    "id": "prophesee",
+    "name": "Prophesee",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.prophesee.ai/"
+  },
+  {
+    "id": "purelifi",
+    "name": "pureLiFi",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.purelifi.com/"
+  },
+  {
+    "id": "q-ctrl",
+    "name": "Q-CTRL",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://q-ctrl.com/"
+  },
+  {
+    "id": "quantum-brilliance",
+    "name": "Quantum Brilliance",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.quantumbrilliance.com/"
+  },
+  {
+    "id": "quantware",
+    "name": "QuantWare",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://quantware.com/"
+  },
+  {
+    "id": "quintessence-labs",
+    "name": "Quintessence Labs",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.quintessencelabs.com/"
+  },
+  {
+    "id": "raysecur",
+    "name": "RaySecur",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "http://www.raysecur.com"
+  },
+  {
+    "id": "sandboxaq",
+    "name": "SandboxAQ",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.sandboxaq.com/"
+  },
+  {
+    "id": "sensibel",
+    "name": "sensiBel",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://sensibel.com/"
+  },
+  {
+    "id": "syenta",
+    "name": "Syenta",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.syenta.com/"
+  },
+  {
+    "id": "sygaldry",
+    "name": "Sygaldry",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://sygaldry.com/"
+  },
+  {
+    "id": "terasi",
+    "name": "TERASi",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.terasi.io/"
+  },
+  {
+    "id": "thintronics",
+    "name": "Thintronics",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://thintronics.com/"
+  },
+  {
+    "id": "thruwave",
+    "name": "ThruWave",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.thruwave.com/"
+  },
+  {
+    "id": "universal-quantum",
+    "name": "Universal Quantum",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://universalquantum.com/"
+  },
+  {
+    "id": "xanadu",
+    "name": "Xanadu",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.xanadu.ai/"
+  },
+  {
+    "id": "xarion-laser-acoustics",
+    "name": "Xarion Laser Acoustics",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://xarion.com/en"
+  }
+]

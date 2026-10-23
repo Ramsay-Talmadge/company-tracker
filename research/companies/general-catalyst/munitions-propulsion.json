@@ -1,0 +1,49 @@
+[
+  {
+    "id": "jeh-aerospace",
+    "name": "Jeh Aerospace",
+    "nameCheck": "confirmed",
+    "sector": "munitions-propulsion",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://jeh.aero/",
+    "summary": {
+      "value": "Precision aerospace manufacturing for the commercial aircraft supply chain, with factories in India and a US presence (\"the US – India Corridor\").",
+      "source": "https://jeh.aero/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://www.businesswire.com/news/home/20250804004752/en/",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "The company's Aug 2025 press release reportedly says headquartered in Atlanta with production in Hyderabad, India; the release page refused to load (403). Aggregators list Hyderabad."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://jeh.aero/",
+      "asOf": "2026-10-22",
+      "note": "Own site: \"With our presence in the US ... and in India\"; team in both countries."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "Contact form at https://jeh.aero/ (no careers page or job board found)",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jeh.aero/",
+      "asOf": "2026-10-22",
+      "note": "No New York mention."
+    }
+  }
+]

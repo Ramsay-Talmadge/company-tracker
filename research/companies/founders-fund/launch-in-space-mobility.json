@@ -1,0 +1,67 @@
+[
+  {
+    "id": "spacex",
+    "name": "SpaceX",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "founders-fund",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.spacex.com/",
+    "summary": {
+      "value": "\"Designs, manufactures and launches advanced rockets and spacecraft\"; also runs Starlink.",
+      "source": "https://www.spacex.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Starbase",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://dig.watch/updates/spacex-headquarters-officially-moves-to-texas-city-of-starbase",
+      "asOf": "2026-10-23",
+      "note": "Headquarters moved from Hawthorne, CA to Starbase, TX (announced Dec 2024)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/spacex",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "spacex",
+      "url": "https://job-boards.greenhouse.io/spacex",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://job-boards.greenhouse.io/spacex",
+      "asOf": "2026-10-23",
+      "note": "4 of 2,824 open roles are in New York City (Starlink enterprise sales and a government affairs manager). 15 more are in Canandaigua, NY, which is upstate and does not count. No NYC office found."
+    },
+    "funding": {
+      "value": {
+        "round": "Insider share sale",
+        "amount": "valued at about $800B",
+        "date": "2025-12"
+      },
+      "source": "https://www.bloomberg.com/news/articles/2025-12-13/spacex-sets-insider-share-deal-at-about-800-billion-valuation",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of a paywalled Bloomberg article, not opened. An insider share sale, not a new primary round. Reports of a 2026 IPO were talks only."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://job-boards.greenhouse.io/spacex",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Not stated on a page opened; inferred from 2,824 open roles across many sites."
+    }
+  }
+]

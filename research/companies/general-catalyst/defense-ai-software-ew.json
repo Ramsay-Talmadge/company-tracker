@@ -1,0 +1,195 @@
+[
+  {
+    "id": "aatmunn",
+    "name": "Aatmunn",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://aatmunn.com/",
+    "nameNote": "Formerly Guardhat.",
+    "summary": {
+      "value": "Industrial safety and asset intelligence platform for frontline workers.",
+      "source": "https://aatmunn.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Livonia",
+        "region": "MI",
+        "country": "United States"
+      },
+      "source": "https://aatmunn.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Livonia, MI 48152 on the company site; some roles in London or remote."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://aatmunn.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://aatmunn.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://aatmunn.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "conntour",
+    "name": "Conntour",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://conntour.com/",
+    "summary": {
+      "value": "Video intelligence: \"search any camera with natural language, get real-time alerts, and investigate footage in seconds.\"",
+      "source": "https://conntour.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Miami",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://pulse2.com/conntour-7-million-raised-for-ai-video-intelligence-platform/amp/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "\"Miami- and Tel Aviv-based\" per search-result summaries; Israeli press says the 14-person team is in Tel Aviv."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://pulse2.com/conntour-7-million-raised-for-ai-video-intelligence-platform/amp/",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://conntour.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://conntour.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "constelli",
+    "name": "Constelli",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://www.constelli.com/",
+    "summary": {
+      "value": "Signal processing company for defense and aerospace: tools used to design radar and electronic-warfare systems.",
+      "source": "https://www.constelli.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Hyderabad",
+        "country": "India"
+      },
+      "source": "https://yourstory.com/2026/08/constelli-radar-signal-processing",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Hyderabad (Constelli Signals Private Limited) per search-result summaries; not on an opened page."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.constelli.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No US office or entity found; customers named are Indian, South Korean, Australian and Singaporean."
+    }
+  },
+  {
+    "id": "valinor",
+    "name": "Valinor",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.valinor.co/",
+    "nameNote": "Full name: Valinor Enterprises.",
+    "summary": {
+      "value": "Defense and government technology holding company: \"We build and buy mission-critical technologies to fill the gaps others ignore.\" Founded 2024; partners include Palantir, Anduril and Helsing.",
+      "source": "https://www.valinor.co/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Washington",
+        "region": "DC",
+        "country": "United States"
+      },
+      "source": "https://pulse2.com/valinor-enterprises-54-million-series-a/",
+      "asOf": "2026-10-23",
+      "note": "\"Founded in 2024 and headquartered in Washington, D.C.\" Roles also in Cookeville, TN, Raleigh, Boston, Austin."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://pulse2.com/valinor-enterprises-54-million-series-a/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "valinor",
+      "url": "https://jobs.ashbyhq.com/valinor",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://jobs.ashbyhq.com/valinor",
+      "asOf": "2026-10-23",
+      "note": "1 of 10 open roles is in New York, NY (Software Engineer, Backend (Platform)). No NYC office found."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$54M (over $85M raised in total)",
+        "date": "2026-01"
+      },
+      "source": "https://pulse2.com/valinor-enterprises-54-million-series-a/",
+      "asOf": "2026-10-23",
+      "note": "Led by Friends & Family Capital, with General Catalyst, Founders Fund and Red Cell Partners."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://pulse2.com/valinor-enterprises-54-million-series-a/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No headcount found on any page opened."
+    }
+  }
+]

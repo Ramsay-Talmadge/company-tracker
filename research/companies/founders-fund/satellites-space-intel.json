@@ -1,0 +1,15 @@
+[
+  {
+    "id": "endurosat",
+    "name": "EnduroSat",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "founders-fund",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending"
+  }
+]

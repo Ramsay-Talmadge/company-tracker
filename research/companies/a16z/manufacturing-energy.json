@@ -1,0 +1,56 @@
+[
+  {
+    "id": "amca",
+    "name": "Amca",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://amca.com/"
+  },
+  {
+    "id": "senra-systems",
+    "name": "Senra Systems",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      },
+      {
+        "id": "8vc",
+        "relevance": "high"
+      },
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://senrasystems.us"
+  },
+  {
+    "id": "westmag",
+    "name": "Westmag",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.westmag.com/"
+  }
+]

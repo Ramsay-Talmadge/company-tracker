@@ -1,0 +1,44 @@
+[
+  {
+    "id": "epsilon3",
+    "name": "Epsilon3",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://epsilon3.io"
+  },
+  {
+    "id": "kymeta",
+    "name": "Kymeta",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://kymeta.com"
+  },
+  {
+    "id": "reflect-orbital",
+    "name": "Reflect Orbital",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://reflectorbital.com"
+  }
+]

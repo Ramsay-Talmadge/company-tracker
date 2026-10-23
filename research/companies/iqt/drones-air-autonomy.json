@@ -1,0 +1,430 @@
+[
+  {
+    "id": "altaeros",
+    "name": "Altaeros",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.altaeros.com/",
+    "summary": {
+      "value": "\"Builds the world's most advanced autonomous aerostats to support commercial and government applications\"; has DHS/CBP border-security aerostat contracts.",
+      "source": "https://www.altaeros.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Somerville",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.ausa.org/sponsors/altaeros",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of the AUSA sponsor profile (page refused to load): Somerville HQ with an R&D center in Fremont, NH."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.altaeros.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/All/e4aaaa1c-905e-4f32-955e-fd0a49bc8944/ALTAEROS-ENERGIES-INC",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.altaeros.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "defendeye",
+    "name": "DefendEye",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://defendeye.com/",
+    "summary": {
+      "value": "AI-powered drones for people search and identification, used by first responders and security teams, with live video to officers and dispatch.",
+      "source": "https://defendeye.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Kraków",
+        "country": "Poland"
+      },
+      "source": "https://defendeye.com/homepage/",
+      "asOf": "2026-10-23",
+      "note": "European drones are built in Kraków by DefendEye P.S.A.; US drones are built in Miami by DefendEye USA Inc. The site does not say which is headquarters."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://defendeye.com/homepage/",
+      "asOf": "2026-10-23",
+      "note": "\"DefendEye USA Inc., our US company\", Miami, Florida."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://defendeye.com/ (book a chat).",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://defendeye.com/homepage/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "exyn-technologies",
+    "name": "Exyn Technologies",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.exyn.com/",
+    "summary": {
+      "value": "Autonomous mapping and perception-driven navigation for GPS-denied, complex and safety-critical environments.",
+      "source": "https://www.exyn.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Philadelphia",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://www.exyn.com/about/careers",
+      "asOf": "2026-10-23",
+      "note": "\"Our office, flight space, and headquarters in Philadelphia, PA.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.exyn.com/about/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.exyn.com/about/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.exyn.com/about/careers",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "quantum-systems",
+    "name": "Quantum Systems",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://quantum-systems.com/",
+    "summary": {
+      "value": "Maker of AI-powered ISR drones (Vector eVTOL fixed-wing UAS), with a US subsidiary, Quantum-Systems Inc.",
+      "source": "https://www.manufacturing.net/artificial-intelligence/news/22942972/quantum-systems-opens-new-us-facility-to-scale-delivery-of-aipowered-isr-solutions",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Germany"
+      },
+      "source": "https://www.manufacturing.net/artificial-intelligence/news/22942972/quantum-systems-opens-new-us-facility-to-scale-delivery-of-aipowered-isr-solutions",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "German parent (Quantum-Systems GmbH); the company site refused to load (403), so this is from search-result summaries."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.manufacturing.net/artificial-intelligence/news/22942972/quantum-systems-opens-new-us-facility-to-scale-delivery-of-aipowered-isr-solutions",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Quantum-Systems Inc. opened a 135,000 sq ft production site in Moorpark, CA in June 2025 (search-result summary, not opened)."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://quantum-systems.com/careers",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://quantum-systems.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "US operations are in Moorpark, CA; site could not be read."
+    }
+  },
+  {
+    "id": "salient-motion",
+    "name": "Salient Motion",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://salientmotion.com/",
+    "summary": {
+      "value": "Critical actuation and motion-control systems for aviation and defense.",
+      "source": "https://salientmotion.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Torrance",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.silicon.co.uk/press-release/salient-motion-raises-12-million-to-scale-motion-control-business",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "\"LA-based\"; 2024 release mentions a new Torrance lease. 17 of 19 open roles are in Hawthorne, CA, so it may have moved there."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.silicon.co.uk/press-release/salient-motion-raises-12-million-to-scale-motion-control-business",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "salientmotion",
+      "url": "https://job-boards.greenhouse.io/salientmotion",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/salientmotion",
+      "asOf": "2026-10-23",
+      "note": "None of the 19 open roles is in New York (Hawthorne, CA and Saginaw, MI)."
+    }
+  },
+  {
+    "id": "sine-engineering",
+    "name": "Sine Engineering",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.sineeng.com/",
+    "summary": {
+      "value": "Communication and positioning platform for UAVs in contested environments.",
+      "source": "https://www.sineeng.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Ukraine"
+      },
+      "source": "https://www.sineeng.com/careers",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site describes itself as Ukrainian; job board roles are mostly Tampere (Finland) and Lviv."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://jobs.ashbyhq.com/Sine%20Engineering",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "4 open roles are in the US (Bozeman, MT and Fredericksburg); no US entity named."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "Sine%20Engineering",
+      "url": "https://jobs.ashbyhq.com/Sine%20Engineering",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/Sine%20Engineering",
+      "asOf": "2026-10-23",
+      "note": "None of the 39 open roles is in New York."
+    }
+  },
+  {
+    "id": "skydio",
+    "name": "Skydio",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.skydio.com/",
+    "summary": {
+      "value": "AI-powered autonomous drones for drone-as-first-responder, infrastructure inspection, tactical ISR, site security and mapping.",
+      "source": "https://www.skydio.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Mateo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.skydio.com/",
+      "asOf": "2026-10-23",
+      "note": "3000 Clearview Way, San Mateo, CA 94402; manufacturing in Hayward; satellite offices in Boston, Tokyo, Zurich, Tampere and Bangalore."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.skydio.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "skydio",
+      "url": "https://jobs.ashbyhq.com/skydio",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/skydio",
+      "asOf": "2026-10-23",
+      "note": "None of the 166 open roles is in New York (many are remote within the US)."
+    }
+  },
+  {
+    "id": "uforce",
+    "name": "UFORCE",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.uforce.com/",
+    "summary": {
+      "value": "Combat-proven uncrewed vessels, ground robots and aircraft, plus autonomy and command-and-control software, iterated from combat in Ukraine.",
+      "source": "https://jobs.ashbyhq.com/uforce",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://jobs.ashbyhq.com/uforce",
+      "asOf": "2026-10-23",
+      "note": "\"Founded in Ukraine and headquartered in London ... operations across Europe, the United States and Asia\" (from its job postings)."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://jobs.ashbyhq.com/uforce",
+      "asOf": "2026-10-23",
+      "note": "11 of 26 open roles are remote within the US, including a US forward-deployed engineer."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "uforce",
+      "url": "https://jobs.ashbyhq.com/uforce",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/uforce",
+      "asOf": "2026-10-23",
+      "note": "No open role in New York; US roles are remote."
+    }
+  },
+  {
+    "id": "visionary-machines",
+    "name": "Visionary Machines",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://visionarymachines.com/",
+    "summary": {
+      "value": "Computer-vision and spatial-sensing company building perception for autonomy and counter-drone capability.",
+      "source": "https://visionarymachines.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "source": "https://visionarymachines.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "Locations: Sydney (head office), Oxford UK (research), Washington DC (sales)."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://visionarymachines.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "Sales office in Washington DC."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://visionarymachines.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://visionarymachines.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No New York location."
+    }
+  }
+]

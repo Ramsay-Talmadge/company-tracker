@@ -1,0 +1,16 @@
+[
+  {
+    "id": "windborne-systems",
+    "name": "WindBorne Systems",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "lux",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://windbornesystems.com"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "psiquantum",
+    "name": "PsiQuantum",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "founders-fund",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending"
+  }
+]

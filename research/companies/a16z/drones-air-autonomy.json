@@ -1,0 +1,113 @@
+[
+  {
+    "id": "shield-ai",
+    "name": "Shield AI",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://shield.ai/",
+    "summary": {
+      "value": "American defense technology company that develops AI pilots and autonomous aircraft (V-BAT, X-BAT).",
+      "source": "https://en.wikipedia.org/wiki/Shield_AI",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/shield-ai/offices",
+      "asOf": "2026-10-23",
+      "note": "US offices: San Diego (HQ), Arlington, Frisco, Waltham."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/shield-ai/offices",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "shieldai",
+      "url": "https://jobs.lever.co/shieldai",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/shieldai",
+      "asOf": "2026-10-23",
+      "note": "None of the 655 open roles is in New York; no NYC office among its 4 US offices."
+    }
+  },
+  {
+    "id": "zipline",
+    "name": "Zipline",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.zipline.com/",
+    "summary": {
+      "value": "Autonomous drone delivery of food, groceries and medicine.",
+      "source": "https://www.zipline.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "South San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.zipline.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Proudly building hardware at our headquarters in South San Francisco, California.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.zipline.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "flyzipline",
+      "url": "https://job-boards.greenhouse.io/flyzipline",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://job-boards.greenhouse.io/flyzipline",
+      "asOf": "2026-10-23",
+      "note": "3 of 350 open roles list New York, NY among their locations (ground charging infrastructure development and a Northeast site acquisition manager). No NYC office found."
+    },
+    "funding": {
+      "value": {
+        "round": "Series H",
+        "amount": "$800M total at a $7.6B valuation",
+        "date": "2026-03"
+      },
+      "source": "https://pulse2.com/zipline-200-million-secured-for-drone-delivery-expansion/amp/",
+      "asOf": "2026-10-23",
+      "note": "$600M in January 2026 plus a $200M extension in March 2026. Bloomberg reported early talks in Sept 2026 to raise about $1B at about $20B (not confirmed)."
+    },
+    "headcount": {
+      "value": "501-1000",
+      "source": "https://komo.ai/directory/zipline",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Only a directory estimate (500-1,000) found; not opened. 350 open roles suggests it is growing."
+    }
+  }
+]

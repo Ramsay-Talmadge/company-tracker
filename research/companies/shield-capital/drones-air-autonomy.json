@@ -1,0 +1,92 @@
+[
+  {
+    "id": "overwatch-imaging",
+    "name": "Overwatch Imaging",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.overwatchimaging.com/",
+    "summary": {
+      "value": "AI-driven wide-area search and ISR sensors and software, for missions from emergency response to border security and tactical ISR.",
+      "source": "https://www.overwatchimaging.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Hood River",
+        "region": "OR",
+        "country": "United States"
+      },
+      "source": "https://www.overwatchimaging.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Hood River, Oregon 97031 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.overwatchimaging.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://overwatchimaging.bamboohr.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.overwatchimaging.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "vector",
+    "name": "Vector",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.tfvector.com/",
+    "summary": {
+      "value": "\"Wartech for the Warfighter\": rapidly equips warfighters with new technology through tactical integration and its own products.",
+      "source": "https://www.tfvector.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Salt Lake City",
+        "region": "UT",
+        "country": "United States"
+      },
+      "source": "https://www.tfvector.com/",
+      "asOf": "2026-10-23",
+      "note": "Site: \"In mid-2025, the company relocated its headquarters to Salt Lake City, Utah.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.tfvector.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact form at https://www.tfvector.com/ (the Ashby board named \"vector\" belongs to a different, freight-software company).",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.tfvector.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

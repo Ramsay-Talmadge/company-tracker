@@ -1,0 +1,16 @@
+[
+  {
+    "id": "spartan-radar",
+    "name": "Spartan Radar",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://spartanradar.com"
+  }
+]

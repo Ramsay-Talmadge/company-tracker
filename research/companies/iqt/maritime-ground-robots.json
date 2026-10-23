@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sofar-ocean",
+    "name": "Sofar Ocean",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.sofarocean.com/",
+    "summary": {
+      "value": "Ocean intelligence platform: real-time maritime data from its sensor network, with a defense line of business.",
+      "source": "https://www.sofarocean.com/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinsf.com/job/staff-scientist-marine-acoustics/10074943",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "San Francisco waterfront per search-result summaries (Built In); not on an opened page. Job board lists Bay Area, remote US and Copenhagen."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/sofarocean",
+      "asOf": "2026-10-22"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "sofarocean",
+      "url": "https://jobs.ashbyhq.com/sofarocean",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/sofarocean",
+      "asOf": "2026-10-22",
+      "note": "None of the 8 open roles is in New York; some are remote within the US."
+    }
+  }
+]

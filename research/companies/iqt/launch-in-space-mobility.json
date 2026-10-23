@@ -1,0 +1,303 @@
+[
+  {
+    "id": "abl-space-systems",
+    "name": "Long Wall",
+    "nameCheck": "corrected",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://ablspacesystems.com/",
+    "mapName": "ABL Space Systems",
+    "nameNote": "ABL Space Systems rebranded as Long Wall in February 2025 and pivoted from commercial launch to national defense. In-Q-Tel's list still uses the old name.",
+    "summary": {
+      "value": "Former small-launch company (RS1 rocket) that rebranded as Long Wall in 2025 to focus on national defense and deterrence.",
+      "source": "https://newspaceeconomy.ca/2025/10/20/how-did-abl-space-systems-become-long-wall/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Long Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://newspaceeconomy.ca/2025/10/20/how-did-abl-space-systems-become-long-wall/",
+      "asOf": "2026-10-23",
+      "note": "Article describes a manufacturing and headquarters complex at the Port of Long Beach. The old ABL site still says El Segundo; the job board lists both."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://newspaceeconomy.ca/2025/10/20/how-did-abl-space-systems-become-long-wall/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "longwall",
+      "url": "https://jobs.lever.co/longwall",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/longwall",
+      "asOf": "2026-10-23",
+      "note": "None of the 29 open roles is in New York (El Segundo and Long Beach, CA)."
+    }
+  },
+  {
+    "id": "clearspace",
+    "name": "ClearSpace",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://clearspace.today/",
+    "summary": {
+      "value": "In-orbit servicing missions for satellite inspection, life extension and debris removal.",
+      "source": "https://clearspace.today/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Luxembourg"
+      },
+      "source": "https://clearspace.today/about",
+      "asOf": "2026-10-23",
+      "note": "Founded in Switzerland in 2018; headquartered in Luxembourg."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://clearspace.today/about",
+      "asOf": "2026-10-23",
+      "note": "\"Operates across Switzerland, the United Kingdom, Germany, and Luxembourg\"; no US presence."
+    }
+  },
+  {
+    "id": "d-orbit",
+    "name": "D-Orbit",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.dorbit.space/",
+    "summary": {
+      "value": "Space logistics: satellite carriers, in-orbit transport and near-real-time data services.",
+      "source": "https://dorbit.space/about-us/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Italy"
+      },
+      "source": "https://dorbit.space/about-us/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Italy with offices in Portugal, Greece, the UK, and an experienced US team focused on bus design, manufacturing, and commercialization.\""
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://dorbit.space/about-us/",
+      "asOf": "2026-10-23",
+      "note": "Has a US team; no US office address found."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://dorbit-space.factorial.it/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://dorbit.space/about-us/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "digital-solid-state-propulsion",
+    "name": "Digital Solid State Propulsion",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://dssptech.com/",
+    "summary": {
+      "value": "Makes electrically controlled solid propellants and propulsion (Digital Solid State Propulsion, Inc.).",
+      "source": "https://dssptech.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Reno",
+        "region": "NV",
+        "country": "United States"
+      },
+      "source": "https://dssptech.com/",
+      "asOf": "2026-10-23",
+      "note": "Address on McCarran Blvd, Reno, Nevada 89502 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://dssptech.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://dssptech.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://dssptech.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "kurs-orbital",
+    "name": "Kurs Orbital",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "stub",
+    "website": "https://kursorbital.com/",
+    "summary": {
+      "value": "Autonomous rendezvous module (ARCap) for on-orbit servicing, built on the Soviet/Ukrainian KURS docking-system heritage.",
+      "source": "https://kursorbital.com/about",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Turin",
+        "country": "Italy"
+      },
+      "source": "https://kursorbital.com/about",
+      "asOf": "2026-10-23",
+      "note": "\"2022 Kurs Orbital HQ in Italy, ESA BIC Turin\"; Ukrainian founding team."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://kursorbital.com/about",
+      "asOf": "2026-10-23",
+      "note": "No US office or entity on the site."
+    }
+  },
+  {
+    "id": "morpheus-space",
+    "name": "Morpheus Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.morpheus.space/",
+    "summary": {
+      "value": "Electric propulsion for satellites (GO-2 FEEP thrusters): \"efficient and reliable satellite mobility.\"",
+      "source": "https://www.morpheus.space/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Dresden",
+        "country": "Germany"
+      },
+      "source": "https://www.startbase.de/news/buero-in-los-angeles-fuer-morpheus-space/",
+      "asOf": "2026-10-23",
+      "note": "Dresden-founded; opened its first US office in Los Angeles in 2021 (own site: \"opened our U.S. office in 2021\"). A newsletter says the US office later moved within El Segundo; not confirmed."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.morpheus.space/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site; contact through https://www.morpheus.space/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.morpheus.space/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "starfish-space",
+    "name": "Starfish Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.starfishspace.com/",
+    "summary": {
+      "value": "Satellite servicing: Otter, \"an autonomous satellite servicing vehicle\" that docks with satellites using electric propulsion, first for life extension and disposal.",
+      "source": "https://www.starfishspace.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Tukwila",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/starfish-space-inc",
+      "asOf": "2026-10-23",
+      "note": "Careers page: \"proud to call the Seattle area our home\"; job board lists Tukwila, WA plus a D.C. office."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.starfishspace.com/careers/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "starfish-space-inc",
+      "url": "https://jobs.ashbyhq.com/starfish-space-inc",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/starfish-space-inc",
+      "asOf": "2026-10-23",
+      "note": "None of the 12 open roles is in New York (Tukwila, WA and Washington, D.C.)."
+    }
+  }
+]

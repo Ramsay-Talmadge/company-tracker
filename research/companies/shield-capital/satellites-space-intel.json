@@ -1,0 +1,30 @@
+[
+  {
+    "id": "hawkeye-360",
+    "name": "HawkEye 360",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://he360.com"
+  },
+  {
+    "id": "star-catcher",
+    "name": "Star Catcher",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://star-catcher.com"
+  }
+]

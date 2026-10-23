@@ -1,0 +1,47 @@
+[
+  {
+    "id": "dust-identity",
+    "name": "DUST Identity",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.dustidentity.com/",
+    "summary": {
+      "value": "Gives materials and products a clone-proof identity using engineered diamond-dust markers tied to a digital record, for aerospace and defense supply chains, secure electronics and high-value goods.",
+      "source": "https://www.dustidentity.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Newton",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.dustidentity.com/",
+      "asOf": "2026-10-23",
+      "note": "Address on Wells Ave, Newton, MA 02459 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.dustidentity.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://www.dustidentity.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.dustidentity.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

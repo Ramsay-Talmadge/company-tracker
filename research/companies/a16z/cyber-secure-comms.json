@@ -1,0 +1,91 @@
+[
+  {
+    "id": "eclypsium",
+    "name": "Eclypsium",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://eclypsium.com/",
+    "summary": {
+      "value": "Infrastructure assurance platform that protects mission-critical hardware and detects compromised devices in enterprises and government agencies.",
+      "source": "https://eclypsium.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Portland",
+        "region": "OR",
+        "country": "United States"
+      },
+      "source": "https://eclypsium.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Portland\"; 919 SW Taylor St, Portland, OR 97205."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://eclypsium.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://eclypsium.com/company/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://eclypsium.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "toka",
+    "name": "Toka",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://tokagroup.com/",
+    "summary": {
+      "value": "\"Empowers trusted governments with breakthrough intelligence and defense technologies.\"",
+      "source": "https://tokagroup.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "region": "MD",
+        "country": "United States"
+      },
+      "source": "https://tokagroup.com/",
+      "asOf": "2026-10-23",
+      "note": "\"TokaGroup, Inc. is headquartered in Maryland\"; also operates in Israel."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://tokagroup.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://tokagroup.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://tokagroup.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office mentioned."
+    }
+  }
+]

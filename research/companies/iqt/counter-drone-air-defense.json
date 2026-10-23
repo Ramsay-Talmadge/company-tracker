@@ -1,0 +1,154 @@
+[
+  {
+    "id": "echodyne",
+    "name": "Echodyne",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.echodyne.com/",
+    "summary": {
+      "value": "Radar maker. Own tagline: \"Radar Reinvented.\" Open roles are in radar hardware, test and PCB design.",
+      "source": "https://www.echodyne.com/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "Kirkland",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.echodyne.com/",
+      "asOf": "2026-10-22",
+      "note": "Address in Kirkland, WA 98034 on the company site; roles also in Woodinville, WA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.echodyne.com/",
+      "asOf": "2026-10-22"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "echodynecorp",
+      "url": "https://job-boards.greenhouse.io/echodynecorp",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/echodynecorp",
+      "asOf": "2026-10-22",
+      "note": "None of the 53 open roles is in New York (Washington state)."
+    }
+  },
+  {
+    "id": "skysafe",
+    "name": "SkySafe",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.skysafe.io/",
+    "summary": {
+      "value": "Drone detection and airspace intelligence: \"identify, track, analyze, and act on unauthorized drone activity.\"",
+      "source": "https://www.skysafe.io/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.cbinsights.com/company/skysafe",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "From search-result summaries of CB Insights and the San Diego Business Journal, not opened; the company page names no city."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.skysafe.io/company",
+      "asOf": "2026-10-22",
+      "note": "Leadership page: US founders, ex-US Air Force CEO; the HQ city itself is unconfirmed."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "skysafe",
+      "url": "https://jobs.lever.co/skysafe",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.skysafe.io/",
+      "asOf": "2026-10-22",
+      "note": "No New York mention on the site; the job board had no open roles."
+    }
+  },
+  {
+    "id": "spotterrf",
+    "name": "SpotterRF",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.spotterrf.com/",
+    "nameNote": "Now trades as Spotter Global.",
+    "summary": {
+      "value": "Makes compact military-grade surveillance and drone-detection radars, manufactured in the USA (\"over 10,000 military grade COTS compact security radars\").",
+      "source": "https://www.spotterrf.com/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": {
+        "city": "Orem",
+        "region": "UT",
+        "country": "United States"
+      },
+      "source": "https://www.onvif.org/blog/tag/radar",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "Orem, UT per search-result summaries (ONVIF profile, Dealroom); not confirmed on an opened page."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.spotterrf.com/",
+      "asOf": "2026-10-22",
+      "note": "Site says the radars are manufactured in the USA."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.spotterrf.com/careers",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.spotterrf.com/",
+      "asOf": "2026-10-22",
+      "note": "No New York mention on the site."
+    }
+  }
+]

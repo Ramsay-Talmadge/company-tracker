@@ -1,0 +1,220 @@
+[
+  {
+    "id": "blackshark-ai",
+    "name": "Blackshark.ai",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://blackshark.ai/"
+  },
+  {
+    "id": "cognitive-space",
+    "name": "Cognitive Space",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.cognitivespace.com/"
+  },
+  {
+    "id": "fleet-space",
+    "name": "Fleet Space",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://fleetspace.com/"
+  },
+  {
+    "id": "heo",
+    "name": "HEO",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.heo-robotics.com/"
+  },
+  {
+    "id": "iceye",
+    "name": "ICEYE",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://iceye.com"
+  },
+  {
+    "id": "myriota",
+    "name": "Myriota",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://myriota.com/"
+  },
+  {
+    "id": "observable-space",
+    "name": "Observable Space",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://observable.space/"
+  },
+  {
+    "id": "open-cosmos",
+    "name": "Open Cosmos",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.open-cosmos.com/"
+  },
+  {
+    "id": "orbital-insight",
+    "name": "Orbital Insight",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://orbitalinsight.com/"
+  },
+  {
+    "id": "satvu",
+    "name": "SatVu",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.satellitevu.com/"
+  },
+  {
+    "id": "seerai",
+    "name": "SeerAI",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://seer.ai/"
+  },
+  {
+    "id": "thinkom",
+    "name": "ThinKom",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.thinkom.com/"
+  },
+  {
+    "id": "transcelestial",
+    "name": "Transcelestial",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://transcelestial.com/"
+  },
+  {
+    "id": "trl11",
+    "name": "TRL11",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.trl11.com/"
+  },
+  {
+    "id": "xona-space-systems",
+    "name": "Xona Space Systems",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.xonaspace.com/"
+  }
+]

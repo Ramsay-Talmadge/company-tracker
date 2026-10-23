@@ -1,0 +1,268 @@
+[
+  {
+    "id": "6k",
+    "name": "6K",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.6kinc.com/"
+  },
+  {
+    "id": "air-company",
+    "name": "Air Company",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.aircompany.com/"
+  },
+  {
+    "id": "atomic-tessellator",
+    "name": "Atomic Tessellator",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://atomictessellator.com/"
+  },
+  {
+    "id": "edge",
+    "name": "Edge",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.tactical-edge.com/"
+  },
+  {
+    "id": "fortify",
+    "name": "Fortify",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://3dfortify.com/"
+  },
+  {
+    "id": "general-matter",
+    "name": "General Matter",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "founders-fund",
+        "relevance": "medium"
+      },
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://generalmatter.com"
+  },
+  {
+    "id": "icon",
+    "name": "ICON",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://iconbuild.com"
+  },
+  {
+    "id": "mariana-minerals",
+    "name": "Mariana Minerals",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://marianaminerals.com"
+  },
+  {
+    "id": "metox",
+    "name": "MetOx",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.metoxtech.com/"
+  },
+  {
+    "id": "mitra-chem",
+    "name": "Mitra Chem",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.mitrachem.com/"
+  },
+  {
+    "id": "noveon",
+    "name": "Noveon",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://noveon.co/"
+  },
+  {
+    "id": "phoenix-tailings",
+    "name": "Phoenix Tailings",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://phoenixtailings.com/"
+  },
+  {
+    "id": "radiant",
+    "name": "Radiant",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "medium"
+      },
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://radiantnuclear.com"
+  },
+  {
+    "id": "reach-power",
+    "name": "Reach Power",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://reachpower.com/"
+  },
+  {
+    "id": "sila-nanotechnologies",
+    "name": "Sila Nanotechnologies",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://silanano.com"
+  },
+  {
+    "id": "substrate",
+    "name": "Substrate",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      },
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://substrate.com"
+  },
+  {
+    "id": "vorbeck",
+    "name": "Vorbeck",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "iqt",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.vorbeck.com/"
+  }
+]

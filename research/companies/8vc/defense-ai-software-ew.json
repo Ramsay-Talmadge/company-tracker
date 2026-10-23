@@ -1,0 +1,143 @@
+[
+  {
+    "id": "edgybees",
+    "name": "Edgybees",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://edgybees.com/",
+    "summary": {
+      "value": "Turns satellite and full-motion video imagery into actionable insight through automated, accurate, real-time georegistration.",
+      "source": "https://edgybees.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://edgybees.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location on the pages opened. Linked company page is \"Edgybees Ltd\" (likely Israel); not confirmed."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://sosnc.gov/online_services/search/Business_Registration_profile/15185271",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "A North Carolina record lists \"Edgy Bees Inc.\" (Delaware, 2019) with status revoked; not confirmed as the same company."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://edgybees.com/company/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://edgybees.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "premise",
+    "name": "Premise",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://premise.com/",
+    "summary": {
+      "value": "Crowdsourced data and data-driven intelligence: \"Data for Every Decision.\"",
+      "source": "https://premise.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/premise-data",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "San Francisco with offices in Washington, D.C., Seattle, Portland and London, per search-result summaries of Built In; not opened."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/premise-data",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on premise.com; contact through https://premise.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://premise.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office in the listings found."
+    }
+  },
+  {
+    "id": "rebellion-defense",
+    "name": "Rebellion",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://rebelliondefense.com/",
+    "nameNote": "Formerly Rebellion Defense; the site now calls the company Rebellion Industries (founder and CEO Shu Chowdhury).",
+    "summary": {
+      "value": "\"An intelligence shield for critical assets\": sensors and software to sense, predict and defy threats such as drones to critical infrastructure.",
+      "source": "https://rebelliondefense.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Washington",
+        "region": "DC",
+        "country": "United States"
+      },
+      "source": "https://www.executivegov.com/articles/ben-fitzgerald-to-take-on-ceo-role-at-rebellion-defense",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Washington, D.C. per search-result summaries (ExecutiveGov 2023, StartupHub 2026); not on an opened page."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.executivegov.com/articles/ben-fitzgerald-to-take-on-ceo-role-at-rebellion-defense",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; the old Greenhouse board (rebelliondefense) has 0 roles. Contact through https://rebelliondefense.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://rebelliondefense.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

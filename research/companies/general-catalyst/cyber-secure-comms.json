@@ -1,0 +1,65 @@
+[
+  {
+    "id": "graylark-technologies-inc",
+    "name": "Graylark Technologies",
+    "nameCheck": "corrected",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://graylark.com/",
+    "mapName": "Graylark Technologies, Inc.",
+    "summary": {
+      "value": "Applied AI research lab: Raven, a visual investigation workspace that turns fragmented real-world imagery into actionable intelligence for law enforcement, government and investigative teams.",
+      "source": "https://graylark.com/company",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://graylark.com/company",
+      "asOf": "2026-10-23",
+      "note": "Company page: \"Lexington Ave / New York\"."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://graylark.com/company",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact info@graylark.io",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://graylark.com/company",
+      "asOf": "2026-10-23",
+      "note": "Office on Lexington Ave, New York."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$10.7M",
+        "date": "2026"
+      },
+      "source": "https://graylark.com/news/graylark-raises-10-7-million",
+      "asOf": "2026-10-23",
+      "note": "Led by General Catalyst, with AI Grant; month not shown on the page."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://graylark.com/company",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No headcount found."
+    }
+  }
+]

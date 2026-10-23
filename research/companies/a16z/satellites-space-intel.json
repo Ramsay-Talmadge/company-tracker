@@ -1,0 +1,34 @@
+[
+  {
+    "id": "astranis",
+    "name": "Astranis",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://www.astranis.com/"
+  },
+  {
+    "id": "eon",
+    "name": "EON",
+    "nameCheck": "unchecked",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://endeavornetworks.com/"
+  }
+]

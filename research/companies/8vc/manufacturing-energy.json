@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fractile",
+    "name": "Fractile",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://fractile.ai"
+  },
+  {
+    "id": "freeform",
+    "name": "Freeform",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://freeform.co"
+  },
+  {
+    "id": "halo-industries",
+    "name": "Halo Industries",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://halo-industries.com"
+  },
+  {
+    "id": "icomat",
+    "name": "iCOMAT",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://icomat.co.uk"
+  }
+]

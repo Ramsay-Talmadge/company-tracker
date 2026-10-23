@@ -1,0 +1,239 @@
+[
+  {
+    "id": "code-metal",
+    "name": "Code Metal",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.codemetal.ai/",
+    "summary": {
+      "value": "Verifiable, AI-enabled code translation for mission-critical industries: translate, verify and optimize code for any hardware, with proofs it is correct.",
+      "source": "https://www.codemetal.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/code-metal",
+      "asOf": "2026-10-23",
+      "note": "\"Founded in 2023 with offices in Boston and San Francisco\"; also a Washington DC office."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/code-metal",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "code-metal",
+      "url": "https://jobs.ashbyhq.com/code-metal",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/code-metal",
+      "asOf": "2026-10-23",
+      "note": "None of the 37 open roles is in New York (Boston, San Francisco, DC and remote)."
+    }
+  },
+  {
+    "id": "danti",
+    "name": "Danti",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://danti.ai/",
+    "summary": {
+      "value": "Agentic intelligence platform that dispatches specialised AI agents in parallel, for defense and enterprise users.",
+      "source": "https://intelligencecommunitynews.com/danti-launches-next-gen-agentic-intelligence-platform/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://www.hypepotamus.com/atlanta-danti-ai-platform-defense-enterprise/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Atlanta per search-result summaries (Hypepotamus, Dealroom); not on an opened page."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.hypepotamus.com/atlanta-danti-ai-platform-defense-enterprise/",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://danti.ai/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://danti.ai/careers",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "ironflow-ai",
+    "name": "Ironflow AI",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.ironflow.ai/",
+    "summary": {
+      "value": "AI-native ERP for defense, aerospace, space and advanced manufacturers (GovCloud, CUI and ITAR support). Founded by US Marines.",
+      "source": "https://www.ironflow.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/ironflow",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all 5 open roles are in San Diego."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/ironflow",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "ironflow",
+      "url": "https://jobs.lever.co/ironflow",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/ironflow",
+      "asOf": "2026-10-23",
+      "note": "None of the 5 open roles is in New York."
+    }
+  },
+  {
+    "id": "rangeview",
+    "name": "Rangeview",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://rangeview.com/",
+    "summary": {
+      "value": "\"On a mission to build the foundry system that reindustrializes America\"; ITAR-registered manufacturer.",
+      "source": "https://job-boards.greenhouse.io/rangeviewinc",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/rangeviewinc",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all open roles are in El Segundo, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/rangeviewinc",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "rangeviewinc",
+      "url": "https://job-boards.greenhouse.io/rangeviewinc",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/rangeviewinc",
+      "asOf": "2026-10-23",
+      "note": "None of the 11 open roles is in New York."
+    }
+  },
+  {
+    "id": "watchtower-labs",
+    "name": "Watchtower Labs",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.watchtowerlabs.ai/",
+    "summary": {
+      "value": "\"Software Enabling Freedom of Action\": AI and simulation to help defense planners make logistics decisions. Came out of stealth on 2026-10-21 with a $35M seed led by Shield Capital and Conviction.",
+      "source": "https://upstartsmedia.com/p/watchtower-35m-defense-logistics",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Bellevue",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.fastaijobs.com/companies/watchtower-labs",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Seattle area (Bellevue or Seattle) per search-result summaries; not on an opened page."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://upstartsmedia.com/p/watchtower-35m-defense-logistics",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.watchtowerlabs.ai/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.watchtowerlabs.ai/careers",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
+  }
+]

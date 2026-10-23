@@ -1,0 +1,57 @@
+[
+  {
+    "id": "applied-intuition",
+    "name": "Applied Intuition",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "high"
+      },
+      {
+        "id": "lux",
+        "relevance": "high"
+      },
+      {
+        "id": "general-catalyst",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.appliedintuition.com/",
+    "summary": {
+      "value": "\"Powers physical AI, automating machines across automotive, defense, trucking, mining, construction, and agriculture.\"",
+      "source": "https://www.appliedintuition.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sunnyvale",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.appliedintuition.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Sunnyvale, California.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.appliedintuition.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "applied",
+      "url": "https://jobs.ashbyhq.com/applied",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/applied",
+      "asOf": "2026-10-23",
+      "note": "None of the 330 open roles is in New York."
+    }
+  }
+]

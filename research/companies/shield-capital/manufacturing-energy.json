@@ -1,0 +1,16 @@
+[
+  {
+    "id": "mpower-technology",
+    "name": "mPower Technology",
+    "nameCheck": "unchecked",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "high"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://mpowertech.com"
+  }
+]

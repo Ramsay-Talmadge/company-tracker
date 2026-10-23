@@ -1,0 +1,47 @@
+[
+  {
+    "id": "arxlight",
+    "name": "Arxlight",
+    "nameCheck": "confirmed",
+    "sector": "counter-drone-air-defense",
+    "groups": [
+      {
+        "id": "shield-capital",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://arxlight.ai/",
+    "summary": {
+      "value": "Stealth company: \"building lightning fast interceptors to save lives.\"",
+      "source": "https://arxlight.ai/",
+      "asOf": "2026-10-22"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://arxlight.ai/",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "Stealth site gives no location; Simplify's profile lists headquarters as N/A."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://simplify.jobs/c/Arxlight",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "Assumed US: backed by Shield Capital and described as serving US national-security customers; no address found."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "Contact through https://arxlight.ai/ (stealth; Simplify lists postings at https://simplify.jobs/c/Arxlight)",
+      "checkedOn": "2026-10-22"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://arxlight.ai/",
+      "asOf": "2026-10-22",
+      "unverified": true,
+      "note": "No location information at all."
+    }
+  }
+]

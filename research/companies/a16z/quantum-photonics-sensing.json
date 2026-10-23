@@ -1,0 +1,16 @@
+[
+  {
+    "id": "specter",
+    "name": "Specter",
+    "nameCheck": "unchecked",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "a16z",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "pending",
+    "website": "https://specter.co"
+  }
+]

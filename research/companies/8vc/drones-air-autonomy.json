@@ -1,0 +1,47 @@
+[
+  {
+    "id": "boom-supersonic",
+    "name": "Boom Supersonic",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "8vc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://boomsupersonic.com/",
+    "summary": {
+      "value": "Builds supersonic airliners and turbines; calls itself \"America's most vertically integrated aviation and energy company.\"",
+      "source": "https://boomsupersonic.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://boomsupersonic.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Careers page centres on Denver, including a 200,000 sq ft turbine factory there; the word headquarters is not used."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://boomsupersonic.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://boomsupersonic.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://boomsupersonic.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Only mentions New York in comparisons; work is in Denver."
+    }
+  }
+]
