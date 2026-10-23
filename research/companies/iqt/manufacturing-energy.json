@@ -2,7 +2,7 @@
   {
     "id": "6k",
     "name": "6K",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -10,13 +10,44 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.6kinc.com/"
+    "depth": "core",
+    "website": "https://www.6kinc.com/",
+    "summary": {
+      "value": "UniMelt plasma technology for sustainable production of critical materials: additive-manufacturing powders, battery materials and more, including federal and defense uses.",
+      "source": "https://www.6kinc.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "North Andover",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.6kinc.com/",
+      "asOf": "2026-10-23",
+      "note": "Addresses in North Andover, MA and Burgettstown, PA on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.6kinc.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.6kinc.com/about-6k-inc/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.6kinc.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "air-company",
     "name": "Air Company",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -24,13 +55,63 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.aircompany.com/"
+    "depth": "full",
+    "website": "https://www.aircompany.com/",
+    "nameNote": "Brands itself AIRCO (formerly AIR COMPANY).",
+    "summary": {
+      "value": "Modular fuel-production systems that use power to make drop-in fuels from CO2 at the point of need, reducing dependence on delivered-fuel logistics; also makes CO2-derived sustainable aviation fuel.",
+      "source": "https://www.aircompany.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Brooklyn",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/air-company/offices",
+      "asOf": "2026-10-23",
+      "note": "Built In NYC: HQ at 10 Grand St (zip 11211) and a second office at 456 Johnson Ave (11237), both Brooklyn. Manufacturing hub in New Britain, PA (company site)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/air-company/offices",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "aircompany",
+      "url": "https://job-boards.greenhouse.io/aircompany",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/air-company/offices",
+      "asOf": "2026-10-23",
+      "note": "Brooklyn headquarters (Built In NYC). All 8 current open roles are at the New Britain, PA plant, so ask where a role would sit."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$69M",
+        "date": "2024-09"
+      },
+      "source": "https://www.aircompany.com/",
+      "asOf": "2026-10-23",
+      "note": "Led by Avfuel, with Lowercarbon, IQT, Toyota Ventures and JetBlue Ventures; earlier $30M Series A in 2022."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/air-company/offices",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 89 total employees."
+    }
   },
   {
     "id": "atomic-tessellator",
     "name": "Atomic Tessellator",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -38,13 +119,31 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://atomictessellator.com/"
+    "depth": "stub",
+    "website": "https://atomictessellator.com/",
+    "summary": {
+      "value": "Discovers alternatives to critical minerals through atomic-scale simulation, synthesis and verification.",
+      "source": "https://atomictessellator.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://atomictessellator.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location found; In-Q-Tel's list places it in Europe."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://atomictessellator.com/",
+      "asOf": "2026-10-23",
+      "note": "No US office or entity found."
+    }
   },
   {
     "id": "edge",
     "name": "Edge",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -52,13 +151,45 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.tactical-edge.com/"
+    "depth": "core",
+    "website": "https://www.tactical-edge.com/",
+    "nameNote": "Tactical Edge Systems.",
+    "summary": {
+      "value": "Deployable energy and elevated connectivity for missions where infrastructure is destroyed or absent: tethered relay towers and on-demand hydrogen fuel. Selected for NATO DIANA phase II.",
+      "source": "https://www.tactical-edge.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Billerica",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.tactical-edge.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Billerica, MA 01862 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.tactical-edge.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://www.tactical-edge.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.tactical-edge.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "fortify",
     "name": "Fortify",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -66,13 +197,50 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://3dfortify.com/"
+    "depth": "core",
+    "website": "https://3dfortify.com/",
+    "summary": {
+      "value": "Composite 3D printing (Fluxprint: magnetics plus DLP printing) with aligned fibers for aerospace, electronics and tooling.",
+      "source": "https://www.fabbaloo.com/blog/2019/1/17/fortify-fortifies-composite-3d-printing",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of this source; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Boston",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.fabbaloo.com/blog/2019/1/17/fortify-fortifies-composite-3d-printing",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From 2019-2021 coverage via search; the site did not answer and no news since 2021, so it may no longer operate."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.fabbaloo.com/blog/2019/1/17/fortify-fortifies-composite-3d-printing",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "Site not reachable; no careers page found.",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://3dfortify.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No current information."
+    }
   },
   {
     "id": "general-matter",
     "name": "General Matter",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -88,13 +256,47 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://generalmatter.com"
+    "depth": "core",
+    "website": "https://generalmatter.com/",
+    "summary": {
+      "value": "\"Fueling American power\": nuclear energy, made at home, to end foreign reliance.",
+      "source": "https://generalmatter.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/generalmatter",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site says General Matter, Inc., California; 106 of 130 open roles are in Los Angeles, others in Paducah, KY."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/generalmatter",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "generalmatter",
+      "url": "https://job-boards.greenhouse.io/generalmatter",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/generalmatter",
+      "asOf": "2026-10-23",
+      "note": "None of the 130 open roles is in New York."
+    }
   },
   {
     "id": "icon",
     "name": "ICON",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -106,13 +308,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://iconbuild.com"
+    "depth": "core",
+    "website": "https://www.iconbuild.com/",
+    "summary": {
+      "value": "ICON Technology, Inc.: \"Intelligent Machines Building Humanity's Future\"; designs and builds structures with its own machines.",
+      "source": "https://www.iconbuild.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.cbinsights.com/company/icon-3d",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Austin per search summaries (CB Insights, Built In); not on an opened page."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.iconbuild.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.iconbuild.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.iconbuild.com/careers",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found. (The Ashby board named \"icon\" with New York roles belongs to a different company.)"
+    }
   },
   {
     "id": "mariana-minerals",
     "name": "Mariana Minerals",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -124,13 +359,46 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://marianaminerals.com"
+    "depth": "core",
+    "website": "https://marianaminerals.com/",
+    "summary": {
+      "value": "Software-first, vertically integrated minerals company supplying the minerals critical to energy, AI and defense technologies.",
+      "source": "https://marianaminerals.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/marianaminerals",
+      "asOf": "2026-10-23",
+      "note": "Job board location \"San Francisco HQ\"; sites in Moab, UT and Houston, TX."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/marianaminerals",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "marianaminerals",
+      "url": "https://jobs.ashbyhq.com/marianaminerals",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/marianaminerals",
+      "asOf": "2026-10-23",
+      "note": "None of the 97 open roles is in New York."
+    }
   },
   {
     "id": "metox",
     "name": "MetOx",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -138,13 +406,46 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.metoxtech.com/"
+    "depth": "core",
+    "website": "https://www.metoxtech.com/",
+    "summary": {
+      "value": "US producer of high-temperature superconducting (HTS) wire for fusion energy, advanced magnets and next-generation power infrastructure.",
+      "source": "https://www.metoxtech.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Houston",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.metoxtech.com/",
+      "asOf": "2026-10-23",
+      "note": "Address on Tanner Road, Houston, TX 77041 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.metoxtech.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "metoxinternationalinc",
+      "url": "https://job-boards.greenhouse.io/metoxinternationalinc",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/metoxinternationalinc",
+      "asOf": "2026-10-23",
+      "note": "None of the 11 open roles is in New York."
+    }
   },
   {
     "id": "mitra-chem",
     "name": "Mitra Chem",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -152,13 +453,44 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.mitrachem.com/"
+    "depth": "core",
+    "website": "https://www.mitrachem.com/",
+    "summary": {
+      "value": "AI-enabled innovator and manufacturer of materials critical for energy, AI and defense (including LFP cathode material).",
+      "source": "https://www.mitrachem.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Mountain View",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.mitrachem.com/join-us",
+      "asOf": "2026-10-23",
+      "note": "Site and open roles: Mountain View, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.mitrachem.com/join-us",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.mitrachem.com/join-us",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.mitrachem.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York role."
+    }
   },
   {
     "id": "noveon",
     "name": "Noveon",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -166,13 +498,44 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://noveon.co/"
+    "depth": "core",
+    "website": "https://noveon.co/",
+    "summary": {
+      "value": "Next-generation rare-earth magnets for electrification.",
+      "source": "https://noveon.co/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Marcos",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://noveon.co/",
+      "asOf": "2026-10-23",
+      "note": "Address on Barker Road, San Marcos, TX 78666 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://noveon.co/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://noveon.co/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://noveon.co/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "phoenix-tailings",
     "name": "Phoenix Tailings",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -180,13 +543,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://phoenixtailings.com/"
+    "depth": "core",
+    "website": "https://phoenixtailings.com/",
+    "summary": {
+      "value": "Rare-earth metal refining and production in the US: \"Securing American industry, defense, and growth.\"",
+      "source": "https://phoenixtailings.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Exeter",
+        "region": "NH",
+        "country": "United States"
+      },
+      "source": "https://rare-earth-mining.com/phoenix-tailings/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site: \"Founded and headquartered in the United States\"; addresses in Exeter, NH, Burlington and Woburn, MA. Exeter as HQ is from a search summary."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://phoenixtailings.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "PhoenixTailings",
+      "url": "https://jobs.lever.co/PhoenixTailings",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/PhoenixTailings",
+      "asOf": "2026-10-23",
+      "note": "12 of 13 open roles are in Rochester, NY, which is upstate and does not count."
+    }
   },
   {
     "id": "radiant",
     "name": "Radiant",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -198,13 +595,47 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://radiantnuclear.com"
+    "depth": "core",
+    "website": "https://www.radiantnuclear.com/",
+    "nameNote": "Full name: Radiant Industries.",
+    "summary": {
+      "value": "Building the world's first mass-produced, portable nuclear microreactors.",
+      "source": "https://jobs.ashbyhq.com/radiant-industries",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/radiant-industries",
+      "asOf": "2026-10-23",
+      "note": "\"An El Segundo, CA-based startup\"; roles also in Washington, D.C. and Oak Ridge, TN."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/radiant-industries",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "radiant-industries",
+      "url": "https://jobs.ashbyhq.com/radiant-industries",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/radiant-industries",
+      "asOf": "2026-10-23",
+      "note": "None of the 100 open roles is in New York."
+    }
   },
   {
     "id": "reach-power",
     "name": "Reach Power",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -212,13 +643,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://reachpower.com/"
+    "depth": "core",
+    "website": "https://reachpower.com/",
+    "summary": {
+      "value": "Long-range wireless power-at-a-distance for defense, industrial and critical-infrastructure uses.",
+      "source": "https://reachpower.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Redwood City",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://reachpower.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "\"Our Redwood City, CA headquarters.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://reachpower.com/careers/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "reachpower",
+      "url": "https://jobs.lever.co/reachpower",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/reachpower",
+      "asOf": "2026-10-23",
+      "note": "None of the 2 open roles is in New York."
+    }
   },
   {
     "id": "sila-nanotechnologies",
     "name": "Sila Nanotechnologies",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -230,13 +694,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://silanano.com"
+    "depth": "core",
+    "website": "https://www.silanano.com/",
+    "summary": {
+      "value": "Invented and scaled the modern silicon anode: Titan Silicon delivers 20% more energy density for batteries.",
+      "source": "https://www.silanano.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Alameda",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.silanano.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Sila Alameda Headquarters, 2470 Mariner Square Loop\"; manufacturing plant in Moses Lake, WA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.silanano.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "silananotechnologies",
+      "url": "https://job-boards.greenhouse.io/silananotechnologies",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/silananotechnologies",
+      "asOf": "2026-10-23",
+      "note": "None of the 42 open roles is in New York."
+    }
   },
   {
     "id": "substrate",
     "name": "Substrate",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -248,13 +745,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://substrate.com"
+    "depth": "core",
+    "website": "https://substrate.com/",
+    "summary": {
+      "value": "Building America's next-generation semiconductor foundry, inventing technology to extend Moore's Law and cut the cost of leading-edge chipmaking.",
+      "source": "https://substrate.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/substrate",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all 7 open roles are in San Francisco."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/substrate",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "substrate",
+      "url": "https://jobs.ashbyhq.com/substrate",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/substrate",
+      "asOf": "2026-10-23",
+      "note": "None of the 7 open roles is in New York."
+    }
   },
   {
     "id": "vorbeck",
     "name": "Vorbeck",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -262,7 +793,39 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.vorbeck.com/"
+    "depth": "core",
+    "website": "https://vorbeck.com/",
+    "summary": {
+      "value": "US materials-science company making PFAS-free firefighting foam and lightweight, conformal antenna and signal technologies for first responders, defense and industry.",
+      "source": "https://vorbeck.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Jessup",
+        "region": "MD",
+        "country": "United States"
+      },
+      "source": "https://swh.princeton.edu/~cml/assets/pdf/Science%20Coalition%20-%20Success%20Stories.pdf",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "8306 Patuxent Range Road, Jessup, MD per search summaries of directories; the site did not render text."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://vorbeck.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://vorbeck.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://vorbeck.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   }
 ]

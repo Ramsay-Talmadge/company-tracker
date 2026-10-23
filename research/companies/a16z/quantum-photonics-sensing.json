@@ -2,7 +2,7 @@
   {
     "id": "specter",
     "name": "Specter",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -10,7 +10,43 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://specter.co"
+    "depth": "core",
+    "website": "https://specter.co/",
+    "summary": {
+      "value": "\"Creating a software defined physical world\": AI video sensors and long-range wireless mesh sensing for security of American businesses.",
+      "source": "https://startup.jobs/rf-systems-engineer-specter-8689224",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/specter",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all 37 open roles are in San Francisco."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/specter",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "specter",
+      "url": "https://jobs.ashbyhq.com/specter",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/specter",
+      "asOf": "2026-10-23",
+      "note": "None of the 37 open roles is in New York."
+    }
   }
 ]

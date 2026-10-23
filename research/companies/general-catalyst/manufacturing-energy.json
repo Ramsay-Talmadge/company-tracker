@@ -2,7 +2,7 @@
   {
     "id": "onodrim-industries",
     "name": "Onodrim Industries",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -14,13 +14,33 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://onodrim.com"
+    "depth": "stub",
+    "website": "https://www.onodrim.com/",
+    "summary": {
+      "value": "Technology-driven scale-up platform strengthening Europe's defence and industrial base by helping proven producers scale.",
+      "source": "https://www.onodrim.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Europe"
+      },
+      "source": "https://www.onodrim.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Locations: Amsterdam, London, Munich, Zurich, Turin, Warsaw, Vilnius, Kyiv; headquarters not named."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.onodrim.com/",
+      "asOf": "2026-10-23",
+      "note": "All locations are in Europe; Europe-focused mission."
+    }
   },
   {
     "id": "pacific-fusion",
     "name": "Pacific Fusion",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -28,13 +48,47 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://pacificfusion.com"
+    "depth": "core",
+    "website": "https://www.pacificfusion.com/",
+    "summary": {
+      "value": "Fusion energy company founded in 2023 \"to power the world with abundant, affordable, clean energy.\"",
+      "source": "https://www.pacificfusion.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Leandro",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/pacificfusion",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: most roles are based in San Leandro (build center), others in Fremont, CA and Los Lunas, NM."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/pacificfusion",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "pacificfusion",
+      "url": "https://job-boards.greenhouse.io/pacificfusion",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/pacificfusion",
+      "asOf": "2026-10-23",
+      "note": "None of the 26 open roles is in New York."
+    }
   },
   {
     "id": "re-build-manufacturing",
     "name": "Re:Build Manufacturing",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -42,7 +96,41 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://rebuildmanufacturing.com"
+    "depth": "core",
+    "website": "https://rebuildmanufacturing.com/",
+    "summary": {
+      "value": "Takes products from concept to full-scale production, uniting design, engineering and manufacturing.",
+      "source": "https://rebuildmanufacturing.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Framingham",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://rebuildmanufacturing.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site lists sites in Framingham MA, Avon OH, Colorado and Kalamazoo MI without naming a headquarters."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://rebuildmanufacturing.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "rebuildmanufacturing",
+      "url": "https://job-boards.greenhouse.io/rebuildmanufacturing",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/rebuildmanufacturing",
+      "asOf": "2026-10-23",
+      "note": "26 of 134 open roles are in New York State, but in Rochester and Rush (upstate), which do not count."
+    }
   }
 ]

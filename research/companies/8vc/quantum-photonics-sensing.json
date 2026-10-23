@@ -2,7 +2,7 @@
   {
     "id": "spartan-radar",
     "name": "Spartan Radar",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -10,7 +10,38 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://spartanradar.com"
+    "depth": "core",
+    "website": "https://www.spartanradar.com/",
+    "summary": {
+      "value": "Radar-based automotive safety for heavy vehicles.",
+      "source": "https://www.spartanradar.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Byron Center",
+        "region": "MI",
+        "country": "United States"
+      },
+      "source": "https://www.spartanradar.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Byron Center, MI 49315 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.spartanradar.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://www.spartanradar.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.spartanradar.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   }
 ]

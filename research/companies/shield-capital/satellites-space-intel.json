@@ -2,7 +2,7 @@
   {
     "id": "hawkeye-360",
     "name": "HawkEye 360",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -10,13 +10,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://he360.com"
+    "depth": "core",
+    "website": "https://www.he360.com/",
+    "summary": {
+      "value": "Signals intelligence from space for defense, intelligence and national-security leaders: detects, geolocates and characterizes radio-frequency emissions.",
+      "source": "https://job-boards.greenhouse.io/hawkeye360",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Herndon",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/hawkeye360",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: 14 of 16 open roles are in Herndon, VA; the site blocked reading."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/hawkeye360",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "hawkeye360",
+      "url": "https://job-boards.greenhouse.io/hawkeye360",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/hawkeye360",
+      "asOf": "2026-10-23",
+      "note": "None of the 16 open roles is in New York."
+    }
   },
   {
     "id": "star-catcher",
     "name": "Star Catcher",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -24,7 +58,40 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://star-catcher.com"
+    "depth": "core",
+    "website": "https://www.star-catcher.com/",
+    "summary": {
+      "value": "\"The first power grid in space\": on-demand energy beamed to satellites, delivering up to 10x more power.",
+      "source": "https://www.star-catcher.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Jacksonville",
+        "region": "FL",
+        "country": "United States"
+      },
+      "source": "https://www.star-catcher.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Site footer: Jacksonville, FL; Star Catcher Industries, Inc."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.star-catcher.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "star-catcher",
+      "url": "https://job-boards.greenhouse.io/star-catcher",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/star-catcher",
+      "asOf": "2026-10-23",
+      "note": "All 42 open roles are in Jacksonville."
+    }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "amca",
     "name": "Amca",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -14,13 +14,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://amca.com/"
+    "depth": "core",
+    "website": "https://www.amca.com/",
+    "summary": {
+      "value": "Building America's new industrial base: expands competition and capacity for the critical aerospace and defense components now made by single suppliers.",
+      "source": "https://www.amca.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "El Segundo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/amca",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all 52 open roles are in El Segundo."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/amca",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "amca",
+      "url": "https://job-boards.greenhouse.io/amca",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/amca",
+      "asOf": "2026-10-23",
+      "note": "None of the 52 open roles is in New York."
+    }
   },
   {
     "id": "senra-systems",
     "name": "Senra Systems",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -36,13 +70,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://senrasystems.us"
+    "depth": "core",
+    "website": "https://senrasystems.us/",
+    "summary": {
+      "value": "Builds high-quality wire harnesses with proprietary technology that unites design, data and production.",
+      "source": "https://senrasystems.us/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Redondo Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://senrasystems.us/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site lists Redondo Beach, CA 90278 and Cypress, CA 90630 without naming a headquarters."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://senrasystems.us/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "senrasystems",
+      "url": "https://job-boards.greenhouse.io/senrasystems",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/senrasystems",
+      "asOf": "2026-10-23",
+      "note": "None of the 20 open roles is in New York."
+    }
   },
   {
     "id": "westmag",
     "name": "Westmag",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -50,7 +118,40 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.westmag.com/"
+    "depth": "core",
+    "website": "https://www.westmag.com/",
+    "summary": {
+      "value": "Designs and manufactures drone motors and robot actuators in South San Francisco, with a domestic and allied supply chain.",
+      "source": "https://www.westmag.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "South San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.westmag.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Factory 01 - South San Francisco\"; \"Built in South San Francisco.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.westmag.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "westmag",
+      "url": "https://jobs.ashbyhq.com/westmag",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/westmag",
+      "asOf": "2026-10-23",
+      "note": "None of the 13 open roles is in New York."
+    }
   }
 ]

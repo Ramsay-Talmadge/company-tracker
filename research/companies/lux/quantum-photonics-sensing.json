@@ -2,7 +2,7 @@
   {
     "id": "windborne-systems",
     "name": "WindBorne Systems",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -10,7 +10,40 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://windbornesystems.com"
+    "depth": "core",
+    "website": "https://windbornesystems.com/",
+    "summary": {
+      "value": "Fuses atmospheric data from long-duration balloons with AI models for weather forecasting.",
+      "source": "https://windbornesystems.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Redwood Shores",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://windbornesystems.com/careers",
+      "asOf": "2026-10-23",
+      "note": "\"WindBorne Systems is based in Redwood Shores, California.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://windbornesystems.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "windborne-systems",
+      "url": "https://jobs.ashbyhq.com/windborne-systems",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/windborne-systems",
+      "asOf": "2026-10-23",
+      "note": "None of the 16 open roles is in New York."
+    }
   }
 ]

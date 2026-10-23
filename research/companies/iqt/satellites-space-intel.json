@@ -2,7 +2,7 @@
   {
     "id": "blackshark-ai",
     "name": "Blackshark.ai",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -10,13 +10,47 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://blackshark.ai/"
+    "depth": "core",
+    "website": "https://www.blackshark.ai/",
+    "summary": {
+      "value": "Builds real-world environments for AI, simulation and autonomy: turns imagery into structured world models (HUNTR, REPLIKA).",
+      "source": "https://www.blackshark.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Graz",
+        "country": "Austria"
+      },
+      "source": "https://www.cbinsights.com/company/blacksharkai",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Graz per search-result summaries; Microsoft invested in 2021."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://jobs.dou.ua/companies/blackshark-ai/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "An older listing says the team is in San Francisco, Seattle and Graz; not confirmed as current."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.blackshark.ai/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.blackshark.ai/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "cognitive-space",
     "name": "Cognitive Space",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -24,13 +58,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.cognitivespace.com/"
+    "depth": "core",
+    "website": "https://www.cognitivespace.com/",
+    "summary": {
+      "value": "Automates satellite operations and satellite data-as-a-service with AI.",
+      "source": "https://www.cognitivespace.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Houston",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.cognitivespace.com/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters: 4203 Montrose Blvd, Ste 525, Houston, TX 77006."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cognitivespace.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact hr@cognitivespace.com",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.cognitivespace.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "fleet-space",
     "name": "Fleet Space",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -38,13 +103,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://fleetspace.com/"
+    "depth": "core",
+    "website": "https://www.fleetspace.com/",
+    "summary": {
+      "value": "Seismic intelligence for mineral exploration, with its own satellite constellation (ExoSphere).",
+      "source": "https://www.fleetspace.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "source": "https://www.fleetspace.com/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters at 28 Butler Boulevard, Adelaide Airport SA; US address in Houston, TX 77060."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.fleetspace.com/",
+      "asOf": "2026-10-23",
+      "note": "Houston, TX office listed on the site."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.fleetspace.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.fleetspace.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office."
+    }
   },
   {
     "id": "heo",
     "name": "HEO",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -52,13 +148,45 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.heo-robotics.com/"
+    "depth": "core",
+    "website": "https://www.heospace.com/",
+    "nameNote": "Full name: High Earth Orbit Robotics.",
+    "summary": {
+      "value": "Non-Earth imaging: software and cameras that image and assess objects in space for defense and commercial customers.",
+      "source": "https://www.heospace.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Australia"
+      },
+      "source": "https://www.heospace.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "\"High Earth Orbit Robotics Pty Ltd\" (Australian company) with offices in London and Arlington, VA; Australian city not stated."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.heospace.com/",
+      "asOf": "2026-10-23",
+      "note": "HEO USA, 3101 Wilson Blvd Suite 501, Arlington, VA 22201."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.heospace.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.heospace.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office."
+    }
   },
   {
     "id": "iceye",
     "name": "ICEYE",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -70,13 +198,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://iceye.com"
+    "depth": "core",
+    "website": "https://www.iceye.com/",
+    "summary": {
+      "value": "\"The world leader in sovereign intelligence from space\": synthetic-aperture radar (SAR) satellite constellation.",
+      "source": "https://www.iceye.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Espoo",
+        "country": "Finland"
+      },
+      "source": "https://www.iceye.com/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters: Maarintie 6, 02150 Espoo, Finland."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.iceye.com/press/press-releases/iceye-grows-global-operations-expansion-into-united-states",
+      "asOf": "2026-10-23",
+      "note": "ICEYE US, Inc., headquartered in Irvine, CA (search summary of ICEYE press releases); the site has a USA region."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "iceye",
+      "url": "https://jobs.ashbyhq.com/iceye",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/iceye",
+      "asOf": "2026-10-23",
+      "note": "None of the 201 open roles is in New York, and none clearly in the US."
+    }
   },
   {
     "id": "myriota",
     "name": "Myriota",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -84,13 +245,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://myriota.com/"
+    "depth": "core",
+    "website": "https://myriota.com/",
+    "summary": {
+      "value": "Secure satellite IoT connectivity: low-cost, low-power technology for global monitoring.",
+      "source": "https://myriota.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "source": "https://myriota.com/careers-and-culture/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters at Lot Fourteen, Adelaide."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://orbitcodex.com/organizations/myriota",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "A 2026 profile lists a US office (search summary; city not given). Has a Canadian subsidiary."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://myriota.com/careers-and-culture/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://myriota.com/careers-and-culture/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "observable-space",
     "name": "Observable Space",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -102,13 +296,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://observable.space/"
+    "depth": "core",
+    "website": "https://observable.space/",
+    "summary": {
+      "value": "Advanced space systems for connecting, observing and operating: spacecraft, lasercom, and a real-time ground and space optics platform.",
+      "source": "https://observable.space/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://observable.space/",
+      "asOf": "2026-10-23",
+      "note": "Address in Los Angeles, CA 90064 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://observable.space/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "observable-space",
+      "url": "https://jobs.ashbyhq.com/observable-space",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/observable-space",
+      "asOf": "2026-10-23",
+      "note": "None of the 27 open roles is in New York (Los Angeles and Detroit area)."
+    }
   },
   {
     "id": "open-cosmos",
     "name": "Open Cosmos",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -116,13 +343,28 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.open-cosmos.com/"
+    "depth": "stub",
+    "website": "https://www.open-cosmos.com/",
+    "hq": {
+      "value": {
+        "city": "Didcot",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.open-cosmos.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Open Cosmos Ltd., Thomson Ave, Didcot OX11 0GD (Harwell campus)."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.open-cosmos.com/careers",
+      "asOf": "2026-10-23",
+      "note": "No US office or entity found on the site or in search."
+    }
   },
   {
     "id": "orbital-insight",
-    "name": "Orbital Insight",
-    "nameCheck": "unchecked",
+    "name": "Privateer",
+    "nameCheck": "corrected",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -130,13 +372,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://orbitalinsight.com/"
+    "depth": "core",
+    "website": "https://www.privateer.com/",
+    "mapName": "Orbital Insight",
+    "nameNote": "Orbital Insight is now part of Privateer (orbitalinsight.com redirects to privateer.com). Privateer was co-founded by Steve Wozniak.",
+    "summary": {
+      "value": "AI-based geospatial intelligence platform: satellite data and AI for insights across sectors, including defense (Army business development) and maritime vessel tracking.",
+      "source": "https://job-boards.greenhouse.io/privateer",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://job-boards.greenhouse.io/privateer",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No headquarters stated; roles are remote within the US."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://job-boards.greenhouse.io/privateer",
+      "asOf": "2026-10-23",
+      "note": "Privateer Space, Inc. hires in the United States."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "privateer",
+      "url": "https://job-boards.greenhouse.io/privateer",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/privateer",
+      "asOf": "2026-10-23",
+      "note": "None of the 3 open roles is in New York (remote US)."
+    }
   },
   {
     "id": "satvu",
     "name": "SatVu",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -144,13 +419,48 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.satellitevu.com/"
+    "depth": "core",
+    "website": "https://www.satellitevu.com/",
+    "summary": {
+      "value": "High-resolution (3.5 m) thermal imagery from space for national security, economic monitoring and climate resilience.",
+      "source": "https://www.satellitevu.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.satellitevu.com/careers",
+      "asOf": "2026-10-23",
+      "note": "London office at County Hall."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://aeromorning.com/en/satvu-hires-matthew-harrison-as-vice-president/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Hired a Vice President of US Operations and Programs for US government and defense; no US office or entity confirmed."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "satellitevu",
+      "url": "https://apply.workable.com/satellitevu/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.satellitevu.com/careers",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York presence found."
+    }
   },
   {
     "id": "seerai",
     "name": "SeerAI",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -158,13 +468,62 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://seer.ai/"
+    "depth": "full",
+    "website": "https://www.seer.ai/",
+    "summary": {
+      "value": "Builds high-performance infrastructure to connect, explore and act on massive datasets, geospatial and beyond, for government, enterprise and consulting work.",
+      "source": "https://www.seer.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "West Harrison",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.seer.ai/",
+      "asOf": "2026-10-23",
+      "note": "105 Corporate Park Dr, #1074, West Harrison, NY 10604 (site footer). Westchester, inside the NYC commute area."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.seer.ai/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found (the Greenhouse board named \"seer\" belongs to a proteomics company); contact contact@seer.ai",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.seer.ai/",
+      "asOf": "2026-10-23",
+      "note": "Office in West Harrison, Westchester County."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$7.7M",
+        "date": "2025-01"
+      },
+      "source": "https://pitchbook.com/profiles/company/465631-21",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of PitchBook (not opened); an earlier seed of about $4M in October 2023."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://pitchbook.com/profiles/company/465631-21",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "PitchBook lists 13 employees (search summary, not opened)."
+    }
   },
   {
     "id": "thinkom",
     "name": "ThinKom",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -172,13 +531,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.thinkom.com/"
+    "depth": "core",
+    "website": "https://www.thinkom.com/",
+    "summary": {
+      "value": "Designs and manufactures high-performance phased-array satcom antennas for aircraft (commercial and ISR), ground stations and mobile use.",
+      "source": "https://www.thinkom.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Hawthorne",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.thinkom.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Based in Hawthorne, California\"; 75,000 sq ft manufacturing and test facility."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.thinkom.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://thinkom.freshteam.com/jobs",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.thinkom.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "transcelestial",
     "name": "Transcelestial",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -186,13 +576,32 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://transcelestial.com/"
+    "depth": "stub",
+    "website": "https://transcelestial.com/",
+    "summary": {
+      "value": "Laser communications (\"wireless fiber optics\"): high-speed connectivity deployed faster and cheaper than fiber.",
+      "source": "https://transcelestial.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Singapore"
+      },
+      "source": "https://transcelestial.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "\"A global team with a strong Singapore presence and remote teams around the world.\""
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://transcelestial.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "trl11",
     "name": "TRL11",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -200,13 +609,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.trl11.com/"
+    "depth": "core",
+    "website": "https://www.trl11.com/",
+    "summary": {
+      "value": "Visual intelligence for space: real-time visibility for space operators, built across AI, transmission and ground software.",
+      "source": "https://www.trl11.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Irvine",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.trl11.com/careers",
+      "asOf": "2026-10-23",
+      "note": "5251 California Ave, Irvine, CA 92617."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.trl11.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.trl11.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.trl11.com/careers",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "xona-space-systems",
     "name": "Xona Space Systems",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -214,7 +654,40 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.xonaspace.com/"
+    "depth": "core",
+    "website": "https://www.xonaspace.com/",
+    "summary": {
+      "value": "Navigation infrastructure company bringing real-time, centimeter-level positioning to any device, anywhere on Earth.",
+      "source": "https://www.xonaspace.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Burlingame",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.xonaspace.com/",
+      "asOf": "2026-10-23",
+      "note": "828 Airport Blvd, Burlingame, CA 94010 (HQ); manufacturing in Montreal; London office."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.xonaspace.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "xona-space",
+      "url": "https://jobs.ashbyhq.com/xona-space",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/xona-space",
+      "asOf": "2026-10-23",
+      "note": "None of the 52 open roles is in New York."
+    }
   }
 ]

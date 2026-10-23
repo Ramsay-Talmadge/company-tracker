@@ -2,7 +2,7 @@
   {
     "id": "epsilon3",
     "name": "Epsilon3",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -10,13 +10,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://epsilon3.io"
+    "depth": "core",
+    "website": "https://www.epsilon3.io/",
+    "summary": {
+      "value": "US software provider for planning and tracking complex operations: a secure platform for procedures, resources, quality and traceability.",
+      "source": "https://www.epsilon3.io/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.lever.co/epsilon3",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all open roles are in Los Angeles."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.lever.co/epsilon3",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "epsilon3",
+      "url": "https://jobs.lever.co/epsilon3",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/epsilon3",
+      "asOf": "2026-10-23",
+      "note": "None of the 4 open roles is in New York."
+    }
   },
   {
     "id": "kymeta",
     "name": "Kymeta",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -24,13 +58,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://kymeta.com"
+    "depth": "core",
+    "website": "https://www.kymetacorp.com/",
+    "summary": {
+      "value": "Resilient multi-orbit connectivity for mission-critical operations: communications anytime and anywhere.",
+      "source": "https://www.kymetacorp.com/partner-contact",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Redmond",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.kymetacorp.com/partner-contact",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Per a search summary of this page: HQ at 12277 134th Ct NE, Redmond; manufacturing in Woodinville; government office in McLean, VA. The page text itself did not render."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.kymetacorp.com/partner-contact",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No job board found; contact through https://www.kymetacorp.com/partner-contact",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.kymetacorp.com/partner-contact",
+      "asOf": "2026-10-23",
+      "note": "No New York office listed."
+    }
   },
   {
     "id": "reflect-orbital",
     "name": "Reflect Orbital",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -38,7 +105,41 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://reflectorbital.com"
+    "depth": "core",
+    "website": "https://www.reflectorbital.com/",
+    "summary": {
+      "value": "\"The Sunlight Company\": makes clean, abundant energy available on demand from orbit.",
+      "source": "https://www.reflectorbital.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Hawthorne",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/reflect-orbital",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: 21 of 22 open roles are in Hawthorne, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/reflect-orbital",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "reflect-orbital",
+      "url": "https://jobs.ashbyhq.com/reflect-orbital",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/reflect-orbital",
+      "asOf": "2026-10-23",
+      "note": "None of the 22 open roles is in New York."
+    }
   }
 ]

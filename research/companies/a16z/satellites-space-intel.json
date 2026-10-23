@@ -2,7 +2,7 @@
   {
     "id": "astranis",
     "name": "Astranis",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -14,13 +14,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.astranis.com/"
+    "depth": "core",
+    "website": "https://www.astranis.com/",
+    "summary": {
+      "value": "Dedicated GEO satellite networks: flexible, resilient, high-speed connectivity for commercial and government customers.",
+      "source": "https://www.astranis.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.astranis.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Global headquarters at Historic Pier 70 in California\" (San Francisco)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.astranis.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "astranis",
+      "url": "https://job-boards.greenhouse.io/astranis",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/astranis",
+      "asOf": "2026-10-23",
+      "note": "None of the 181 open roles is in New York."
+    }
   },
   {
     "id": "eon",
     "name": "EON",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -28,7 +61,42 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://endeavornetworks.com/"
+    "depth": "core",
+    "website": "https://www.endeavornetworks.com/",
+    "nameNote": "Full name: Endeavor Networks (EON).",
+    "summary": {
+      "value": "Dedicated point-to-point data transfer through space: multi-Tbps capacity via free-space laser optics.",
+      "source": "https://www.endeavornetworks.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Culver City",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/EON",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: all 8 open roles are in Culver City."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/EON",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "EON",
+      "url": "https://jobs.ashbyhq.com/EON",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/EON",
+      "asOf": "2026-10-23",
+      "note": "None of the 8 open roles is in New York."
+    }
   }
 ]

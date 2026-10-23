@@ -2,7 +2,7 @@
   {
     "id": "endurosat",
     "name": "EnduroSat",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "satellites-space-intel",
     "groups": [
       {
@@ -10,6 +10,38 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending"
+    "depth": "core",
+    "website": "https://www.endurosat.com/",
+    "summary": {
+      "value": "Standardized satellites and fixed-cost space service for LEO constellations; 100+ satellites deployed.",
+      "source": "https://www.endurosat.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sofia",
+        "country": "Bulgaria"
+      },
+      "source": "https://www.endurosat.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters: 99 Tsarigradsko shose Blvd, Sofia; offices include Berlin, Naples, Denver and Los Angeles."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.endurosat.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "US office address in Denver, CO 80202; roles in Denver and Los Angeles."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.endurosat.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.endurosat.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No New York role or office."
+    }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "fractile",
     "name": "Fractile",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -10,13 +10,48 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://fractile.ai"
+    "depth": "core",
+    "website": "https://www.fractile.ai/",
+    "summary": {
+      "value": "Designing AI compute systems for frontier-model inference: \"25x faster, at 1/10th the cost.\"",
+      "source": "https://www.fractile.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.fractile.ai/jobs",
+      "asOf": "2026-10-23",
+      "note": "London; most roles in Bristol and London."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://convergedigest.com/fractile-raises-220m-to-accelerate-ai-inference-hardware/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Reported to be hiring in San Francisco after its $220M Series B (2026); no US role seen on its board."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "fractile",
+      "url": "https://job-boards.greenhouse.io/fractile",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/fractile",
+      "asOf": "2026-10-23",
+      "note": "None of the 39 open roles is in New York."
+    }
   },
   {
     "id": "freeform",
     "name": "Freeform",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -24,13 +59,50 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://freeform.co"
+    "depth": "core",
+    "website": "https://freeform.co/",
+    "summary": {
+      "value": "AI-driven metal 3D printing sold as manufacturing-as-a-service; founded by former SpaceX engineers.",
+      "source": "https://www.maginative.com/article/freeform-secures-14-million-to-scale-ai-driven-metal-3d-printing/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of this source; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Hawthorne",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://careers.threshold.vc/companies/freeform-2/jobs/41569875-senior-machine-learning-engineer",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Los Angeles area (Hawthorne office) per search summaries; the site did not answer."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.maginative.com/article/freeform-secures-14-million-to-scale-ai-driven-metal-3d-printing/",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://careers.threshold.vc/companies/freeform-2",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://freeform.co/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York presence found."
+    }
   },
   {
     "id": "halo-industries",
     "name": "Halo Industries",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -38,13 +110,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://halo-industries.com"
+    "depth": "core",
+    "website": "https://www.halo-industries.com/",
+    "summary": {
+      "value": "Photon-based (laser) manufacturing partner for industries driving tech forward.",
+      "source": "https://www.halo-industries.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Santa Clara",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.halo-industries.com/",
+      "asOf": "2026-10-23",
+      "note": "Address on Scott Blvd, Santa Clara, CA 95054 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.halo-industries.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "halo-industries",
+      "url": "https://apply.workable.com/halo-industries/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://apply.workable.com/halo-industries/",
+      "asOf": "2026-10-23",
+      "note": "None of the 22 open roles is in New York (Santa Clara and Malaysia)."
+    }
   },
   {
     "id": "icomat",
     "name": "iCOMAT",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -52,7 +157,39 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://icomat.co.uk"
+    "depth": "core",
+    "website": "https://www.icomat.co.uk/",
+    "summary": {
+      "value": "Designs and produces the world's lightest structures (Rapid Tow Shearing composites) for aerospace and automotive.",
+      "source": "https://www.icomat.co.uk/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Gloucester",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.icomat.co.uk/careers",
+      "asOf": "2026-10-23",
+      "note": "Office at Gateway 12 Business Park, Gloucester GL2 2BY."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://compositesworld.com/news/factory-iii-moves-icomat-capabilities-into-the-us",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Factory III, its first US site, in Vandalia near Dayton, OH (2026; search summary)."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.icomat.co.uk/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.icomat.co.uk/",
+      "asOf": "2026-10-23",
+      "note": "No New York presence."
+    }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "mpower-technology",
     "name": "mPower Technology",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "manufacturing-energy",
     "groups": [
       {
@@ -10,7 +10,38 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://mpowertech.com"
+    "depth": "core",
+    "website": "https://mpowertech.com/",
+    "summary": {
+      "value": "Ultralight solar-cell technology (DragonSCALES) for power in space.",
+      "source": "https://mpowertech.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Albuquerque",
+        "region": "NM",
+        "country": "United States"
+      },
+      "source": "https://mpowertech.com/",
+      "asOf": "2026-10-23",
+      "note": "Addresses in Albuquerque, NM and Carlsbad, CA on the site; contract production in Conklin, NY (upstate)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://mpowertech.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://mpowertech.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://mpowertech.com/",
+      "asOf": "2026-10-23",
+      "note": "Only upstate New York (Conklin) manufacturing partner."
+    }
   }
 ]

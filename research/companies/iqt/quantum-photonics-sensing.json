@@ -2,7 +2,7 @@
   {
     "id": "advanced-navigation",
     "name": "Advanced Navigation",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -10,13 +10,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.advancednavigation.com/"
+    "depth": "core",
+    "website": "https://www.advancednavigation.com/",
+    "summary": {
+      "value": "Resilient navigation systems for air, land and sea beyond GPS: ITAR-free PNT technology.",
+      "source": "https://www.advancednavigation.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "source": "https://www.advancednavigation.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Sydney, Australia\"; Americas HQ at 301 James Record Rd SW, Huntsville, AL."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.advancednavigation.com/",
+      "asOf": "2026-10-23",
+      "note": "Americas headquarters in Huntsville, AL."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.advancednavigation.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.advancednavigation.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office."
+    }
   },
   {
     "id": "advanced-photonix",
     "name": "Advanced Photonix",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -24,13 +55,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.advancedphotonix.com/"
+    "depth": "core",
+    "website": "https://www.advancedphotonix.com/",
+    "summary": {
+      "value": "Photonics, optoelectronics and advanced electronic systems for aerospace and defence, medical, agricultural and industrial OEMs.",
+      "source": "https://www.advancedphotonix.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Camarillo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.advancedphotonix.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Advanced Photonix Headquarters, 1240 Avenida Acaso, Camarillo, CA 93012.\""
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.advancedphotonix.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://www.advancedphotonix.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.advancedphotonix.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "agile-analog",
     "name": "Agile Analog",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -38,13 +100,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.agileanalog.com/"
+    "depth": "core",
+    "website": "https://www.agileanalog.com/",
+    "summary": {
+      "value": "Analog IP for chip designers, generated to customer specifications (\"Analog IP the way you want it\").",
+      "source": "https://www.agileanalog.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.agileanalog.com/",
+      "asOf": "2026-10-23",
+      "note": "Headquarters: Agile Analog Ltd, 1 Cambridge Square, Cambridge CB4 0AE; US address in San Jose, CA."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.agileanalog.com/",
+      "asOf": "2026-10-23",
+      "note": "Sales team in the US; San Jose, CA 95112 address on the site."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.agileanalog.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.agileanalog.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "anello",
-    "name": "Anello",
-    "nameCheck": "unchecked",
+    "name": "Anello Photonics",
+    "nameCheck": "corrected",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -52,13 +145,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.anellophotonics.com/"
+    "depth": "core",
+    "website": "https://www.anellophotonics.com/",
+    "mapName": "Anello",
+    "summary": {
+      "value": "GPS-denied navigation built on SiPhOG, an integrated silicon photonic optical gyroscope.",
+      "source": "https://www.anellophotonics.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Santa Clara",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.anellophotonics.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Silicon Valley\"; address in Santa Clara, CA 95054."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.anellophotonics.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "anellophotonics",
+      "url": "https://job-boards.greenhouse.io/anellophotonics",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/anellophotonics",
+      "asOf": "2026-10-23",
+      "note": "None of the 6 open roles is in New York."
+    }
   },
   {
     "id": "atomionics",
     "name": "Atomionics",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -66,13 +193,43 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.atomionics.com/"
+    "depth": "core",
+    "website": "https://www.atomionics.com/",
+    "summary": {
+      "value": "Sensing technology for finding the resources the planet needs: \"The Earth's X-ray.\"",
+      "source": "https://www.atomionics.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Singapore"
+      },
+      "source": "https://www.atomionics.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Atomionics Pte Ltd, Alexandra Technopark, Singapore; also Darwin (Australia) and Mumbai."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.atomionics.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Atomionics Inc., 893 Folsom Street, San Francisco, CA 94107."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.atomionics.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.atomionics.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office."
+    }
   },
   {
     "id": "ayar-labs",
     "name": "Ayar Labs",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -80,13 +237,50 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://ayarlabs.com/"
+    "depth": "core",
+    "website": "https://ayarlabs.com/",
+    "summary": {
+      "value": "Optical I/O (chip-to-chip photonic interconnect) company.",
+      "source": "https://ayarlabs.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "San Jose",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://exa.ai/websets/directory/ayar-labs-offices",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From directory search summaries; the site did not answer."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://exa.ai/websets/directory/ayar-labs-offices",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ayarlabs.com/careers",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://ayarlabs.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "bounce-imaging",
     "name": "Bounce Imaging",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -94,13 +288,45 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://bounceimaging.com/"
+    "depth": "core",
+    "website": "https://bounceimaging.com/",
+    "summary": {
+      "value": "Throwable 360-degree cameras with real-time image stitching for SWAT, tactical, fire and rescue teams.",
+      "source": "https://www.builtinnyc.com/company/bounce-imaging",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Buffalo",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/bounce-imaging/offices",
+      "asOf": "2026-10-23",
+      "note": "Built In says \"HQ New York\", but the address is 1 W Seneca St, 24th Floor, zip 14203, which is Buffalo. About 22 employees."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/bounce-imaging/offices",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No job board found; contact through https://bounceimaging.com/",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/bounce-imaging/offices",
+      "asOf": "2026-10-23",
+      "note": "Headquarters is in Buffalo (upstate), not NYC."
+    }
   },
   {
     "id": "cerebras",
     "name": "Cerebras",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -108,13 +334,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.cerebras.net/"
+    "depth": "core",
+    "website": "https://www.cerebras.ai/",
+    "summary": {
+      "value": "\"Powers the world's fastest AI inference on the biggest wafer chip.\"",
+      "source": "https://www.cerebras.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sunnyvale",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.cerebras.ai/",
+      "asOf": "2026-10-23",
+      "note": "1237 E. Arques Ave, Sunnyvale, CA 94085."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.cerebras.ai/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "cerebras",
+      "url": "https://jobs.ashbyhq.com/cerebras",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/cerebras",
+      "asOf": "2026-10-23",
+      "note": "None of the 122 open roles is in New York."
+    }
   },
   {
     "id": "chempower",
     "name": "ChEmpower",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -122,13 +381,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.chempower-corp.com/"
+    "depth": "core",
+    "website": "https://www.chempower-corp.com/",
+    "summary": {
+      "value": "Chemically reactive, abrasive-free pads for semiconductor planarization (CMP).",
+      "source": "https://www.cbinsights.com/company/chempower-1",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Hillsboro",
+        "region": "OR",
+        "country": "United States"
+      },
+      "source": "https://www.chempower-corp.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Hillsboro, Oregon 97006 on the site; directories say Beaverton."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.chempower-corp.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://www.chempower-corp.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.chempower-corp.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "circuit-mind",
     "name": "Circuit Mind",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -136,13 +428,34 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.circuitmind.io/"
+    "depth": "stub",
+    "website": "https://www.circuitmind.io/",
+    "summary": {
+      "value": "AI-powered electronics design: PCB schematics and bills of materials in seconds.",
+      "source": "https://www.circuitmind.io/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "source": "https://www.circuitmind.io/careers",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "UK company; city not stated on pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.circuitmind.io/careers",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "digilens",
     "name": "Digilens",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -150,13 +463,45 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.digilens.com/"
+    "depth": "core",
+    "website": "https://www.digilens.com/",
+    "summary": {
+      "value": "Holographic waveguides for smartglasses and AR displays (Crystal Waveguides, made with inkjet printing and holographic contact copy).",
+      "source": "https://www.digilens.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sunnyvale",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.cbinsights.com/company/digilens",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From directory search summaries (Hammerwood Ave, Sunnyvale); CB Insights also notes an asset sale to SBG Labs."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.digilens.com/careers/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.digilens.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.digilens.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "diraq",
     "name": "Diraq",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -164,13 +509,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://diraq.com/"
+    "depth": "core",
+    "website": "https://www.diraq.com/",
+    "summary": {
+      "value": "Building quantum computers from modified silicon transistors.",
+      "source": "https://www.diraq.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Australia"
+      },
+      "source": "https://www.diraq.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site lists global locations in the United States and Australia; Australian city not stated."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.diraq.com/",
+      "asOf": "2026-10-23",
+      "note": "Site lists a United States location."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://www.diraq.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.diraq.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "efficient",
     "name": "Efficient",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -178,13 +554,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.efficient.computer/"
+    "depth": "core",
+    "website": "https://www.efficient.computer/",
+    "nameNote": "Full name: Efficient Computer.",
+    "summary": {
+      "value": "Energy-efficient AI chips for edge devices and embedded systems.",
+      "source": "https://www.efficient.computer/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Pittsburgh",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://www.efficient.computer/",
+      "asOf": "2026-10-23",
+      "note": "Address in Pittsburgh, PA 15206 on the site; roles in the Bay Area, Pittsburgh or Austin."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.efficient.computer/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "efficientcomputer",
+      "url": "https://job-boards.greenhouse.io/efficientcomputer",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://job-boards.greenhouse.io/efficientcomputer",
+      "asOf": "2026-10-23",
+      "note": "None of the 25 open roles is in New York."
+    }
   },
   {
     "id": "electroninks",
     "name": "Electroninks",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -192,13 +602,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.electroninks.com/"
+    "depth": "core",
+    "website": "https://electroninks.com/",
+    "summary": {
+      "value": "Metal complex conductive inks (silver, gold, platinum, nickel, copper) and advanced semiconductor packaging solutions.",
+      "source": "https://electroninks.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://electroninks.com/",
+      "asOf": "2026-10-23",
+      "note": "\"We are headquartered and located in Austin, TX\"; 7901 East Riverside Dr."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://electroninks.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://electroninks.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://electroninks.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "emesent",
     "name": "Emesent",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -206,13 +647,46 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.emesent.io/"
+    "depth": "core",
+    "website": "https://www.emesent.com/",
+    "summary": {
+      "value": "SLAM-based LiDAR mapping (Hovermap) for places that are hard or unsafe to reach, in mining, construction and inspection.",
+      "source": "https://www.emesent.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "source": "https://www.investmets.com/?p=3337",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Milton, Queensland (Brisbane) per a directory search summary."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.investmets.com/?p=3337",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Opened a US office in Colorado (search summary)."
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found on the site; contact through https://www.emesent.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.emesent.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York office found."
+    }
   },
   {
     "id": "euv-tech",
     "name": "EUV Tech",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -220,13 +694,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.euvtech.com/"
+    "depth": "core",
+    "website": "https://www.euvtech.com/",
+    "summary": {
+      "value": "EUV and soft x-ray instrumentation for semiconductor manufacturing and materials science.",
+      "source": "https://www.euvtech.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Martinez",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.euvtech.com/",
+      "asOf": "2026-10-23",
+      "note": "Address in Martinez, CA 94553 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.euvtech.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ats.rippling.com/euvtech/jobs",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.euvtech.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "finwave",
     "name": "Finwave",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -234,13 +739,45 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.finwavesemi.com/"
+    "depth": "core",
+    "website": "https://finwavesemi.com/",
+    "summary": {
+      "value": "GaN semiconductor toolkit for 5G, 6G and beyond: send more data, faster, with less power.",
+      "source": "https://finwavesemi.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Waltham",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://finwavesemi.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Site: East Coast office in Waltham, MA and West Coast office in San Diego; headquarters not named."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://finwavesemi.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page or job board found; contact through https://finwavesemi.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://finwavesemi.com/",
+      "asOf": "2026-10-23",
+      "note": "Mentions a sales partner covering New York, but no office there."
+    }
   },
   {
     "id": "fonontech",
-    "name": "Fonontech",
-    "nameCheck": "unchecked",
+    "name": "FononTech",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -248,13 +785,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.fonontech.com/"
+    "depth": "core",
+    "website": "https://www.fonontech.com/",
+    "summary": {
+      "value": "Impulse Printing technology for electronics manufacturing.",
+      "source": "https://www.fonontech.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Eindhoven",
+        "country": "Netherlands"
+      },
+      "source": "https://pitchbook.com/profiles/company/279720-91",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Eindhoven with sales offices in South Korea, Japan and North America (search summary)."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.fonontech.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "A North American sales office is reported; no US city confirmed."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.fonontech.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.fonontech.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "groq",
     "name": "Groq",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -262,13 +833,48 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://groq.com/"
+    "depth": "core",
+    "website": "https://groq.com/",
+    "summary": {
+      "value": "\"The premier neocloud for fast inference\": one integrated platform for infrastructure, inference and control.",
+      "source": "https://groq.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Mountain View",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://clay.com/dossier/groq-headquarters-office-locations",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From directory search summaries."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://clay.com/dossier/groq-headquarters-office-locations",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://groq.com/careers",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://groq.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "maybell-quantum",
     "name": "Maybell Quantum",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -276,13 +882,63 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.maybellquantum.com/"
+    "depth": "full",
+    "website": "https://www.maybellquantum.com/",
+    "summary": {
+      "value": "\"The Quantum Infrastructure Company\": next-generation cryogenic and RF systems that quantum teams need to deploy at scale.",
+      "source": "https://thequantuminsider.com/2025/09/03/maybell-quantum-secures-40-million-series-b-led-by-addition-to-accelerate-next-generation-quantum-infrastructure-to-market/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Denver",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.maybellquantum.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Site footer: Denver, CO (Maybell Quantum Industries Inc.)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.maybellquantum.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "maybellquantum",
+      "url": "https://job-boards.greenhouse.io/maybellquantum",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://job-boards.greenhouse.io/maybellquantum",
+      "asOf": "2026-10-23",
+      "note": "4 of 26 open roles are in or offered in New York, NY (Strategy and Operations in New York; counsel, trade compliance and VP Finance offered in Denver or New York). Careers page also lists a Mechanical Engineer in Denver / New York. No NYC office confirmed."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$40M",
+        "date": "2025-09"
+      },
+      "source": "https://thequantuminsider.com/2025/09/03/maybell-quantum-secures-40-million-series-b-led-by-addition-to-accelerate-next-generation-quantum-infrastructure-to-market/",
+      "asOf": "2026-10-23",
+      "note": "Led by Addition; earlier $25M Series A (2024) led by a Cerberus affiliate, with In-Q-Tel."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://www.maybellquantum.com/careers",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No headcount found."
+    }
   },
   {
     "id": "mueon",
     "name": "Mueon",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -290,13 +946,49 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://mueon.com/"
+    "depth": "core",
+    "website": "https://mueon.com/",
+    "summary": {
+      "value": "Semiconductor systems company building an \"Exponential Computing Platform\" of modular Cubelets for AI and hyperscale infrastructure; $65M Series A (Oct 2026) with IQT and Intel Capital.",
+      "source": "https://alpha-maven.com/news/venture-capital/mueon-raises-65m-series-a-financing",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Portland",
+        "region": "OR",
+        "country": "United States"
+      },
+      "source": "https://alpha-maven.com/news/venture-capital/mueon-raises-65m-series-a-financing",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search summary of funding coverage."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://alpha-maven.com/news/venture-capital/mueon-raises-65m-series-a-financing",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://mueon.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://mueon.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York mention."
+    }
   },
   {
     "id": "multibeam",
     "name": "Multibeam",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -304,13 +996,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://multibeamcorp.com/"
+    "depth": "core",
+    "website": "https://multibeamcorp.com/",
+    "summary": {
+      "value": "Multi-column electron-beam lithography systems for maskless chip production, including on-chip security and rapid prototyping.",
+      "source": "https://multibeamcorp.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Santa Clara",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://multibeamcorp.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Santa Clara, California\"; address on Innsbruck Drive, Sunnyvale; offices in Texas, Japan and Taiwan."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://multibeamcorp.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://multibeamcorp.com/careers/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://multibeamcorp.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "mythic",
     "name": "Mythic",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -322,13 +1045,50 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.mythic-ai.com/"
+    "depth": "core",
+    "website": "https://www.mythic-ai.com/",
+    "summary": {
+      "value": "Analog AI compute chips.",
+      "source": "https://www.mythic-ai.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://exa.ai/websets/directory/mythic-offices",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From directory search summaries (Austin HQ, Redwood City R&D); the site did not answer."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://exa.ai/websets/directory/mythic-offices",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.mythic-ai.com/careers",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.mythic-ai.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "nanolumi",
     "name": "Nanolumi",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -336,13 +1096,31 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.nanolumi.com/"
+    "depth": "stub",
+    "website": "https://nanolumi.com/",
+    "summary": {
+      "value": "Materials company advancing optical platforms through nano- and molecular-scale technologies, for authentication and trust.",
+      "source": "https://nanolumi.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": null,
+      "source": "https://nanolumi.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No location on the pages read; In-Q-Tel's list puts it in Asia-Pacific."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://nanolumi.com/careers",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "nextsilicon",
     "name": "NextSilicon",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -350,8 +1128,29 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.nextsilicon.com/"
+    "depth": "stub",
+    "website": "https://www.nextsilicon.com/",
+    "summary": {
+      "value": "Maverick-2 HPC and AI accelerator: up to 4x GPU performance at 60% less power with no code rewrites; used by Sandia National Laboratories.",
+      "source": "https://www.nextsilicon.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Tel Aviv",
+        "country": "Israel"
+      },
+      "source": "https://pitchbook.com/profiles/company/279720-91",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Next Silicon Ltd.; Tel Aviv per a search summary; R&D also in Serbia."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.nextsilicon.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No US office found; roles are in Israel, Serbia and remote."
+    }
   },
   {
     "id": "nsc",
@@ -370,7 +1169,7 @@
   {
     "id": "onenav",
     "name": "oneNav",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -378,13 +1177,50 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://onenav.ai/"
+    "depth": "core",
+    "website": "https://onenav.ai/",
+    "summary": {
+      "value": "L5-band GNSS receivers for smartphones, wearables and IoT.",
+      "source": "https://techcrunch.com/2021/05/20/onenav-locates-21m-from-gv-to-map-our-transition-to-the-next-generation-of-gps",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://jobs.spacetalent.org/companies/onenav",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Palo Alto or Sunnyvale per search summaries; the site did not answer."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.spacetalent.org/companies/onenav",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://jobs.spacetalent.org/companies/onenav",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://onenav.ai/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "paragraf",
     "name": "Paragraf",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -392,13 +1228,43 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.paragraf.com/"
+    "depth": "core",
+    "website": "https://www.paragraf.com/",
+    "summary": {
+      "value": "First company to mass-produce graphene-based electronic devices using standard semiconductor processes.",
+      "source": "https://www.paragraf.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "United Kingdom"
+      },
+      "source": "https://www.paragraf.com/",
+      "asOf": "2026-10-23",
+      "note": "Paragraf Limited (UK); US address in San Diego, CA 92121 on the site."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.paragraf.com/",
+      "asOf": "2026-10-23",
+      "note": "San Diego, CA address on the site."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.paragraf.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.paragraf.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "pragmatic",
     "name": "PragmatIC",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -406,13 +1272,36 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.pragmaticsemi.com/"
+    "depth": "stub",
+    "website": "https://www.pragmaticsemi.com/",
+    "summary": {
+      "value": "Flexible, ultra-low-cost semiconductors (flexible integrated circuits).",
+      "source": "https://www.pragmaticsemi.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07423954",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Registered office at Cambridge Science Park; factory in Sedgefield (search summary)."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.pragmaticsemi.com/",
+      "asOf": "2026-10-23",
+      "note": "No current US office found."
+    }
   },
   {
     "id": "prophesee",
     "name": "Prophesee",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -420,13 +1309,45 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.prophesee.ai/"
+    "depth": "core",
+    "website": "https://www.prophesee.ai/",
+    "summary": {
+      "value": "Event-based vision sensors, cameras and AI for detecting and measuring fast change.",
+      "source": "https://www.prophesee.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Paris",
+        "country": "France"
+      },
+      "source": "https://www.prophesee.ai/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Paris\" (75 ter rue de Charonne); offices in Grenoble and Shanghai."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://prophesee.breezy.hr",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Careers page reportedly mentions a local office in the USA (search summary); city not given."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://careers.prophesee.ai/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.prophesee.ai/",
+      "asOf": "2026-10-23",
+      "note": "No New York office found."
+    }
   },
   {
     "id": "purelifi",
     "name": "pureLiFi",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -434,13 +1355,33 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.purelifi.com/"
+    "depth": "stub",
+    "website": "https://www.purelifi.com/",
+    "summary": {
+      "value": "LiFi: mobile wireless communications that use light instead of radio.",
+      "source": "https://www.purelifi.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "United Kingdom"
+      },
+      "source": "https://www.purelifi.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "UK company (LinkedIn is UK); city not stated on pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.purelifi.com/",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "q-ctrl",
     "name": "Q-CTRL",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -448,13 +1389,46 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://q-ctrl.com/"
+    "depth": "core",
+    "website": "https://q-ctrl.com/",
+    "summary": {
+      "value": "\"We make quantum technology useful\"; hiring includes quantum sensing business development and US government engagement.",
+      "source": "https://q-ctrl.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "source": "https://q-ctrl.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Locations: Sydney, Santa Monica, Huntsville, Oxford, San Francisco, Berlin."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://q-ctrl.com/careers",
+      "asOf": "2026-10-23",
+      "note": "US offices in Santa Monica, Huntsville and San Francisco."
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "q-ctrl",
+      "url": "https://jobs.lever.co/q-ctrl",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.lever.co/q-ctrl",
+      "asOf": "2026-10-23",
+      "note": "None of the 28 open roles is in New York."
+    }
   },
   {
     "id": "quantum-brilliance",
     "name": "Quantum Brilliance",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -462,13 +1436,33 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.quantumbrilliance.com/"
+    "depth": "stub",
+    "website": "https://quantumbrilliance.com/",
+    "summary": {
+      "value": "Diamond-based quantum chips and products that run at room temperature.",
+      "source": "https://quantumbrilliance.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Australia"
+      },
+      "source": "https://quantumbrilliance.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Quantum Brilliance Pty Ltd (Australian); city not stated on pages read."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://quantumbrilliance.com/careers/",
+      "asOf": "2026-10-23",
+      "note": "No US office found on the site or in search."
+    }
   },
   {
     "id": "quantware",
     "name": "QuantWare",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -476,13 +1470,33 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://quantware.com/"
+    "depth": "stub",
+    "website": "https://quantware.com/",
+    "summary": {
+      "value": "Builds quantum processors (QPUs) at its KiloFab.",
+      "source": "https://quantware.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Delft",
+        "country": "Netherlands"
+      },
+      "source": "https://quantware.com/",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Delft, the Netherlands.\""
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://quantware.com/careers",
+      "asOf": "2026-10-23",
+      "note": "All 32 open roles are in Delft; no US office found."
+    }
   },
   {
     "id": "quintessence-labs",
     "name": "Quintessence Labs",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -490,13 +1504,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.quintessencelabs.com/"
+    "depth": "core",
+    "website": "https://www.quintessencelabs.com/",
+    "summary": {
+      "value": "Quantum cybersecurity: quantum key distribution, generation and management.",
+      "source": "https://www.quintessencelabs.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Australia"
+      },
+      "source": "https://www.quintessencelabs.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Australian company; the site lists a US address in San Jose, CA 95119. Australian city not stated on the pages read."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.quintessencelabs.com/",
+      "asOf": "2026-10-23",
+      "note": "US address in San Jose, CA."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.quintessencelabs.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.quintessencelabs.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "raysecur",
     "name": "RaySecur",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -504,13 +1549,44 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "http://www.raysecur.com"
+    "depth": "core",
+    "website": "https://www.raysecur.com/",
+    "summary": {
+      "value": "First maker of dedicated mail security scanners to receive official Department of Homeland Security designation.",
+      "source": "https://www.raysecur.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Westwood",
+        "region": "MA",
+        "country": "United States"
+      },
+      "source": "https://www.raysecur.com/",
+      "asOf": "2026-10-23",
+      "note": "\"US Headquarters, 356 University Ave, Westwood, MA 02090\"; Canadian office too."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.raysecur.com/",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://raysecur.bamboohr.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.raysecur.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "sandboxaq",
     "name": "SandboxAQ",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -518,13 +1594,63 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.sandboxaq.com/"
+    "depth": "full",
+    "website": "https://www.sandboxaq.com/",
+    "summary": {
+      "value": "\"Transforming the World with AI and Advanced Computing.\"",
+      "source": "https://www.sandboxaq.com/careers",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/sandboxaq/offices",
+      "asOf": "2026-10-23",
+      "note": "Built In NYC: HQ Palo Alto plus an office in New York, NY; 248 employees; founded 2021."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/sandboxaq/offices",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "sandboxaq",
+      "url": "https://jobs.ashbyhq.com/sandboxaq",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/sandboxaq/offices",
+      "asOf": "2026-10-23",
+      "note": "New York, NY is one of its two US offices (Built In NYC). None of the 33 open roles names New York; 24 just say \"United States\"."
+    },
+    "funding": {
+      "value": {
+        "round": "Series E",
+        "amount": "$450M at about $5.6B",
+        "date": "2025-04"
+      },
+      "source": "https://salestools.io/en/blog/sandboxaq-raises-450m-series-e",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; one aggregator reports a May 2026 Series F of $500M, not confirmed."
+    },
+    "headcount": {
+      "value": "201-500",
+      "source": "https://www.builtinnyc.com/company/sandboxaq",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 248 employees; other trackers say about 340-350."
+    }
   },
   {
     "id": "sensibel",
     "name": "sensiBel",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -532,13 +1658,32 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://sensibel.com/"
+    "depth": "stub",
+    "website": "https://www.sensibel.com/",
+    "summary": {
+      "value": "Norwegian optical MEMS microphone company (84 dB SNR).",
+      "source": "https://www.sensibel.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "country": "Norway"
+      },
+      "source": "https://www.sensibel.com/",
+      "asOf": "2026-10-23",
+      "note": "Describes itself as a Norwegian optical MEMS sensor company."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.sensibel.com/careers",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "syenta",
     "name": "Syenta",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -546,13 +1691,44 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.syenta.com/"
+    "depth": "core",
+    "website": "https://www.syenta.com/",
+    "summary": {
+      "value": "Ultra-high-bandwidth high-resolution interconnects to break the AI memory wall (localised electrochemical manufacturing); spun out of the Australian National University.",
+      "source": "https://www.syenta.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "source": "https://www.syenta.com/careers",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Sydney, with a growing presence in Arizona.\""
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://www.syenta.com/careers",
+      "asOf": "2026-10-23",
+      "note": "Growing presence in Arizona."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.syenta.com/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.syenta.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "sygaldry",
     "name": "Sygaldry",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -560,13 +1736,47 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://sygaldry.com/"
+    "depth": "core",
+    "website": "https://sygaldry.com/",
+    "summary": {
+      "value": "Quantum-accelerated AI servers to speed up AI training and inference and cut compute cost.",
+      "source": "https://sygaldry.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Ann Arbor",
+        "region": "MI",
+        "country": "United States"
+      },
+      "source": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Inferred: 10 of 17 open roles are in Ann Arbor; others San Francisco and Copenhagen. Sygaldry Technologies, Inc."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "asOf": "2026-10-23"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "sygaldry-technologies",
+      "url": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://jobs.ashbyhq.com/sygaldry-technologies",
+      "asOf": "2026-10-23",
+      "note": "None of the 17 open roles is in New York."
+    }
   },
   {
     "id": "terasi",
     "name": "TERASi",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -574,13 +1784,34 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.terasi.io/"
+    "depth": "stub",
+    "website": "https://www.terasi.io/",
+    "summary": {
+      "value": "Wireless systems delivering secure gigabit links and awareness to critical industries; seed round co-led by the NATO Innovation Fund.",
+      "source": "https://www.terasi.io/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Stockholm",
+        "country": "Sweden"
+      },
+      "source": "https://pulse2.com/terasi-raises-e11-million-seed-round-led-by-nato-innovation-fund-and-join-capital/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Stockholm (KTH spinout) per search summaries."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://www.terasi.io/",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   },
   {
     "id": "thintronics",
     "name": "Thintronics",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -588,13 +1819,50 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://thintronics.com/"
+    "depth": "core",
+    "website": "https://thintronics.com/",
+    "summary": {
+      "value": "Interlayer dielectric materials for high-speed chips, packaging and RF/mmWave.",
+      "source": "https://www.everythingrf.com/news/details/18270-thintronics-raises-23-million-series-a-to-develop-high-performance-insulators-for-rf-mmw-applications",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From search-result summaries; not confirmed on a page opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Alameda",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://pitchbook.com/profiles/company/593955-10",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "1015 Atlantic Ave, Alameda per search summaries (PitchBook, SAM.gov); the site did not answer."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://pitchbook.com/profiles/company/593955-10",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "Site not reachable; no careers page found.",
+      "checkedOn": "2026-10-23",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://thintronics.com/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "No New York office found."
+    }
   },
   {
     "id": "thruwave",
     "name": "ThruWave",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -602,13 +1870,46 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.thruwave.com/"
+    "depth": "core",
+    "website": "https://thruwave.com/",
+    "summary": {
+      "value": "mmWave imaging sensors that see inside sealed packaging to verify quality and security at conveyor speeds.",
+      "source": "https://thruwave.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.vcbacked.co/company/thruwave",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a directory search summary."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.vcbacked.co/company/thruwave",
+      "asOf": "2026-10-23",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact through https://thruwave.com/",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://thruwave.com/",
+      "asOf": "2026-10-23",
+      "note": "No New York mention."
+    }
   },
   {
     "id": "universal-quantum",
     "name": "Universal Quantum",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -616,13 +1917,34 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://universalquantum.com/"
+    "depth": "stub",
+    "website": "https://universalquantum.com/",
+    "summary": {
+      "value": "Building scalable quantum computers: \"Solve scale. Change world.\"",
+      "source": "https://universalquantum.com/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Haywards Heath",
+        "country": "United Kingdom"
+      },
+      "source": "https://apply.workable.com/universalquantum/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "Universal Quantum Ltd.; 26 of 40 roles are in Haywards Heath; also Hamburg, Singapore, Tokyo."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://apply.workable.com/universalquantum/",
+      "asOf": "2026-10-23",
+      "note": "No US role or office found."
+    }
   },
   {
     "id": "xanadu",
     "name": "Xanadu",
-    "nameCheck": "unchecked",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -630,13 +1952,45 @@
         "relevance": "high"
       }
     ],
-    "depth": "pending",
-    "website": "https://www.xanadu.ai/"
+    "depth": "core",
+    "website": "https://www.xanadu.ai/",
+    "summary": {
+      "value": "Canadian quantum computing company building quantum computers \"useful and available to people everywhere.\"",
+      "source": "https://www.xanadu.ai/",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/0002097163/000121390026042080/ea0285152-20f_xanadu.htm",
+      "asOf": "2026-10-23",
+      "note": "Principal office in Toronto (Form 20-F)."
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://thequantuminsider.com/2026/07/09/xanadu-accelerates-us-growth-with-new-york-state-office/",
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "US office in Albany, NY (July 2026) plus Bay Area staff (search summary)."
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.xanadu.ai/careers",
+      "checkedOn": "2026-10-23"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.xanadu.ai/",
+      "asOf": "2026-10-23",
+      "note": "Its New York State office is in Albany, upstate, which does not count."
+    }
   },
   {
     "id": "xarion-laser-acoustics",
-    "name": "Xarion Laser Acoustics",
-    "nameCheck": "unchecked",
+    "name": "XARION Laser Acoustics",
+    "nameCheck": "confirmed",
     "sector": "quantum-photonics-sensing",
     "groups": [
       {
@@ -644,7 +1998,27 @@
         "relevance": "medium"
       }
     ],
-    "depth": "pending",
-    "website": "https://xarion.com/en"
+    "depth": "stub",
+    "website": "https://xarion.com/en",
+    "summary": {
+      "value": "Contact-free laser ultrasonic testing and acoustic sensing (Laser-Excited Acoustics) for aerospace, automotive, battery and electronics.",
+      "source": "https://xarion.com/en",
+      "asOf": "2026-10-23"
+    },
+    "hq": {
+      "value": {
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "source": "https://xarion.com/en",
+      "asOf": "2026-10-23",
+      "note": "XARION Laser Acoustics GmbH, Ghegastrasse 3, 1030 Vienna."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://xarion.com/en",
+      "asOf": "2026-10-23",
+      "note": "No US office found."
+    }
   }
 ]

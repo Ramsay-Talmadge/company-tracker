@@ -74,7 +74,9 @@
     "summary": {
       "value": "AI-driven security company focused on autonomous red teaming and real-time threat hunting; founded in 2025 by Mandiant founder Kevin Mandia. Raised about $190M (seed and Series A, led by Accel) in March 2026.",
       "source": "https://www.analyticsinsight.net/amp/story/news/mandiant-founder-kevin-mandia-raises-1899m-for-armadin-security-startup",
-      "asOf": "2026-10-23"
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of this source; the page was not opened."
     },
     "hq": {
       "value": {
@@ -742,7 +744,9 @@
     "summary": {
       "value": "Maker of the Molar Mic, a two-way radio that clips to the back teeth, developed under a Defense Department contract and field-tested by Air National Guard pararescuemen.",
       "source": "https://www.smithsonianmag.com/smart-news/military-invests-molar-mic-communications-180970284/",
-      "asOf": "2026-10-23"
+      "asOf": "2026-10-23",
+      "unverified": true,
+      "note": "From a search-result summary of this source; the page was not opened."
     },
     "hq": {
       "value": {
