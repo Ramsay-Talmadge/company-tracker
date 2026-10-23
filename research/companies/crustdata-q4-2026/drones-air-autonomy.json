@@ -137,10 +137,9 @@
         "region": "AL",
         "country": "United States"
       },
-      "source": "https://www.waff.com/2025/08/20/pdw-hosts-ribbon-cutting-new-huntsville-drone-manufacturing-facility/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://www.pdw.ai/contact-us",
+      "asOf": "2026-10-23",
+      "note": "Contact page lists 400 Diamond Drive NW, Huntsville, AL 35806 first; engineering hubs in Denver and Pittsford, NY (upstate)."
     },
     "us": {
       "value": "us-hq",
@@ -376,10 +375,9 @@
         "region": "VA",
         "country": "United States"
       },
-      "source": "https://hevenaerotech.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "The site lists addresses in Dulles, VA and Bingen, WA and reports a new US headquarters; which one is the headquarters was not confirmed."
+      "source": "https://hevenaerotech.com/contact-us",
+      "asOf": "2026-10-23",
+      "note": "Contact page lists 45240 Business Ct, Suite 400, Dulles, VA 20166 first, and Bingen, WA."
     },
     "us": {
       "value": "us-hq",
@@ -454,11 +452,14 @@
       "asOf": "2026-10-08"
     },
     "hq": {
-      "value": null,
-      "source": "https://aevex.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Not stated on the pages read; most open roles are in Tampa, FL."
+      "value": {
+        "city": "Solana Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://job-boards.greenhouse.io/aevexaerospace",
+      "asOf": "2026-10-23",
+      "note": "\"AEVEX, headquartered in Solana Beach, California\" (job postings)."
     },
     "us": {
       "value": "us-hq",

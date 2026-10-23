@@ -247,11 +247,14 @@
       "asOf": "2026-10-08"
     },
     "hq": {
-      "value": null,
-      "source": "https://www.slingshot.space/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "\"Remote-first culture with offices in Windsor, CO and Cornwall, UK\"; no headquarters named."
+      "value": {
+        "city": "Windsor",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.slingshot.space/contact",
+      "asOf": "2026-10-23",
+      "note": "7292 Greenridge Rd, Suite 108, Windsor, CO 80550 (contact page); some roles in Colorado Springs."
     },
     "us": {
       "value": "us-hq",
@@ -1317,14 +1320,13 @@
     },
     "hq": {
       "value": {
-        "city": "Torrance",
+        "city": "El Segundo",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://jobs.ashbyhq.com/NorthwoodSpace",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where most roles are in Torrance, CA."
+      "source": "https://www.northwoodspace.io/privacy-policy",
+      "asOf": "2026-10-23",
+      "note": "130 Arena St, El Segundo, CA 90245 (privacy policy)."
     },
     "us": {
       "value": "us-hq",

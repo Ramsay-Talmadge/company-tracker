@@ -109,10 +109,9 @@
         "region": "MA",
         "country": "United States"
       },
-      "source": "https://rebuildmanufacturing.com/",
+      "source": "https://rebuildmanufacturing.com/legal",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Site lists sites in Framingham MA, Avon OH, Colorado and Kalamazoo MI without naming a headquarters."
+      "note": "161 Worcester Road, Suite 606, Framingham, MA 01701 (legal page)."
     },
     "us": {
       "value": "us-hq",

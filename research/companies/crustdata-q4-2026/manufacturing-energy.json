@@ -293,14 +293,13 @@
     },
     "hq": {
       "value": {
-        "city": "Los Angeles",
+        "city": "Torrance",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://jobs.ashbyhq.com/hadrian-automation",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where roles are listed in Los Angeles, CA."
+      "source": "https://www.hadrian.co/privacy-policy",
+      "asOf": "2026-10-23",
+      "note": "19501 S. Western Ave, Torrance, CA 90501 (privacy policy); factory also in Mesa, AZ."
     },
     "us": {
       "value": "us-hq",
@@ -340,11 +339,14 @@
       "asOf": "2026-10-08"
     },
     "hq": {
-      "value": null,
-      "source": "https://karman-sd.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Not confirmed from the pages read."
+      "value": {
+        "city": "Huntington Beach",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://karman-sd.com/privacy-policy",
+      "asOf": "2026-10-23",
+      "note": "5351 Argosy Ave, Huntington Beach, CA 92649 (privacy policy); other sites in Santa Ana, South El Monte and Mount Vernon, WA."
     },
     "us": {
       "value": "us-hq",
@@ -481,9 +483,8 @@
         "country": "United States"
       },
       "source": "https://jobs.ashbyhq.com/Antares",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where most roles are in Los Angeles."
+      "asOf": "2026-10-23",
+      "note": "Job postings: \"Our HQ is in the heart of Los Angeles\"; in-person work at the Torrance office."
     },
     "us": {
       "value": "us-hq",
@@ -624,14 +625,13 @@
     },
     "hq": {
       "value": {
-        "city": "Research Triangle Park",
+        "city": "Durham",
         "region": "NC",
         "country": "United States"
       },
-      "source": "https://job-boards.greenhouse.io/vulcanelements",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board (Research Triangle Park and Benson, NC)."
+      "source": "https://vulcanelements.com/contact",
+      "asOf": "2026-10-23",
+      "note": "12 T.W. Alexander Dr, Durham, NC 27709 (Research Triangle Park), plus a Benson, NC facility (contact page)."
     },
     "us": {
       "value": "us-hq",

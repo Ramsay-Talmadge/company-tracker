@@ -205,14 +205,13 @@
     },
     "hq": {
       "value": {
-        "city": "Torrance",
+        "city": "Hawthorne",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://www.silicon.co.uk/press-release/salient-motion-raises-12-million-to-scale-motion-control-business",
+      "source": "https://job-boards.greenhouse.io/salientmotion",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "\"LA-based\"; 2024 release mentions a new Torrance lease. 17 of 19 open roles are in Hawthorne, CA, so it may have moved there."
+      "note": "\"We just moved into a new large HQ in Hawthorne, CA, with presence still in Torrance\" (job postings)."
     },
     "us": {
       "value": "us-hq",

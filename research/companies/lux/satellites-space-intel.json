@@ -19,14 +19,13 @@
     },
     "hq": {
       "value": {
-        "city": "Los Angeles",
+        "city": "Santa Monica",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://jobs.lever.co/epsilon3",
+      "source": "https://www.epsilon3.io/privacy",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Inferred: all open roles are in Los Angeles."
+      "note": "Company address in Santa Monica, CA 90403 (privacy policy); job board lists Los Angeles."
     },
     "us": {
       "value": "us-hq",

@@ -647,10 +647,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://job-boards.greenhouse.io/relativity",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where most roles are in Long Beach, CA."
+      "source": "https://www.relativityspace.com/privacy-policy",
+      "asOf": "2026-10-23",
+      "note": "3500 E. Burnett Street, Long Beach, CA 90815 (privacy policy)."
     },
     "us": {
       "value": "us-hq",
@@ -809,9 +808,8 @@
         "country": "United States"
       },
       "source": "https://job-boards.greenhouse.io/inversionspace",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where nearly every role is in Playa Vista, CA."
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Los Angeles\"; \"Our office headquarters is located in Playa Vista, CA\" (job postings)."
     },
     "us": {
       "value": "us-hq",

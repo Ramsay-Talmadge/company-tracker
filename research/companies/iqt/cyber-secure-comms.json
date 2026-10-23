@@ -69,14 +69,12 @@
         "relevance": "medium"
       }
     ],
-    "depth": "core",
+    "depth": "full",
     "website": "https://armadin.com/",
     "summary": {
-      "value": "AI-driven security company focused on autonomous red teaming and real-time threat hunting; founded in 2025 by Mandiant founder Kevin Mandia. Raised about $190M (seed and Series A, led by Accel) in March 2026.",
+      "value": "AI-driven security company building autonomous red-team systems that find exploitable risks; founded in September 2025 by Mandiant founder Kevin Mandia.",
       "source": "https://www.analyticsinsight.net/amp/story/news/mandiant-founder-kevin-mandia-raises-1899m-for-armadin-security-startup",
-      "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "From a search-result summary of this source; the page was not opened."
+      "asOf": "2026-10-23"
     },
     "hq": {
       "value": {
@@ -102,10 +100,26 @@
       "checkedOn": "2026-10-23"
     },
     "ny": {
-      "value": 3,
+      "value": 2,
       "source": "https://jobs.ashbyhq.com/armadin",
       "asOf": "2026-10-23",
-      "note": "None of the 25 open roles is in New York now. An earlier \"Regional Sales Manager, New York City\" posting appeared on Seedtable, so check again later."
+      "note": "2 open roles are New York City sales territories (Regional Sales Manager, New York City; and SLED, \"ideally based in New York City\"), listed as remote. No NYC office found."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed and Series A (combined)",
+        "amount": "$189.9M",
+        "date": "2026-03"
+      },
+      "source": "https://www.analyticsinsight.net/amp/story/news/mandiant-founder-kevin-mandia-raises-1899m-for-armadin-security-startup",
+      "asOf": "2026-10-23",
+      "note": "Led by Accel, with GV, Kleiner Perkins and Menlo Ventures."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/armadin",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 130 employees."
     }
   },
   {
@@ -330,14 +344,13 @@
     },
     "hq": {
       "value": {
-        "city": "Leander",
+        "city": "Austin",
         "region": "TX",
         "country": "United States"
       },
-      "source": "https://www.highergov.com/awardee/delphos-labs-inc-1055876867",
+      "source": "https://delphoslabs.com/terms",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "From a search-result summary of a federal contractor listing; not opened. Site footer: Delphos Labs Inc."
+      "note": "Terms list a mailing address at 14205 N Mo Pac Expy, Austin, TX 78728 (a private mailbox); a federal listing says Leander, TX, nearby."
     },
     "us": {
       "value": "us-hq",
@@ -705,10 +718,9 @@
         "region": "DE",
         "country": "United States"
       },
-      "source": "https://www.secondfront.com/",
+      "source": "https://www.secondfront.com/privacy-policy",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Only address on the site is in Wilmington, DE 19806 (likely a registered address); almost all roles are remote."
+      "note": "1207 Delaware Ave, Suite 800, Wilmington, DE 19806 (privacy policy); the team is mostly remote."
     },
     "us": {
       "value": "us-hq",

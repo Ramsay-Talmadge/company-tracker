@@ -83,10 +83,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://senrasystems.us/",
+      "source": "https://job-boards.greenhouse.io/senrasystems",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Site lists Redondo Beach, CA 90278 and Cypress, CA 90630 without naming a headquarters."
+      "note": "\"Our HQ Redondo Beach\" (job postings); 2400 Marine Ave, Redondo Beach; second facility in Cypress, CA."
     },
     "us": {
       "value": "us-hq",

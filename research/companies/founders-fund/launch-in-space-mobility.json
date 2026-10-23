@@ -58,10 +58,9 @@
     },
     "headcount": {
       "value": "1000+",
-      "source": "https://job-boards.greenhouse.io/spacex",
+      "source": "https://www.builtinnyc.com/company/spacex",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Not stated on a page opened; inferred from 2,824 open roles across many sites."
+      "note": "Built In lists 8,879 employees (Built In still shows Hawthorne as HQ)."
     }
   }
 ]

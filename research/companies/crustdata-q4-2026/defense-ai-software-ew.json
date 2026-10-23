@@ -19,10 +19,10 @@
     },
     "hq": {
       "value": null,
-      "source": "https://www.vannevarlabs.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Not stated on the company site. Third-party listings (not opened) give Palo Alto or Arlington and describe the company as remote-first."
+      "source": "https://www.builtinnyc.com/company/vannevar-labs/offices",
+      "asOf": "2026-10-23",
+      "note": "Built In lists six US offices (Arlington, Honolulu, New York, San Diego, San Francisco, Seattle) without naming a headquarters.",
+      "unverified": true
     },
     "us": {
       "value": "us-hq",
@@ -37,10 +37,10 @@
       "checkedOn": "2026-10-08"
     },
     "ny": {
-      "value": 2,
-      "source": "https://job-boards.greenhouse.io/vannevarlabs",
-      "asOf": "2026-10-08",
-      "note": "One open role is listed in New York, New York. A Built In listing (not opened) mentions a New York satellite office."
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/vannevar-labs/offices",
+      "asOf": "2026-10-23",
+      "note": "Office at 66 Hudson Yards, New York, NY 10001 (Built In); other offices in Arlington, Honolulu, San Diego, San Francisco and Seattle."
     },
     "funding": {
       "value": {
@@ -54,10 +54,9 @@
     },
     "headcount": {
       "value": "201-500",
-      "source": "https://rocketlist.ai/companies/vannevar-labs",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "A search result gives 230 employees; the page was not opened."
+      "source": "https://www.builtinnyc.com/company/vannevar-labs",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 225 employees."
     }
   },
   {
@@ -314,14 +313,14 @@
     },
     "funding": {
       "value": {
-        "round": "Series A",
-        "amount": "$9M",
+        "round": "Latest round",
+        "amount": "over $10M in total",
         "date": "2023-04"
       },
       "source": "https://raising.fi/company/infinidome",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "The page opened confirms a round dated April 24, 2023 and total funding of $10M+; the round name and amount come from a search result. Later, smaller rounds in 2024 are also reported."
+      "asOf": "2026-10-23",
+      "note": "Raising.fi shows 2 rounds, the latest on 2023-04-24, totalling $10M+; round type and amount hidden. Earlier note said a $9M Series A.",
+      "unverified": true
     },
     "headcount": {
       "value": null,
@@ -491,9 +490,8 @@
         "country": "United States"
       },
       "source": "https://www.vcnewsdaily.com/Onebrief/venture-capital-funding/dsjcfrzlpt",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Sources disagree (Honolulu or Austin) and neither page was opened. The job board lists roles in Washington, D.C. and Fort Leavenworth, KS."
+      "asOf": "2026-10-23",
+      "note": "Series D release is datelined Honolulu, HI; Built In lists it as a remote US company."
     },
     "us": {
       "value": "us-hq",
@@ -520,15 +518,14 @@
         "date": "2026-01"
       },
       "source": "https://www.vcnewsdaily.com/Onebrief/venture-capital-funding/dsjcfrzlpt",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result summary; the page itself was not opened."
+      "asOf": "2026-10-23",
+      "note": "Primary and secondary combined."
     },
     "headcount": {
       "value": "201-500",
-      "source": "https://www.unifygtm.com/insights-headcount/onebrief",
-      "asOf": "2026-10-08",
-      "note": "378 observed employee profiles; a coverage measure, not a company-reported total."
+      "source": "https://www.builtinnyc.com/company/onebrief",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 350 employees; remote company."
     }
   },
   {
@@ -2163,8 +2160,9 @@
         "region": "VA",
         "country": "United States"
       },
-      "source": "https://www.thesaasnews.com/news/twenty-raises-100m-series-b/",
-      "asOf": "2026-10-08"
+      "source": "https://jobs.ashbyhq.com/twenty",
+      "asOf": "2026-10-23",
+      "note": "\"Headquartered in Arlington, Virginia ... with a second office adjacent to Penn Station in New York City\" (job postings). Built In lists New York as HQ."
     },
     "us": {
       "value": "us-hq",
@@ -2179,10 +2177,10 @@
       "checkedOn": "2026-10-08"
     },
     "ny": {
-      "value": 2,
+      "value": 1,
       "source": "https://jobs.ashbyhq.com/twenty",
-      "asOf": "2026-10-08",
-      "note": "9 of 37 open roles are listed in New York, NY. An office is likely but not confirmed."
+      "asOf": "2026-10-23",
+      "note": "Second office adjacent to Penn Station in New York City (company job postings); 14 of 45 open roles are in New York."
     },
     "funding": {
       "value": {
@@ -2195,10 +2193,10 @@
       "note": "Led by Accel; reported June 17, 2026."
     },
     "headcount": {
-      "value": null,
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "No headcount figure was found."
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/twenty",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 33 employees."
     }
   },
   {
@@ -2472,18 +2470,19 @@
     "depth": "full",
     "website": "https://www.conductorai.com/",
     "summary": {
-      "value": null,
+      "value": "AI that speeds up complex approvals and document review for government and defense: investigations, e-discovery, FOIA, ITAR compliance, security classification and foreign military sales.",
       "source": "https://www.conductorai.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "The company page read carries no plain description."
+      "asOf": "2026-10-23"
     },
     "hq": {
-      "value": null,
-      "source": "https://www.conductorai.com/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Not stated on the page read. Half of the open roles are in New York City."
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/conductorai/offices",
+      "asOf": "2026-10-23",
+      "note": "Its only listed office is 85 Broad St, New York; remote-first."
     },
     "us": {
       "value": "us-hq",
@@ -2498,10 +2497,10 @@
       "checkedOn": "2026-10-08"
     },
     "ny": {
-      "value": 2,
-      "source": "https://jobs.ashbyhq.com/conductorai",
-      "asOf": "2026-10-08",
-      "note": "3 of 6 open roles are listed in New York City. An office is likely but not confirmed."
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/conductorai/offices",
+      "asOf": "2026-10-23",
+      "note": "Remote company working East Coast hours with a hub of employees in the NYC area; office at 85 Broad St, New York, NY 10004 (Built In)."
     },
     "funding": {
       "value": {
@@ -2516,10 +2515,9 @@
     },
     "headcount": {
       "value": "11-50",
-      "source": "https://finder.techleap.nl/news/feed/conductor-ai-raises-15m-for-ai-compliance",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "A search result gives about 20 employees as of September 2025, and a headquarters in Biddeford, Maine, with a Brooklyn location also mentioned. Not confirmed."
+      "source": "https://www.builtinnyc.com/company/conductorai",
+      "asOf": "2026-10-23",
+      "note": "Built In lists 12 employees."
     }
   }
 ]

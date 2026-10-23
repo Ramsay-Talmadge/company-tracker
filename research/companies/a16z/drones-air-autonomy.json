@@ -103,11 +103,10 @@
       "note": "$600M in January 2026 plus a $200M extension in March 2026. Bloomberg reported early talks in Sept 2026 to raise about $1B at about $20B (not confirmed)."
     },
     "headcount": {
-      "value": "501-1000",
-      "source": "https://komo.ai/directory/zipline",
+      "value": "201-500",
+      "source": "https://www.builtinnyc.com/company/zipline",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Only a directory estimate (500-1,000) found; not opened. 350 open roles suggests it is growing."
+      "note": "Built In lists 375 employees."
     }
   }
 ]

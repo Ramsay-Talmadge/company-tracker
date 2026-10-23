@@ -239,10 +239,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://jobs.spacetalent.org/companies/seasats",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://www.seasats.com/",
+      "asOf": "2026-10-23",
+      "note": "4901 Morena Blvd, Building 600, San Diego, CA 92117 (site)."
     },
     "us": {
       "value": "us-hq",
@@ -284,10 +283,9 @@
         "region": "RI",
         "country": "United States"
       },
-      "source": "https://www.vcbacked.co/company/havocai",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://jobs.ashbyhq.com/havocai",
+      "asOf": "2026-10-23",
+      "note": "\"Havoc was founded in 2024 and headquartered in Providence, Rhode Island\" (job postings)."
     },
     "us": {
       "value": "us-hq",

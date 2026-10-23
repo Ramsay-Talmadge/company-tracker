@@ -476,10 +476,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://www.cbinsights.com/company/digilens",
+      "source": "https://www.digilens.com/privacy-policy",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "From directory search summaries (Hammerwood Ave, Sunnyvale); CB Insights also notes an asset sale to SBG Labs."
+      "note": "\"DigiLens Inc. is headquartered in California\"; address 1276 Hammerwood Ave, Sunnyvale, CA 94089."
     },
     "us": {
       "value": "us-hq",
@@ -928,11 +927,10 @@
       "note": "Led by Addition; earlier $25M Series A (2024) led by a Cerberus affiliate, with In-Q-Tel."
     },
     "headcount": {
-      "value": null,
-      "source": "https://www.maybellquantum.com/careers",
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/maybell-quantum",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "No headcount found."
+      "note": "Built In lists 21 employees (its HQ field says Dover, DE, likely the legal registration)."
     }
   },
   {
@@ -1151,20 +1149,6 @@
       "asOf": "2026-10-23",
       "note": "No US office found; roles are in Israel, Serbia and remote."
     }
-  },
-  {
-    "id": "nsc",
-    "name": "nsc",
-    "nameCheck": "unchecked",
-    "sector": "quantum-photonics-sensing",
-    "groups": [
-      {
-        "id": "iqt",
-        "relevance": "high"
-      }
-    ],
-    "depth": "pending",
-    "website": "https://www.nscinnovation.com/"
   },
   {
     "id": "onenav",
@@ -1632,13 +1616,12 @@
     "funding": {
       "value": {
         "round": "Series E",
-        "amount": "$450M at about $5.6B",
+        "amount": "$450M at a $5.6B valuation",
         "date": "2025-04"
       },
       "source": "https://salestools.io/en/blog/sandboxaq-raises-450m-series-e",
       "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "From search-result summaries; one aggregator reports a May 2026 Series F of $500M, not confirmed."
+      "note": "Led by T. Rowe Price and Guggenheim. A May 2026 Series F of $500M is reported by one aggregator, not confirmed."
     },
     "headcount": {
       "value": "201-500",
