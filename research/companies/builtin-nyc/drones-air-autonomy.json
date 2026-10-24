@@ -99,7 +99,10 @@
     "careers": {
       "kind": "page",
       "url": "https://www.rain.aero/careers",
-      "checkedOn": "2026-10-24"
+      "checkedOn": "2026-10-24",
+      "notBoards": [
+        "ashby:rain"
+      ]
     },
     "ny": {
       "value": 1,

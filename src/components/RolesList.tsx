@@ -8,6 +8,8 @@ import type { Row } from './CompanyTable.tsx'
 
 type Where = 'all' | 'nyc' | 'remote'
 
+const PAGE = 300
+
 /**
  * Roles for the user across the companies in the current view: New York or remote, with a
  * title that matches their keywords. The keywords are theirs to edit and are saved with
@@ -31,6 +33,8 @@ export function RolesList({
   const setKeywords = useStore((s) => s.setRoleKeywords)
   const [where, setWhere] = useState<Where>('all')
   const [withUntracked, setWithUntracked] = useState(true)
+  // Investor boards can add thousands of roles; draw them in pages so the list stays quick.
+  const [limit, setLimit] = useState(PAGE)
   const [editing, setEditing] = useState(false)
   const [draft, setDraft] = useState('')
 
@@ -127,7 +131,7 @@ export function RolesList({
             </tr>
           </thead>
           <tbody>
-            {shown.map(({ company: c, companyName, job, via, nyc, fresh }) => (
+            {shown.slice(0, limit).map(({ company: c, companyName, job, via, nyc, fresh }) => (
               <tr key={`${c?.id ?? companyName}:${via ?? ''}:${job.id}`} className="border-b border-line align-top">
                 <td className="px-3 py-2">
                   <a className="font-medium text-accent hover:underline" href={job.url} target="_blank" rel="noreferrer">
@@ -159,6 +163,13 @@ export function RolesList({
             ))}
           </tbody>
         </table>
+      )}
+      {shown.length > limit && (
+        <div className="px-4 py-3 text-center">
+          <button className="btn" onClick={() => setLimit(limit + PAGE)}>
+            Show {Math.min(PAGE, shown.length - limit)} more ({shown.length - limit} not shown)
+          </button>
+        </div>
       )}
     </section>
   )

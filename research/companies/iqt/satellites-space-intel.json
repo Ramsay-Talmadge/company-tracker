@@ -493,7 +493,10 @@
     "careers": {
       "kind": "none",
       "contact": "No careers page or job board found (the Greenhouse board named \"seer\" belongs to a proteomics company); contact contact@seer.ai",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "greenhouse:seer"
+      ]
     },
     "ny": {
       "value": 1,

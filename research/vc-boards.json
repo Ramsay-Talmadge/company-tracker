@@ -1,14 +1,16 @@
 [
-  {
-    "id": "a16z",
-    "name": "a16z",
-    "kind": "consider",
-    "url": "https://portfoliojobs.a16z.com/jobs"
-  },
-  {
-    "id": "general-catalyst",
-    "name": "General Catalyst",
-    "kind": "getro",
-    "url": "https://jobs.generalcatalyst.com/companies"
-  }
+  { "id": "a16z", "name": "a16z", "kind": "consider", "url": "https://portfoliojobs.a16z.com/jobs" },
+  { "id": "general-catalyst", "name": "General Catalyst", "kind": "getro", "url": "https://jobs.generalcatalyst.com/companies" },
+  { "id": "khosla", "name": "Khosla Ventures", "kind": "getro", "url": "https://jobs.khoslaventures.com/jobs" },
+  { "id": "bitkraft", "name": "BITKRAFT", "kind": "getro", "url": "https://careers.bitkraft.vc/jobs" },
+  { "id": "accel", "name": "Accel", "kind": "getro", "url": "https://jobs.accel.com/companies" },
+  { "id": "antler", "name": "Antler", "kind": "getro", "url": "https://careers.antler.co/jobs" },
+  { "id": "sequoia", "name": "Sequoia", "kind": "consider", "url": "https://jobs.sequoiacap.com/jobs/" },
+  { "id": "kleiner-perkins", "name": "Kleiner Perkins", "kind": "consider", "url": "https://jobs.kleinerperkins.com/jobs" },
+  { "id": "contrary", "name": "Contrary", "kind": "consider", "url": "https://jobs.contrary.com/jobs" },
+  { "id": "battery", "name": "Battery Ventures", "kind": "consider", "url": "https://jobs.battery.com/jobs" },
+  { "id": "nea", "name": "NEA", "kind": "consider", "url": "https://careers.nea.com/jobs" },
+  { "id": "lightspeed", "name": "Lightspeed", "kind": "consider", "url": "https://jobs.lsvp.com/jobs" },
+  { "id": "bessemer", "name": "Bessemer", "kind": "consider", "url": "https://jobs.bvp.com/jobs" },
+  { "id": "greylock", "name": "Greylock", "kind": "greylock-html", "url": "https://greylock.com/jobs/portfolio-jobs/" }
 ]

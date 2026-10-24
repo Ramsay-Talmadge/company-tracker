@@ -166,7 +166,10 @@
     "careers": {
       "kind": "page",
       "url": "https://www.primer.ai/company/careers",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "ashby:primer"
+      ]
     },
     "ny": {
       "value": 3,

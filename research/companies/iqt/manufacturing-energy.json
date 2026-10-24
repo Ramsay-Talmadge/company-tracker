@@ -334,7 +334,10 @@
     "careers": {
       "kind": "page",
       "url": "https://www.iconbuild.com/careers",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "ashby:icon"
+      ]
     },
     "ny": {
       "value": 3,
@@ -623,7 +626,10 @@
       "ats": "ashby",
       "board": "radiant-industries",
       "url": "https://jobs.ashbyhq.com/radiant-industries",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "ashby:radiant"
+      ]
     },
     "ny": {
       "value": 3,

@@ -112,7 +112,57 @@ async function readConsider(board: VcBoard): Promise<Raw[]> {
   return [...byId.values()]
 }
 
-const READERS: Record<VcBoard['kind'], (b: VcBoard) => Promise<Raw[]>> = { getro: readGetro, consider: readConsider }
+const decode = (s: string) =>
+  s
+    .replace(/&amp;/g, '&')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .trim()
+
+/** "today", "1 day ago", "3 weeks ago" -> a date, so a board's first read can use it. */
+function agoToDate(s: string): string | undefined {
+  const m = s.match(/(\d+)\s+(day|week|month)s?\s+ago/i)
+  const days = /today/i.test(s) ? 0 : m ? Number(m[1]) * { day: 1, week: 7, month: 30 }[m[2].toLowerCase() as 'day'] : undefined
+  return days === undefined ? undefined : new Date(Date.now() - days * 86_400_000).toISOString().slice(0, 10)
+}
+
+/**
+ * Greylock's portfolio jobs page has no feed: it is plain HTML. Outside a browser it serves
+ * only its first (newest) 60 roles whatever ?page= says, so this keeps up with new postings
+ * through the daily re-read but doesn't hold Greylock's whole backlog. Each
+ * card has a job link, title, company, a line of details (location, "Remote", salary, age)
+ * and the apply link on the company's own job board.
+ */
+async function readGreylockHtml(board: VcBoard): Promise<Raw[]> {
+  const card = /\?job=([0-9a-f]+)">([^<]+)<\/a><span[^>]*>([^<]+)<\/span><div[^>]*>([\s\S]*?)<\/div><\/div><a href="([^"]+)"/g
+  const byId = new Map<string, Raw>()
+  for (let page = 1; page <= 60; page++) {
+    const html = await (await request(page === 1 ? board.url : `${board.url}?page=${page}`)).text()
+    const before = byId.size
+    for (const [, id, title, company, details, apply] of html.matchAll(card)) {
+      const parts = [...details.matchAll(/<span class="flex items-start gap-3">(?:<span[^>]*><\/span>)?([^<]*)<\/span>/g)].map((m) => decode(m[1])).filter(Boolean)
+      const remote = parts.some((p) => /^remote$/i.test(p))
+      byId.set(id, {
+        id,
+        title: decode(title),
+        // The first detail is the location; the rest are workplace, salary, team and age.
+        location: (parts[0] ?? '') + (remote ? '; Remote' : ''),
+        remote,
+        url: decode(apply).replace(/[?&]utm_source=jobs\.greylock\.com$/, ''),
+        companyName: decode(company),
+        postedAt: agoToDate(parts.find((p) => /ago$|^today$/i.test(p)) ?? ''),
+      })
+    }
+    if (byId.size === before) break
+    await sleep(300)
+  }
+  if (!byId.size) throw new Error('No jobs found on the page; its layout may have changed')
+  return [...byId.values()]
+}
+
+const READERS: Record<VcBoard['kind'], (b: VcBoard) => Promise<Raw[]>> = { getro: readGetro, consider: readConsider, 'greylock-html': readGreylockHtml }
 
 async function readBoard(board: VcBoard, previous: VcSnapshot | undefined, now: Date): Promise<VcSnapshot> {
   const checkedAt = now.toISOString()
@@ -156,14 +206,14 @@ export function createVcJobs(cacheFile: string | null) {
     return cache
   }
 
-  /** Re-reads every board in research/vc-boards.json, one at a time (they are large). */
-  function refresh(): Promise<VcCache> {
+  /** Re-reads every board in research/vc-boards.json (or just `only`), one at a time (they are large). */
+  function refresh(only?: VcBoard[]): Promise<VcCache> {
     running ??= (async () => {
       try {
         await load()
         const now = new Date()
         const boards: VcCache['boards'] = {}
-        for (const b of await loadVcBoards()) boards[b.id] = await readBoard(b, cache.boards[b.id], now)
+        for (const b of only ?? (await loadVcBoards())) boards[b.id] = await readBoard(b, cache.boards[b.id], now)
         cache = { lastRun: now.toISOString(), boards }
         if (cacheFile) {
           await fs.mkdir(path.dirname(cacheFile), { recursive: true })

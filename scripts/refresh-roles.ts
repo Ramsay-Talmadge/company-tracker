@@ -57,7 +57,7 @@ try {
 
   // Investors' portfolio boards (research/vc-boards.json): large, so read after the rest.
   const vc = up
-    ? ((await (await fetch(`${api}/api/vc/refresh`, { method: 'POST', signal: AbortSignal.timeout(30 * 60_000) })).json()) as VcCache)
+    ? ((await (await fetch(`${api}/api/vc/refresh`, { method: 'POST', signal: AbortSignal.timeout(60 * 60_000) })).json()) as VcCache)
     : await createVcJobs(path.join(path.dirname(path.resolve(process.env.DATA_FILE!.trim())), 'vc-jobs-cache.json')).refresh()
   for (const [id, b] of Object.entries(vc.boards)) console.log(`[roles] investor board ${id}: ${b.ok ? `${b.jobs.length} NYC or remote roles` : `failed (${b.error})`}`)
 } catch (err) {

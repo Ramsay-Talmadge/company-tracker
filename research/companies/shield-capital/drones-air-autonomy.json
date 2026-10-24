@@ -80,7 +80,10 @@
     "careers": {
       "kind": "none",
       "contact": "No careers page or job board found; contact form at https://www.tfvector.com/ (the Ashby board named \"vector\" belongs to a different, freight-software company).",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "ashby:vector"
+      ]
     },
     "ny": {
       "value": 3,

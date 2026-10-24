@@ -280,3 +280,26 @@ test('investor portfolio boards add roles: merged into tracked companies, duplic
   await expect(list.getByRole('link', { name: 'Head of Growth' })).toHaveCount(0)
   await expect(list.getByRole('link')).toHaveCount(2)
 })
+
+test('a long roles list is drawn 300 at a time, with a button for more', async ({ page, jobs, vc }) => {
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  vc.cache.boards[VC_BOARDS[0].id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: Array.from({ length: 350 }, (_, i) => ({
+      id: `x${i}`,
+      title: `Strategy Lead ${i}`,
+      location: 'New York, NY',
+      remote: false,
+      url: `https://example.com/x${i}`,
+      firstSeen: '2026-08-01',
+      companyName: `Zzz Portfolio Co ${i}`,
+    })),
+  }
+  await openApp(page)
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'roles' }).click()
+  const list = page.getByRole('region', { name: 'Roles for me' })
+  await expect(list.getByRole('link')).toHaveCount(300)
+  await list.getByRole('button', { name: /Show 50 more/ }).click()
+  await expect(list.getByRole('link')).toHaveCount(350)
+})

@@ -126,6 +126,29 @@ const nameKey = (s: string) =>
     .replace(/[^a-z0-9]/g, '')
 const titleKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 
+/** "ats:board" for a posting on a public job board, e.g. "ashby:rain"; '' otherwise. */
+export function boardOf(url: string): string {
+  for (const [ats, re] of [
+    ['greenhouse', /^https?:\/\/(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io\/([^/?#]+)/i],
+    ['lever', /^https?:\/\/jobs\.lever\.co\/([^/?#]+)/i],
+    ['ashby', /^https?:\/\/jobs\.ashbyhq\.com\/([^/?#]+)/i],
+    ['workable', /^https?:\/\/apply\.workable\.com\/([^/?#]+)/i],
+  ] as const) {
+    const b = url.match(re)?.[1]
+    if (b) return `${ats}:${decodeURIComponent(b).toLowerCase()}`
+  }
+  return ''
+}
+
+/** Whether a portfolio-board posting can't be this company's: a known look-alike board, or the company's own board on that system has another id. */
+function otherCompanysBoard(c: Company, url: string): boolean {
+  const b = boardOf(url)
+  if (!b) return false
+  if (c.careers?.notBoards?.some((n) => n.toLowerCase() === b)) return true
+  const own = c.careers?.kind === 'ats' && c.careers.ats && c.careers.board ? `${c.careers.ats}:${c.careers.board.toLowerCase()}` : ''
+  return !!own && own.split(':')[0] === b.split(':')[0] && own !== b
+}
+
 /**
  * Splits portfolio-board roles into those at tracked companies (matched by web domain,
  * then by name) and the rest. A role a tracked company's own job board already lists is
@@ -145,7 +168,12 @@ export function matchVcRoles(rows: { c: Company; snap: BoardSnapshot | undefined
   const untracked: VcRole[] = []
   for (const b of boards) {
     for (const j of cache.boards[b.id]?.jobs ?? []) {
-      const c = byDomain.get(domainOf(j.companyDomain)) ?? byName.get(nameKey(j.companyName))
+      // A name match doesn't count when both sides have a web domain and they differ: two
+      // companies called "Rain" are different companies.
+      const jd = domainOf(j.companyDomain)
+      const named = byName.get(nameKey(j.companyName))
+      const matched = byDomain.get(jd) ?? (named && !(jd && domainOf(named.website) && domainOf(named.website) !== jd) ? named : undefined)
+      const c = matched && !otherCompanysBoard(matched, j.url) ? matched : undefined
       const key = `${c?.id ?? nameKey(j.companyName)}|${titleKey(j.title)}|${j.location}`
       if (seen.has(key) || (c && own.get(c.id)?.has(titleKey(j.title)))) continue
       seen.add(key)

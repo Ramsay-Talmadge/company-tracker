@@ -58,6 +58,8 @@ export interface Careers {
   /** When the link was last checked (YYYY-MM-DD). */
   checkedOn: string
   unverified?: boolean
+  /** Job boards ("ats:board", e.g. "ashby:rain") that share this company's name but belong to another company. */
+  notBoards?: string[]
 }
 
 export interface Hq {
@@ -174,8 +176,8 @@ export interface VcBoard {
   id: string
   /** Shown as "via <name>". */
   name: string
-  /** getro: jobs.<investor>.com boards. consider: portfoliojobs.<investor>.com boards. */
-  kind: 'getro' | 'consider'
+  /** getro / consider: the two common hosted board systems. greylock-html: Greylock's own page. */
+  kind: 'getro' | 'consider' | 'greylock-html'
   url: string
 }
 

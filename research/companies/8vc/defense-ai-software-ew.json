@@ -131,7 +131,10 @@
     "careers": {
       "kind": "none",
       "contact": "No careers page found; the old Greenhouse board (rebelliondefense) has 0 roles. Contact through https://rebelliondefense.com/",
-      "checkedOn": "2026-10-23"
+      "checkedOn": "2026-10-23",
+      "notBoards": [
+        "workable:rebellion"
+      ]
     },
     "ny": {
       "value": 3,
