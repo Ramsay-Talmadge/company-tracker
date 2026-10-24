@@ -33,20 +33,67 @@ export function isNycArea(location: string): boolean {
   return location.split(/;|\||\bor\b|\//i).some((part) => NYC_PLACES.test(part) || /^\s*(?:hybrid|onsite|on-site|remote)?[\s\-–:(]*new york\b/i.test(part))
 }
 
-/** Roles in the New York City area or remote, judged from the location text the job board gives. */
-export const isNyOrRemote = (j: Job) => j.remote || /\bremote\b/i.test(j.location) || isNycArea(j.location)
+const FOREIGN =
+  /\b(?:canada|toronto|montreal|vancouver|mexico|uruguay|brazil|uk|united kingdom|england|london|bristol|oxford|scotland|ireland|dublin|europe|emea|apac|germany|munich|berlin|frankfurt|hamburg|france|paris|grenoble|netherlands|delft|amsterdam|belgium|denmark|copenhagen|sweden|stockholm|norway|oslo|finland|espoo|helsinki|tampere|poland|warsaw|krak[oó]w|spain|valencia|madrid|italy|turin|rome, italy|switzerland|zurich|austria|vienna|ukraine|kyiv|lviv|israel|tel aviv|india|bengaluru|bangalore|hyderabad|singapore|japan|tokyo|korea|seoul|taiwan|taipei|china|shanghai|australia|sydney|melbourne|adelaide|new zealand|uae|dubai|saudi|riyadh)\b/i
+const US_WORDS = /\b(?:us|usa|u\.s\.?|united states|america)\b/i
+const US_STATES =
+  /,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b/
+
+/** A location that names only places outside the US, so a remote role there isn't open to US-based people. */
+export const isAbroadOnly = (location: string) => FOREIGN.test(location) && !US_WORDS.test(location) && !US_STATES.test(location)
+
+/**
+ * Roles in the New York City area, or remote from the US, judged from the location text the
+ * job board gives. Remote roles placed only abroad (e.g. "Remote, Tokyo") don't count.
+ */
+export const isNyOrRemote = (j: Job) => isNycArea(j.location) || ((j.remote || /\bremote\b/i.test(j.location)) && !isAbroadOnly(j.location))
 
 export const NEW_ROLE_DAYS = 7
 export const isNewRole = (j: Job, now = today()) => daysSince(j.firstSeen, now) <= NEW_ROLE_DAYS
+
+/** Title words for the kinds of role the user is after. They can edit the list in the app. */
+export const DEFAULT_ROLE_KEYWORDS = [
+  'business development',
+  'BD',
+  'capture',
+  'growth',
+  'partnerships',
+  'government relations',
+  'government affairs',
+  'strategy',
+  'strategic',
+  'operations',
+  'BizOps',
+  'chief of staff',
+  'program manager',
+  'product manager',
+  'product operations',
+  'account executive',
+  'account manager',
+  'sales',
+  'customer success',
+]
+
+/** One pattern for a keyword list: whole words, any case. Null when the list is empty. */
+export function keywordPattern(keywords: string[]): RegExp | null {
+  const words = keywords.map((k) => k.trim()).filter(Boolean)
+  if (!words.length) return null
+  return new RegExp(`\\b(?:${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i')
+}
+
+/** A role whose title matches the user's keywords. */
+export const matchesMe = (j: Job, pattern: RegExp | null) => !!pattern && pattern.test(j.title)
 
 export interface RoleCounts {
   total: number
   nyOrRemote: number
   fresh: number
   freshNyOrRemote: number
+  /** New York or remote roles whose title matches the user's keywords. */
+  forMe: number
 }
 
-export function roleCounts(snap: BoardSnapshot | undefined, now = today()): RoleCounts | null {
+export function roleCounts(snap: BoardSnapshot | undefined, now = today(), pattern: RegExp | null = null): RoleCounts | null {
   if (!snap?.ok) return null
   const near = snap.jobs.filter(isNyOrRemote)
   return {
@@ -54,7 +101,32 @@ export function roleCounts(snap: BoardSnapshot | undefined, now = today()): Role
     nyOrRemote: near.length,
     fresh: snap.jobs.filter((j) => isNewRole(j, now)).length,
     freshNyOrRemote: near.filter((j) => isNewRole(j, now)).length,
+    forMe: near.filter((j) => matchesMe(j, pattern)).length,
   }
+}
+
+export interface MyRole {
+  company: Company
+  job: Job
+  /** In the New York City area (otherwise it is remote). */
+  nyc: boolean
+  fresh: boolean
+}
+
+/**
+ * Roles for the user: New York or remote, title matching their keywords, across the
+ * given companies. New roles first, then New York before remote.
+ */
+export function myRoles(rows: { c: Company; snap: BoardSnapshot | undefined }[], pattern: RegExp | null, now = today()): MyRole[] {
+  if (!pattern) return []
+  const out: MyRole[] = []
+  for (const { c, snap } of rows) {
+    if (!snap?.ok) continue
+    for (const job of snap.jobs) if (isNyOrRemote(job) && matchesMe(job, pattern)) out.push({ company: c, job, nyc: isNycArea(job.location), fresh: isNewRole(job, now) })
+  }
+  return out.sort(
+    (a, b) => Number(b.fresh) - Number(a.fresh) || Number(b.nyc) - Number(a.nyc) || a.company.name.localeCompare(b.company.name) || a.job.title.localeCompare(b.job.title),
+  )
 }
 
 /** Statuses that mean an application is out and waiting on the company. */

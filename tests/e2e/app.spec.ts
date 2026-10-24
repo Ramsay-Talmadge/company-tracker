@@ -123,3 +123,49 @@ test('needs attention lists next steps and applications that have stalled', asyn
   await page.getByRole('button', { name: ds.name, exact: true }).click()
   await expect(page.getByRole('complementary', { name: ds.name }).getByText('Applied 18 days ago with no update')).toBeVisible()
 })
+
+test('roles for me: New York or remote roles whose titles match your keywords, which you can edit', async ({ page, jobs }) => {
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  jobs.cache.boards[ds.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [
+      { id: '1', title: 'Associate Director, Business Development - Army', location: 'New York City', remote: false, url: 'https://example.com/1', firstSeen: '2026-10-06' },
+      { id: '2', title: 'Product Operations', location: 'New York City', remote: false, url: 'https://example.com/2', firstSeen: '2026-08-01' },
+      { id: '3', title: 'Strategy Lead', location: 'Anywhere in the US', remote: true, url: 'https://example.com/3', firstSeen: '2026-08-01' },
+      { id: '4', title: 'Software Engineer', location: 'New York City', remote: false, url: 'https://example.com/4', firstSeen: '2026-08-01' },
+      { id: '5', title: 'Sales Director', location: 'Austin, TX', remote: false, url: 'https://example.com/5', firstSeen: '2026-08-01' },
+      { id: '6', title: 'Account Executive - Japan', location: 'Tokyo, Japan', remote: true, url: 'https://example.com/6', firstSeen: '2026-10-07' },
+    ],
+  }
+  await openApp(page)
+  await expect(rows(page).filter({ hasText: ds.name })).toContainText('3 for you')
+
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'roles' }).click()
+  const list = page.getByRole('region', { name: 'Roles for me' })
+  const link = (name: string) => list.getByRole('link', { name })
+  await expect(list.getByRole('link')).toHaveCount(3)
+  await expect(link('Software Engineer')).toHaveCount(0) // title doesn't match
+  await expect(link('Sales Director')).toHaveCount(0) // matches, but in Austin
+  await expect(link('Account Executive - Japan')).toHaveCount(0) // remote, but only from Japan
+  // New roles come first.
+  await expect(list.getByRole('link').first()).toHaveText('Associate Director, Business Development - Army')
+
+  await list.getByRole('button', { name: 'NYC only' }).click()
+  await expect(list.getByRole('link')).toHaveCount(2)
+  await list.getByRole('button', { name: 'Remote only' }).click()
+  await expect(list.getByRole('link')).toHaveCount(1)
+  await list.getByRole('button', { name: 'NYC or remote' }).click()
+  await list.getByRole('button', { name: 'New this week' }).click()
+  await expect(list.getByRole('link')).toHaveCount(1)
+  await list.getByRole('button', { name: 'New this week' }).click()
+
+  await list.getByRole('button', { name: 'Edit keywords' }).click()
+  await list.getByLabel(/Title keywords/).fill('engineer')
+  await list.getByRole('button', { name: 'Save keywords' }).click()
+  await expect(list.getByRole('link')).toHaveCount(1)
+  await expect(link('Software Engineer')).toBeVisible()
+
+  await reload(page)
+  expect((await saved(page)).state).toMatchObject({ roleKeywords: ['engineer'] })
+})

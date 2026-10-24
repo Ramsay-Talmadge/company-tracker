@@ -1,0 +1,131 @@
+import { useMemo, useState } from 'react'
+import { NY_LABEL } from '../data/labels.ts'
+import { cx, formatDate } from '../lib/util.ts'
+import { keywordPattern, myRoles } from '../lib/views.ts'
+import { useStore } from '../store.ts'
+import type { Row } from './CompanyTable.tsx'
+
+type Where = 'all' | 'nyc' | 'remote'
+
+/**
+ * Roles for the user across the companies in the current view: New York or remote, with a
+ * title that matches their keywords. The keywords are theirs to edit and are saved with
+ * their other data.
+ */
+export function RolesList({ rows, onSelect, newOnly, onNewOnly }: { rows: Row[]; onSelect: (id: string) => void; newOnly: boolean; onNewOnly: (on: boolean) => void }) {
+  const keywords = useStore((s) => s.roleKeywords)
+  const setKeywords = useStore((s) => s.setRoleKeywords)
+  const [where, setWhere] = useState<Where>('all')
+  const [editing, setEditing] = useState(false)
+  const [draft, setDraft] = useState('')
+
+  const all = useMemo(() => myRoles(rows, keywordPattern(keywords)), [rows, keywords])
+  const shown = all.filter((r) => (where === 'all' || (where === 'nyc') === r.nyc) && (!newOnly || r.fresh))
+  const boardsRead = rows.filter((r) => r.snap?.ok).length
+
+  const startEdit = () => {
+    setDraft(keywords.join(', '))
+    setEditing(true)
+  }
+  const save = () => {
+    setKeywords(
+      draft
+        .split(',')
+        .map((k) => k.trim())
+        .filter(Boolean),
+    )
+    setEditing(false)
+  }
+
+  return (
+    <section aria-label="Roles for me" className="text-sm">
+      <div className="flex flex-wrap items-center gap-2 border-b border-line px-4 py-2">
+        <div className="flex gap-1" role="group" aria-label="Where">
+          {(
+            [
+              ['all', 'NYC or remote'],
+              ['nyc', 'NYC only'],
+              ['remote', 'Remote only'],
+            ] as const
+          ).map(([id, label]) => (
+            <button key={id} className={cx('chip', where === id ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')} aria-pressed={where === id} onClick={() => setWhere(id)}>
+              {label}
+            </button>
+          ))}
+          <button className={cx('chip', newOnly ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')} aria-pressed={newOnly} onClick={() => onNewOnly(!newOnly)}>
+            New this week
+          </button>
+        </div>
+        <span className="text-xs text-muted">
+          {shown.length} role{shown.length === 1 ? '' : 's'} from {boardsRead} job board{boardsRead === 1 ? '' : 's'} in this view
+        </span>
+        <button className="btn ml-auto py-1 text-xs" onClick={editing ? save : startEdit}>
+          {editing ? 'Save keywords' : 'Edit keywords'}
+        </button>
+      </div>
+
+      {editing ? (
+        <div className="border-b border-line px-4 py-3">
+          <label className="label" htmlFor="role-keywords">
+            Title keywords (comma-separated, whole words, any case)
+          </label>
+          <textarea
+            id="role-keywords"
+            className="input min-h-20"
+            value={draft}
+            onChange={(e) => setDraft(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault()
+                save()
+              }
+            }}
+          />
+        </div>
+      ) : (
+        <p className="border-b border-line px-4 py-2 text-xs text-muted">Matching titles containing: {keywords.length ? keywords.join(', ') : 'nothing yet. Add keywords to see roles.'}</p>
+      )}
+
+      {shown.length === 0 ? (
+        <p className="px-4 py-10 text-center text-muted">
+          {boardsRead === 0 ? 'No job boards read for the companies in this view yet.' : 'No matching roles in this view. Try another view, such as All US, or change the filters or keywords.'}
+        </p>
+      ) : (
+        <table className="w-full border-collapse">
+          <thead className="sticky top-0 z-[1] bg-surface-2 text-left text-xs tracking-wide text-muted uppercase">
+            <tr>
+              {['Role', 'Company', 'Where', 'First seen', 'Company in NY'].map((h) => (
+                <th key={h} className="border-b border-line px-3 py-2 font-medium whitespace-nowrap">
+                  {h}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {shown.map(({ company: c, job, nyc, fresh }) => (
+              <tr key={`${c.id}:${job.id}`} className="border-b border-line align-top">
+                <td className="px-3 py-2">
+                  <a className="font-medium text-accent hover:underline" href={job.url} target="_blank" rel="noreferrer">
+                    {job.title}
+                  </a>
+                  {fresh && <span className="chip status-champion ml-1.5">new</span>}
+                </td>
+                <td className="px-3 py-2">
+                  <button className="text-left hover:underline" onClick={() => onSelect(c.id)}>
+                    {c.name}
+                  </button>
+                </td>
+                <td className="px-3 py-2 text-xs">
+                  <span className={cx('chip mr-1', nyc ? 'status-champion' : 'status-introduced')}>{nyc ? 'NYC' : 'Remote'}</span>
+                  <span className="text-muted">{job.location}</span>
+                </td>
+                <td className="px-3 py-2 text-xs whitespace-nowrap text-muted">{formatDate(job.firstSeen)}</td>
+                <td className="px-3 py-2 text-xs whitespace-nowrap">{c.ny?.value ? <span title={NY_LABEL[c.ny.value].long}>{NY_LABEL[c.ny.value].short}</span> : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+    </section>
+  )
+}

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Board } from './components/Board.tsx'
 import { CompanyPanel } from './components/CompanyPanel.tsx'
 import { CompanyTable, type Row, type SortKey } from './components/CompanyTable.tsx'
+import { RolesList } from './components/RolesList.tsx'
 import { SaveBanner } from './components/SaveBanner.tsx'
 import { fundingText, hqText } from './data/labels.ts'
 import { COMPANIES, SECTORS, sectorName } from './data/research.ts'
@@ -34,7 +35,8 @@ export default function App() {
   const [view, setView] = useState<ViewId>('nyc')
   const [sectors, setSectors] = useState<string[]>([])
   const [search, setSearch] = useState('')
-  const [layout, setLayout] = useState<'table' | 'board'>('table')
+  const [layout, setLayout] = useState<'table' | 'board' | 'roles'>('table')
+  const [newRolesOnly, setNewRolesOnly] = useState(false)
   const [sort, setSort] = useState<SortKey>('sector')
   const [selectedId, setSelectedId] = useState<string | null>(null)
 
@@ -90,7 +92,7 @@ export default function App() {
           <div className="ml-auto flex flex-wrap items-center gap-2">
             <RolesStatus jobs={jobs} />
             <div className="flex rounded-md border border-line" role="group" aria-label="Layout">
-              {(['table', 'board'] as const).map((l) => (
+              {(['table', 'board', 'roles'] as const).map((l) => (
                 <button
                   key={l}
                   className={cx('px-3 py-1.5 text-sm font-medium capitalize', layout === l ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')}
@@ -165,6 +167,8 @@ export default function App() {
             </div>
           ) : layout === 'table' ? (
             <CompanyTable rows={rows} sort={sort} onSort={setSort} selectedId={selectedId} onSelect={setSelectedId} />
+          ) : layout === 'roles' ? (
+            <RolesList rows={rows} onSelect={setSelectedId} newOnly={newRolesOnly} onNewOnly={setNewRolesOnly} />
           ) : (
             <Board rows={rows} onSelect={setSelectedId} />
           )}
