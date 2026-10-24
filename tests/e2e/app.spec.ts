@@ -194,3 +194,50 @@ test('a banner says how many new roles for you appeared this week, opens them, a
   await reload(page)
   await expect(page.getByRole('status', { name: 'New roles for you' })).toHaveCount(0)
 })
+
+test('track a role you applied to, move its stage, see stalled ones in needs attention, and remove it', async ({ page, jobs }) => {
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  jobs.cache.boards[ds.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [{ id: '1', title: 'Business Development Lead', location: 'New York City', remote: false, url: 'https://example.com/bd', firstSeen: '2026-08-01' }],
+  }
+  await openApp(page)
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'roles' }).click()
+  const list = page.getByRole('region', { name: 'Roles for me' })
+  await list.getByRole('button', { name: 'Track' }).click()
+  await expect(list.getByText('Tracked · Applied')).toBeVisible()
+  await expect(view(page, 'My pipeline')).toContainText('1')
+
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'applications' }).click()
+  const apps = page.getByRole('region', { name: 'Applications' })
+  await expect(apps.getByRole('link', { name: 'Business Development Lead' })).toHaveAttribute('href', 'https://example.com/bd')
+  await apps.getByLabel('Stage for Business Development Lead').selectOption('Screen')
+
+  // Added by hand, for a company not in the tracker.
+  const form = page.getByRole('form', { name: 'Add an application' })
+  await form.getByLabel('Company').fill('Some Startup')
+  await form.getByLabel('Role').fill('Chief of Staff')
+  await form.getByRole('button', { name: 'Add application' }).click()
+  await expect(apps.getByText('(not in tracker)')).toBeVisible()
+
+  await reload(page)
+  const { state } = (await saved(page)) as unknown as { state: { applications: { title: string; stage: string; stageChangedOn: string }[] } }
+  expect(state.applications).toHaveLength(2)
+  expect(state.applications[0]).toMatchObject({ title: 'Business Development Lead', stage: 'Screen', stageChangedOn: '2026-10-08' })
+
+  // An application with no update for 14+ days puts the company in Needs attention.
+  await page.evaluate(() => {
+    const s = JSON.parse(localStorage.getItem('company-tracker')!)
+    s.state.applications[0].stageChangedOn = '2026-09-20'
+    localStorage.setItem('company-tracker', JSON.stringify(s))
+  })
+  await reload(page)
+  await view(page, 'Needs attention').click()
+  await page.getByRole('button', { name: ds.name, exact: true }).click()
+  await expect(page.getByRole('complementary', { name: ds.name }).getByText('Business Development Lead: Screen 18 days ago with no update')).toBeVisible()
+
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'applications' }).click()
+  await page.getByRole('button', { name: 'Remove Chief of Staff' }).click()
+  await expect(page.getByRole('region', { name: 'Applications' }).getByText('Chief of Staff')).toHaveCount(0)
+})

@@ -5,11 +5,19 @@ import type { BoardSnapshot, Company, Mine, Sourced } from '../data/types.ts'
 import { cx, formatDate } from '../lib/util.ts'
 import { attention, isNewRole, isNyOrRemote, isUs } from '../lib/views.ts'
 import { useMine, useStore } from '../store.ts'
+import { CompanyApplications, TrackButton } from './Applications.tsx'
 
 /** One company: every researched fact with its source and date, its open roles, and your own fields. */
 export function CompanyPanel({ c, snap, onClose }: { c: Company; snap: BoardSnapshot | undefined; onClose: () => void }) {
   const mine = useMine(c.id)
-  const reasons = attention(c, mine, snap)
+  const allApps = useStore((s) => s.applications)
+  const reasons = attention(
+    c,
+    mine,
+    snap,
+    undefined,
+    allApps.filter((a) => a.companyId === c.id),
+  )
 
   return (
     <aside className="flex h-full w-full flex-col border-l border-line bg-surface md:w-[460px]" aria-label={c.name}>
@@ -43,6 +51,7 @@ export function CompanyPanel({ c, snap, onClose }: { c: Company; snap: BoardSnap
         )}
 
         <MyFields c={c} mine={mine} />
+        <CompanyApplications companyId={c.id} />
 
         <h3 className="label mt-6">Researched facts</h3>
         {c.depth === 'pending' ? (
@@ -195,6 +204,7 @@ function Careers({ c, snap }: { c: Company; snap: BoardSnapshot | undefined }) {
                       {j.title}
                     </a>
                     {isNewRole(j) && <span className="chip status-champion ml-2">new</span>}
+                    <TrackButton companyId={c.id} companyName={c.name} title={j.title} url={j.url} />
                     <div className={cx('text-xs', isNyOrRemote(j) ? 'text-[var(--introduced)]' : 'text-muted')}>{j.location || 'Location not given'}</div>
                   </li>
                 ))}

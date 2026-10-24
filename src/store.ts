@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import type { Mine } from './data/types.ts'
+import type { Application, Mine } from './data/types.ts'
 import { appStorage } from './lib/storage.ts'
 import { today } from './lib/util.ts'
 import { BLANK_MINE, DEFAULT_ROLE_KEYWORDS } from './lib/views.ts'
@@ -19,7 +19,12 @@ interface State {
   theme: 'light' | 'dark'
   /** Words matched against job titles for "Roles for me". */
   roleKeywords: string[]
+  /** Roles the user applied to. */
+  applications: Application[]
   setMine: (companyId: string, patch: Partial<Mine>) => void
+  addApplication: (app: Omit<Application, 'id' | 'appliedOn' | 'stage' | 'stageChangedOn'> & Partial<Pick<Application, 'appliedOn' | 'stage'>>) => void
+  updateApplication: (id: string, patch: Partial<Omit<Application, 'id'>>) => void
+  removeApplication: (id: string) => void
   setStatuses: (statuses: string[]) => void
   setRoleKeywords: (keywords: string[]) => void
   toggleTheme: () => void
@@ -34,6 +39,20 @@ export const useStore = create<State>()(
       statuses: DEFAULT_STATUSES,
       theme: prefersDark() ? 'dark' : 'light',
       roleKeywords: DEFAULT_ROLE_KEYWORDS,
+      applications: [],
+      addApplication: (app) =>
+        set((s) => {
+          const on = app.appliedOn ?? today()
+          const next: Application = { ...app, id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`, appliedOn: on, stage: app.stage ?? 'Applied', stageChangedOn: on }
+          return { applications: [...s.applications, next] }
+        }),
+      updateApplication: (id, patch) =>
+        set((s) => ({
+          applications: s.applications.map((a) =>
+            a.id !== id ? a : { ...a, ...patch, ...(patch.stage && patch.stage !== a.stage ? { stageChangedOn: today() } : {}) },
+          ),
+        })),
+      removeApplication: (id) => set((s) => ({ applications: s.applications.filter((a) => a.id !== id) })),
       setMine: (companyId, patch) =>
         set((s) => {
           const before = s.mine[companyId] ?? BLANK_MINE
@@ -49,7 +68,7 @@ export const useStore = create<State>()(
       name: 'company-tracker',
       version: 1,
       storage: createJSONStorage(() => appStorage),
-      partialize: (s) => ({ mine: s.mine, statuses: s.statuses, theme: s.theme, roleKeywords: s.roleKeywords }),
+      partialize: (s) => ({ mine: s.mine, statuses: s.statuses, theme: s.theme, roleKeywords: s.roleKeywords, applications: s.applications }),
     },
   ),
 )

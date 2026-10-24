@@ -3,6 +3,7 @@ import { NY_LABEL } from '../data/labels.ts'
 import { cx, formatDate } from '../lib/util.ts'
 import { keywordPattern, myRoles } from '../lib/views.ts'
 import { useStore } from '../store.ts'
+import { TrackButton } from './Applications.tsx'
 import type { Row } from './CompanyTable.tsx'
 
 type Where = 'all' | 'nyc' | 'remote'
@@ -109,6 +110,7 @@ export function RolesList({ rows, onSelect, newOnly, onNewOnly }: { rows: Row[];
                     {job.title}
                   </a>
                   {fresh && <span className="chip status-champion ml-1.5">new</span>}
+                  <TrackButton companyId={c.id} companyName={c.name} title={job.title} url={job.url} />
                 </td>
                 <td className="px-3 py-2">
                   <button className="text-left hover:underline" onClick={() => onSelect(c.id)}>

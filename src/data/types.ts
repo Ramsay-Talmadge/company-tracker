@@ -123,6 +123,24 @@ export interface Mine {
   statusChangedOn?: string
 }
 
+export const STAGES = ['Applied', 'Screen', 'Interviewing', 'Offer', 'Rejected', 'Withdrawn'] as const
+export type Stage = (typeof STAGES)[number]
+
+/** One role the user applied to. Theirs, like `Mine`; research never touches it. */
+export interface Application {
+  id: string
+  /** Set when the company is in the tracker. */
+  companyId?: string
+  companyName: string
+  title: string
+  url?: string
+  /** YYYY-MM-DD */
+  appliedOn: string
+  stage: Stage
+  /** When the stage last changed (YYYY-MM-DD). */
+  stageChangedOn: string
+}
+
 // ── Open roles read from job boards (server/jobs.ts) ──
 
 export interface Job {

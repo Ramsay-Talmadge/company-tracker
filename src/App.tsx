@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { ApplicationsList } from './components/Applications.tsx'
 import { Board } from './components/Board.tsx'
 import { CompanyPanel } from './components/CompanyPanel.tsx'
 import { CompanyTable, type Row, type SortKey } from './components/CompanyTable.tsx'
@@ -31,12 +32,18 @@ export default function App() {
   const theme = useStore((s) => s.theme)
   const toggleTheme = useStore((s) => s.toggleTheme)
   const mineById = useStore((s) => s.mine)
+  const applications = useStore((s) => s.applications)
   const jobs = useJobs()
+  const appsByCompany = useMemo(() => {
+    const m: Record<string, typeof applications> = {}
+    for (const a of applications) if (a.companyId) (m[a.companyId] ??= []).push(a)
+    return m
+  }, [applications])
 
   const [view, setView] = useState<ViewId>('nyc')
   const [sectors, setSectors] = useState<string[]>([])
   const [search, setSearch] = useState('')
-  const [layout, setLayout] = useState<'table' | 'board' | 'roles'>('table')
+  const [layout, setLayout] = useState<'table' | 'board' | 'roles' | 'applications'>('table')
   const [newRolesOnly, setNewRolesOnly] = useState(false)
   const [sort, setSort] = useState<SortKey>('sector')
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -51,13 +58,13 @@ export default function App() {
   )
   const now = today()
   const counts = useMemo(
-    () => Object.fromEntries(VIEWS.map((v) => [v.id, all.filter((r) => inView(v.id, r.c, r.mine, r.snap, now)).length])) as Record<ViewId, number>,
-    [all, now],
+    () => Object.fromEntries(VIEWS.map((v) => [v.id, all.filter((r) => inView(v.id, r.c, r.mine, r.snap, now, appsByCompany[r.c.id])).length])) as Record<ViewId, number>,
+    [all, now, appsByCompany],
   )
 
   const q = search.trim().toLowerCase()
   const rows = all
-    .filter((r) => inView(view, r.c, r.mine, r.snap, now))
+    .filter((r) => inView(view, r.c, r.mine, r.snap, now, appsByCompany[r.c.id]))
     .filter((r) => !sectors.length || sectors.includes(r.c.sector))
     .filter(
       (r) =>
@@ -103,7 +110,7 @@ export default function App() {
           <div className="ml-auto flex flex-wrap items-center gap-2">
             <RolesStatus jobs={jobs} />
             <div className="flex rounded-md border border-line" role="group" aria-label="Layout">
-              {(['table', 'board', 'roles'] as const).map((l) => (
+              {(['table', 'board', 'roles', 'applications'] as const).map((l) => (
                 <button
                   key={l}
                   className={cx('px-3 py-1.5 text-sm font-medium capitalize', layout === l ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')}
@@ -164,7 +171,9 @@ export default function App() {
 
       <main className="flex min-h-0 flex-1">
         <section className="min-w-0 flex-1 overflow-auto bg-surface" aria-label="Companies">
-          {rows.length === 0 ? (
+          {layout === 'applications' ? (
+            <ApplicationsList onSelect={setSelectedId} />
+          ) : rows.length === 0 ? (
             <div className="px-4 py-12 text-center text-sm text-muted">
               <p>No companies match this view.</p>
               {pending > 0 && view !== 'pending' && (

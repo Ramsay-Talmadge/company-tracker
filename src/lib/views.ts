@@ -1,4 +1,4 @@
-import type { BoardSnapshot, Company, Job, Mine } from '../data/types.ts'
+import type { Application, BoardSnapshot, Company, Job, Mine } from '../data/types.ts'
 import { daysSince, today } from './util.ts'
 
 // The saved views and the "needs attention" rules. Pure functions, shared with the tests.
@@ -13,7 +13,7 @@ export type ViewId = 'nyc' | 'us' | 'pipeline' | 'flagged' | 'attention' | 'no-u
 export const VIEWS: { id: ViewId; label: string; hint: string }[] = [
   { id: 'nyc', label: 'NYC targets', hint: 'US entity and a New York presence of level 1 or 2' },
   { id: 'us', label: 'All US', hint: 'Headquartered in the US, or foreign with a US entity or office' },
-  { id: 'pipeline', label: 'My pipeline', hint: 'Companies you have given a status' },
+  { id: 'pipeline', label: 'My pipeline', hint: 'Companies you have given a status or applied to' },
   { id: 'flagged', label: 'Flagged', hint: 'Companies you flagged for funding and headcount research' },
   { id: 'attention', label: 'Needs attention', hint: 'Next steps, stalled applications, new roles, stale links' },
   { id: 'no-us', label: 'No US footprint', hint: 'Foreign companies with no US entity found; kept as stubs' },
@@ -134,10 +134,16 @@ const WAITING = ['applied', 'screen', 'interviewing']
 export const STALLED_DAYS = 14
 export const STALE_LINK_DAYS = 30
 
-/** Why a company needs a look. Empty when it doesn't. */
-export function attention(c: Company, mine: Mine, snap: BoardSnapshot | undefined, now = today()): string[] {
+/** Applications still waiting on the company whose stage hasn't moved in STALLED_DAYS or more. */
+export function stalledApplications(apps: Application[], now = today()): Application[] {
+  return apps.filter((a) => WAITING.includes(a.stage.toLowerCase()) && daysSince(a.stageChangedOn, now) >= STALLED_DAYS)
+}
+
+/** Why a company needs a look. Empty when it doesn't. `apps` are the user's applications to this company. */
+export function attention(c: Company, mine: Mine, snap: BoardSnapshot | undefined, now = today(), apps: Application[] = []): string[] {
   const out: string[] = []
   if (mine.nextStep.trim()) out.push(`Next step: ${mine.nextStep.trim()}`)
+  for (const a of stalledApplications(apps, now)) out.push(`${a.title}: ${a.stage} ${daysSince(a.stageChangedOn, now)} days ago with no update`)
   const tracked = !!mine.status || mine.flagged
   if (!tracked) return out
   if (WAITING.includes(mine.status.toLowerCase()) && mine.statusChangedOn) {
@@ -152,18 +158,18 @@ export function attention(c: Company, mine: Mine, snap: BoardSnapshot | undefine
   return out
 }
 
-export function inView(view: ViewId, c: Company, mine: Mine, snap: BoardSnapshot | undefined, now = today()): boolean {
+export function inView(view: ViewId, c: Company, mine: Mine, snap: BoardSnapshot | undefined, now = today(), apps: Application[] = []): boolean {
   switch (view) {
     case 'nyc':
       return isNyTarget(c)
     case 'us':
       return isUs(c)
     case 'pipeline':
-      return !!mine.status
+      return !!mine.status || apps.length > 0
     case 'flagged':
       return mine.flagged
     case 'attention':
-      return attention(c, mine, snap, now).length > 0
+      return attention(c, mine, snap, now, apps).length > 0
     case 'no-us':
       return c.us?.value === 'none-found'
     case 'pending':
