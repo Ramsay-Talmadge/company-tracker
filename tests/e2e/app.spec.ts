@@ -1,5 +1,5 @@
 import { checkResearch } from '../../scripts/check-research.ts'
-import { expect, openApp, reload, RESEARCH, rows, saved, test, view, writeSaved } from './helpers.ts'
+import { expect, openApp, reload, RESEARCH, rows, saved, test, VC_BOARDS, view, writeSaved } from './helpers.ts'
 
 const ds = RESEARCH.companies.find((c) => c.id === 'distributed-spectrum')!
 
@@ -240,4 +240,43 @@ test('track a role you applied to, move its stage, see stalled ones in needs att
   await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'applications' }).click()
   await page.getByRole('button', { name: 'Remove Chief of Staff' }).click()
   await expect(page.getByRole('region', { name: 'Applications' }).getByText('Chief of Staff')).toHaveCount(0)
+})
+
+test('investor portfolio boards add roles: merged into tracked companies, duplicates dropped, others labeled', async ({ page, jobs, vc }) => {
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  jobs.cache.boards[ds.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [{ id: '1', title: 'Product Operations', location: 'New York City', remote: false, url: 'https://example.com/own', firstSeen: '2026-08-01' }],
+  }
+  const board = VC_BOARDS[0]
+  const domain = new URL(ds.website!).hostname.replace(/^www\./, '')
+  vc.cache.boards[board.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [
+      // Same company (matched by domain), a role its own board doesn't list.
+      { id: 'v1', title: 'Strategy Lead', location: 'New York, NY', remote: false, url: 'https://example.com/v1', firstSeen: '2026-08-01', companyName: 'DS Inc', companyDomain: domain },
+      // Already on the company's own board: dropped.
+      { id: 'v2', title: 'Product Operations', location: 'New York, NY', remote: false, url: 'https://example.com/v2', firstSeen: '2026-08-01', companyName: ds.name },
+      // A portfolio company not in the tracker.
+      { id: 'v3', title: 'Head of Growth', location: 'Remote, US', remote: true, url: 'https://example.com/v3', firstSeen: '2026-08-01', companyName: 'Zzz Untracked Co' },
+    ],
+  }
+  await openApp(page)
+  expect(vc.refreshes).toBe(0)
+  await page.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'roles' }).click()
+  const list = page.getByRole('region', { name: 'Roles for me' })
+  await expect(list.getByRole('link')).toHaveCount(3)
+  const merged = list.getByRole('row').filter({ hasText: 'Strategy Lead' })
+  await expect(merged).toContainText(ds.name)
+  await expect(merged).toContainText(`via ${board.name}`)
+  await expect(list.getByRole('link', { name: 'Product Operations' })).toHaveAttribute('href', 'https://example.com/own')
+  const outside = list.getByRole('row').filter({ hasText: 'Head of Growth' })
+  await expect(outside).toContainText('Zzz Untracked Co')
+  await expect(outside).toContainText('Not in tracker')
+
+  await list.getByRole('button', { name: 'Include companies not in tracker' }).click()
+  await expect(list.getByRole('link', { name: 'Head of Growth' })).toHaveCount(0)
+  await expect(list.getByRole('link')).toHaveCount(2)
 })

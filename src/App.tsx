@@ -8,10 +8,10 @@ import { RolesList } from './components/RolesList.tsx'
 import { SaveBanner } from './components/SaveBanner.tsx'
 import { fundingText, hqText } from './data/labels.ts'
 import { COMPANIES, SECTORS, sectorName } from './data/research.ts'
-import { readableBoards, useJobs } from './lib/jobs.ts'
+import { readableBoards, useJobs, useVcJobs, VC_BOARDS } from './lib/jobs.ts'
 import { storageInfo } from './lib/storage.ts'
 import { cx, formatDate, today } from './lib/util.ts'
-import { BLANK_MINE, inView, roleCounts, VIEWS, type ViewId } from './lib/views.ts'
+import { BLANK_MINE, inView, matchVcRoles, roleCounts, VIEWS, type ViewId } from './lib/views.ts'
 import { useStore } from './store.ts'
 
 const sectorOrder = new Map(SECTORS.map((s, i) => [s.id, i]))
@@ -34,6 +34,7 @@ export default function App() {
   const mineById = useStore((s) => s.mine)
   const applications = useStore((s) => s.applications)
   const jobs = useJobs()
+  const vcJobs = useVcJobs()
   const appsByCompany = useMemo(() => {
     const m: Record<string, typeof applications> = {}
     for (const a of applications) if (a.companyId) (m[a.companyId] ??= []).push(a)
@@ -52,9 +53,13 @@ export default function App() {
     document.documentElement.dataset.theme = theme
   }, [theme])
 
+  const vcMatched = useMemo(
+    () => matchVcRoles(COMPANIES.map((c) => ({ c, snap: jobs.cache.boards[c.id] })), vcJobs.cache, VC_BOARDS),
+    [jobs.cache, vcJobs.cache],
+  )
   const all: Row[] = useMemo(
-    () => COMPANIES.map((c) => ({ c, mine: mineById[c.id] ?? BLANK_MINE, snap: jobs.cache.boards[c.id] })),
-    [mineById, jobs.cache],
+    () => COMPANIES.map((c) => ({ c, mine: mineById[c.id] ?? BLANK_MINE, snap: jobs.cache.boards[c.id], vc: vcMatched.byCompany[c.id] })),
+    [mineById, jobs.cache, vcMatched],
   )
   const now = today()
   const counts = useMemo(
@@ -84,6 +89,7 @@ export default function App() {
       <SaveBanner />
       <NewRolesBanner
         rows={all}
+        untracked={vcMatched.untracked}
         onShow={() => {
           setView('us')
           setSectors([])
@@ -108,7 +114,7 @@ export default function App() {
             onChange={(e) => setSearch(e.target.value)}
           />
           <div className="ml-auto flex flex-wrap items-center gap-2">
-            <RolesStatus jobs={jobs} />
+            <RolesStatus jobs={jobs} vcBusy={vcJobs.busy} onRefreshVc={vcJobs.refresh} />
             <div className="flex rounded-md border border-line" role="group" aria-label="Layout">
               {(['table', 'board', 'roles', 'applications'] as const).map((l) => (
                 <button
@@ -188,7 +194,7 @@ export default function App() {
           ) : layout === 'table' ? (
             <CompanyTable rows={rows} sort={sort} onSort={setSort} selectedId={selectedId} onSelect={setSelectedId} />
           ) : layout === 'roles' ? (
-            <RolesList rows={rows} onSelect={setSelectedId} newOnly={newRolesOnly} onNewOnly={setNewRolesOnly} />
+            <RolesList rows={rows} untracked={vcMatched.untracked} onSelect={setSelectedId} newOnly={newRolesOnly} onNewOnly={setNewRolesOnly} />
           ) : (
             <Board rows={rows} onSelect={setSelectedId} />
           )}
@@ -200,7 +206,7 @@ export default function App() {
 }
 
 /** When the job boards were last read, and a button to read them again. */
-function RolesStatus({ jobs }: { jobs: ReturnType<typeof useJobs> }) {
+function RolesStatus({ jobs, vcBusy, onRefreshVc }: { jobs: ReturnType<typeof useJobs>; vcBusy: boolean; onRefreshVc: () => void }) {
   const boards = readableBoards().length
   if (!boards) return null
   return (
@@ -212,7 +218,15 @@ function RolesStatus({ jobs }: { jobs: ReturnType<typeof useJobs> }) {
       ) : (
         `Roles read ${jobs.cache.lastRun ? formatDate(jobs.cache.lastRun) : 'never'}`
       )}
-      <button className="btn" disabled={jobs.busy} onClick={jobs.refresh}>
+      {vcBusy && <span>· reading investor boards…</span>}
+      <button
+        className="btn"
+        disabled={jobs.busy}
+        onClick={() => {
+          jobs.refresh()
+          if (!vcBusy) onRefreshVc()
+        }}
+      >
         Check roles now
       </button>
     </span>

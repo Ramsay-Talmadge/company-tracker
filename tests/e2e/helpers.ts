@@ -1,6 +1,9 @@
 import { test as base, expect, type Page } from '@playwright/test'
 import { loadResearch } from '../../scripts/check-research.ts'
-import type { Company, JobsCache, Mine } from '../../src/data/types.ts'
+import type { Company, JobsCache, Mine, VcBoard, VcCache } from '../../src/data/types.ts'
+import vcBoards from '../../research/vc-boards.json' with { type: 'json' }
+
+export const VC_BOARDS = vcBoards as VcBoard[]
 
 // Expected values come from the research files, so adding companies doesn't break tests.
 const research = loadResearch()
@@ -22,8 +25,19 @@ type Saved = { version: number; state: { mine: Record<string, Mine>; statuses: s
  * Test fixture: keeps notes in the browser, stands in for the job boards, and fails the
  * test on any console error. `jobs` is what the stand-in serves; tests may replace it.
  */
-export const test = base.extend<{ consoleErrors: string[]; jobs: { cache: JobsCache; refreshes: number } }>({
-  jobs: async ({ page }, provide) => {
+export const test = base.extend<{ consoleErrors: string[]; jobs: { cache: JobsCache; refreshes: number }; vc: { cache: VcCache; refreshes: number } }>({
+  vc: async ({ page }, provide) => {
+    // Every investor board read today, with no roles, unless a test fills one in.
+    const boards = Object.fromEntries(VC_BOARDS.map((b) => [b.id, { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }]))
+    const vc = { cache: { lastRun: NOW, boards } as VcCache, refreshes: 0 }
+    await page.route('**/api/vc', (route) => route.fulfill({ json: vc.cache }))
+    await page.route('**/api/vc/refresh', (route) => {
+      vc.refreshes++
+      return route.fulfill({ json: vc.cache })
+    })
+    await provide(vc)
+  },
+  jobs: async ({ page, vc: _vc }, provide) => {
     const jobs = { cache: { lastRun: NOW, boards: {} } as JobsCache, refreshes: 0 }
     await page.route('**/api/jobs', (route) => route.fulfill({ json: jobs.cache }))
     await page.route('**/api/jobs/refresh', (route) => {

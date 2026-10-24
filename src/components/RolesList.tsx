@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { NY_LABEL } from '../data/labels.ts'
 import { cx, formatDate } from '../lib/util.ts'
-import { keywordPattern, myRoles } from '../lib/views.ts'
+import { keywordPattern, myRoles, type VcRole } from '../lib/views.ts'
 import { useStore } from '../store.ts'
 import { TrackButton } from './Applications.tsx'
 import type { Row } from './CompanyTable.tsx'
@@ -13,14 +13,28 @@ type Where = 'all' | 'nyc' | 'remote'
  * title that matches their keywords. The keywords are theirs to edit and are saved with
  * their other data.
  */
-export function RolesList({ rows, onSelect, newOnly, onNewOnly }: { rows: Row[]; onSelect: (id: string) => void; newOnly: boolean; onNewOnly: (on: boolean) => void }) {
+export function RolesList({
+  rows,
+  untracked,
+  onSelect,
+  newOnly,
+  onNewOnly,
+}: {
+  rows: Row[]
+  /** Portfolio-board roles at companies not in the tracker. */
+  untracked: VcRole[]
+  onSelect: (id: string) => void
+  newOnly: boolean
+  onNewOnly: (on: boolean) => void
+}) {
   const keywords = useStore((s) => s.roleKeywords)
   const setKeywords = useStore((s) => s.setRoleKeywords)
   const [where, setWhere] = useState<Where>('all')
+  const [withUntracked, setWithUntracked] = useState(true)
   const [editing, setEditing] = useState(false)
   const [draft, setDraft] = useState('')
 
-  const all = useMemo(() => myRoles(rows, keywordPattern(keywords)), [rows, keywords])
+  const all = useMemo(() => myRoles(rows, keywordPattern(keywords), undefined, withUntracked ? untracked : []), [rows, keywords, untracked, withUntracked])
   const shown = all.filter((r) => (where === 'all' || (where === 'nyc') === r.nyc) && (!newOnly || r.fresh))
   const boardsRead = rows.filter((r) => r.snap?.ok).length
 
@@ -56,9 +70,19 @@ export function RolesList({ rows, onSelect, newOnly, onNewOnly }: { rows: Row[];
           <button className={cx('chip', newOnly ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')} aria-pressed={newOnly} onClick={() => onNewOnly(!newOnly)}>
             New this week
           </button>
+          {untracked.length > 0 && (
+            <button
+              className={cx('chip', withUntracked ? 'bg-surface-2 text-ink' : 'text-muted hover:text-ink')}
+              aria-pressed={withUntracked}
+              title="Roles from investors' portfolio boards at companies that aren't in the tracker"
+              onClick={() => setWithUntracked(!withUntracked)}
+            >
+              Include companies not in tracker
+            </button>
+          )}
         </div>
         <span className="text-xs text-muted">
-          {shown.length} role{shown.length === 1 ? '' : 's'} from {boardsRead} job board{boardsRead === 1 ? '' : 's'} in this view
+          {shown.length} role{shown.length === 1 ? '' : 's'} from {boardsRead} company job board{boardsRead === 1 ? '' : 's'} in this view, plus investor boards
         </span>
         <button className="btn ml-auto py-1 text-xs" onClick={editing ? save : startEdit}>
           {editing ? 'Save keywords' : 'Edit keywords'}
@@ -103,26 +127,34 @@ export function RolesList({ rows, onSelect, newOnly, onNewOnly }: { rows: Row[];
             </tr>
           </thead>
           <tbody>
-            {shown.map(({ company: c, job, nyc, fresh }) => (
-              <tr key={`${c.id}:${job.id}`} className="border-b border-line align-top">
+            {shown.map(({ company: c, companyName, job, via, nyc, fresh }) => (
+              <tr key={`${c?.id ?? companyName}:${via ?? ''}:${job.id}`} className="border-b border-line align-top">
                 <td className="px-3 py-2">
                   <a className="font-medium text-accent hover:underline" href={job.url} target="_blank" rel="noreferrer">
                     {job.title}
                   </a>
                   {fresh && <span className="chip status-champion ml-1.5">new</span>}
-                  <TrackButton companyId={c.id} companyName={c.name} title={job.title} url={job.url} />
+                  <TrackButton companyId={c?.id} companyName={companyName} title={job.title} url={job.url} />
+                  {via && <span className="mt-0.5 block text-xs text-muted">via {via}’s portfolio board</span>}
                 </td>
                 <td className="px-3 py-2">
-                  <button className="text-left hover:underline" onClick={() => onSelect(c.id)}>
-                    {c.name}
-                  </button>
+                  {c ? (
+                    <button className="text-left hover:underline" onClick={() => onSelect(c.id)}>
+                      {c.name}
+                    </button>
+                  ) : (
+                    <span>
+                      {companyName}
+                      <span className="block text-xs text-muted">Not in tracker</span>
+                    </span>
+                  )}
                 </td>
                 <td className="px-3 py-2 text-xs">
                   <span className={cx('chip mr-1', nyc ? 'status-champion' : 'status-introduced')}>{nyc ? 'NYC' : 'Remote'}</span>
                   <span className="text-muted">{job.location}</span>
                 </td>
                 <td className="px-3 py-2 text-xs whitespace-nowrap text-muted">{formatDate(job.firstSeen)}</td>
-                <td className="px-3 py-2 text-xs whitespace-nowrap">{c.ny?.value ? <span title={NY_LABEL[c.ny.value].long}>{NY_LABEL[c.ny.value].short}</span> : '—'}</td>
+                <td className="px-3 py-2 text-xs whitespace-nowrap">{c?.ny?.value ? <span title={NY_LABEL[c.ny.value].long}>{NY_LABEL[c.ny.value].short}</span> : '—'}</td>
               </tr>
             ))}
           </tbody>

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import type { BoardSnapshot, Company } from '../data/types.ts'
 import { daysSince, today } from '../lib/util.ts'
-import { isUs, keywordPattern, myRoles } from '../lib/views.ts'
+import { isUs, keywordPattern, myRoles, type VcRole } from '../lib/views.ts'
 import { useStore } from '../store.ts'
 
 const KEY = 'company-tracker:new-roles-dismissed'
@@ -26,15 +26,36 @@ function readDismissed(): string | null {
  * were first seen in the last week, after the weekly refresh or any other read. Dismissing
  * hides it until next week; this is remembered per browser only.
  */
-export function NewRolesBanner({ rows, onShow }: { rows: { c: Company; snap: BoardSnapshot | undefined }[]; onShow: () => void }) {
+export function NewRolesBanner({
+  rows,
+  untracked = [],
+  onShow,
+}: {
+  rows: { c: Company; snap: BoardSnapshot | undefined; vc?: VcRole[] }[]
+  /** Portfolio-board roles at companies not in the tracker; counted too. */
+  untracked?: VcRole[]
+  onShow: () => void
+}) {
   const keywords = useStore((s) => s.roleKeywords)
   const now = today()
   const week = weekOf(now)
   const [dismissed, setDismissed] = useState(readDismissed)
-  const fresh = useMemo(() => myRoles(rows.filter((r) => isUs(r.c)), keywordPattern(keywords), now).filter((r) => r.fresh), [rows, keywords, now])
+  const fresh = useMemo(
+    () =>
+      myRoles(
+        rows.filter((r) => isUs(r.c)),
+        keywordPattern(keywords),
+        now,
+        untracked,
+      ).filter((r) => r.fresh),
+    [rows, untracked, keywords, now],
+  )
 
   if (!fresh.length || dismissed === week) return null
-  const companies = new Set(fresh.map((r) => r.company.id)).size
+  // The headline counts companies in the tracker; investor boards add many roles elsewhere.
+  const inside = fresh.filter((r) => r.company)
+  const outside = fresh.length - inside.length
+  const companies = new Set(inside.map((r) => r.companyName)).size
   const latest = fresh.reduce((d, r) => (r.job.firstSeen > d ? r.job.firstSeen : d), '')
   const dismiss = () => {
     try {
@@ -48,12 +69,22 @@ export function NewRolesBanner({ rows, onShow }: { rows: { c: Company; snap: Boa
   return (
     <div role="status" aria-label="New roles for you" className="flex flex-wrap items-center gap-3 border-b border-line bg-surface-2 px-4 py-1.5 text-sm">
       <span>
-        <b>
-          {fresh.length} new role{fresh.length === 1 ? '' : 's'} for you this week
-        </b>{' '}
-        <span className="text-muted">
-          at {companies} compan{companies === 1 ? 'y' : 'ies'}, NYC or remote{latest && daysSince(latest, now) === 0 ? ', some first seen today' : ''}
-        </span>
+        {inside.length > 0 ? (
+          <>
+            <b>
+              {inside.length} new role{inside.length === 1 ? '' : 's'} for you this week
+            </b>{' '}
+            <span className="text-muted">
+              at {companies} compan{companies === 1 ? 'y' : 'ies'} in your tracker, NYC or remote
+              {latest && daysSince(latest, now) === 0 ? ', some first seen today' : ''}
+              {outside > 0 && `. Plus ${outside} at other portfolio companies on investor boards.`}
+            </span>
+          </>
+        ) : (
+          <b>
+            {outside} new role{outside === 1 ? '' : 's'} for you at portfolio companies not in your tracker
+          </b>
+        )}
       </span>
       <button className="btn py-0.5 text-xs" onClick={onShow}>
         Show them

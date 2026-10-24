@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react'
+import vcBoards from '../../research/vc-boards.json'
 import { COMPANIES } from '../data/research.ts'
-import type { JobsCache } from '../data/types.ts'
+import type { JobsCache, VcBoard, VcCache } from '../data/types.ts'
+
+/** Investors' portfolio job boards the app reads (research/vc-boards.json). */
+export const VC_BOARDS = vcBoards as VcBoard[]
 
 // Open roles, read by the local server from each company's public job board.
 
@@ -11,13 +15,50 @@ const REFRESH_AFTER_MS = 24 * 60 * 60 * 1000
 export const readableBoards = () =>
   COMPANIES.flatMap((c) => (c.careers?.kind === 'ats' && c.careers.ats && c.careers.board ? [{ id: c.id, ats: c.careers.ats, board: c.careers.board }] : []))
 
-async function call(path: string, init?: RequestInit): Promise<JobsCache | null> {
+async function call<T = JobsCache>(path: string, init?: RequestInit): Promise<T | null> {
   try {
     const res = await fetch(path, init)
-    return res.ok ? ((await res.json()) as JobsCache) : null
+    return res.ok ? ((await res.json()) as T) : null
   } catch {
     return null
   }
+}
+
+const EMPTY_VC: VcCache = { lastRun: null, boards: {} }
+
+/**
+ * Roles from investors' portfolio boards. Re-read when the last read is over a day old or a
+ * board was added. The read takes a few minutes, so it runs in the background.
+ */
+export function useVcJobs() {
+  const [cache, setCache] = useState<VcCache>(EMPTY_VC)
+  const [busy, setBusy] = useState(false)
+
+  const refresh = async () => {
+    if (!VC_BOARDS.length) return
+    setBusy(true)
+    const next = await call<VcCache>('/api/vc/refresh', { method: 'POST' })
+    if (next) setCache(next)
+    setBusy(false)
+  }
+
+  useEffect(() => {
+    let cancelled = false
+    call<VcCache>('/api/vc').then((saved) => {
+      if (cancelled) return
+      if (saved) setCache(saved)
+      const stale = !saved?.lastRun || Date.now() - Date.parse(saved.lastRun) > REFRESH_AFTER_MS
+      const unread = VC_BOARDS.some((b) => !saved?.boards[b.id])
+      if (VC_BOARDS.length && (stale || unread)) refresh()
+    })
+    return () => {
+      cancelled = true
+    }
+    // Runs once when the app opens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  return { cache, busy, refresh }
 }
 
 /**

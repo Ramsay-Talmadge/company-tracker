@@ -2,13 +2,15 @@ import { hqText, NY_LABEL, US_LABEL } from '../data/labels.ts'
 import { sectorName } from '../data/research.ts'
 import type { BoardSnapshot, Company, Mine } from '../data/types.ts'
 import { cx, today } from '../lib/util.ts'
-import { keywordPattern, roleCounts } from '../lib/views.ts'
+import { keywordPattern, matchesMe, roleCounts, type VcRole } from '../lib/views.ts'
 import { useStore } from '../store.ts'
 
 export interface Row {
   c: Company
   mine: Mine
   snap: BoardSnapshot | undefined
+  /** Roles at this company found on investors' portfolio boards. */
+  vc?: VcRole[]
 }
 
 export type SortKey = 'name' | 'sector' | 'ny' | 'roles'
@@ -58,7 +60,7 @@ export function CompanyTable({
         </tr>
       </thead>
       <tbody>
-        {rows.map(({ c, mine, snap }) => (
+        {rows.map(({ c, mine, snap, vc }) => (
           <tr
             key={c.id}
             className={cx('cursor-pointer border-b border-line align-top hover:bg-surface-2/60', selectedId === c.id && 'bg-surface-2')}
@@ -91,7 +93,7 @@ export function CompanyTable({
               )}
             </td>
             <td className="px-3 py-2 text-xs whitespace-nowrap">
-              <Roles c={c} snap={snap} pattern={pattern} />
+              <Roles c={c} snap={snap} vc={vc} pattern={pattern} />
             </td>
             <td className="px-3 py-2 text-xs whitespace-nowrap">{mine.status ? <span className="chip text-ink">{mine.status}</span> : <Dash />}</td>
             <td className="max-w-56 px-3 py-2 text-xs">{mine.nextStep ? <span className="line-clamp-2">{mine.nextStep}</span> : <Dash />}</td>
@@ -108,11 +110,19 @@ const Dash = () => <span className="text-muted">—</span>
  * Open roles from the job board: total, how many are in New York or remote, how many are
  * new this week, and how many New York or remote roles match the user's keywords.
  */
-function Roles({ c, snap, pattern }: { c: Company; snap: BoardSnapshot | undefined; pattern: RegExp | null }) {
-  if (!c.careers) return <Dash />
-  if (c.careers.kind === 'none') return <span className="text-muted">No careers page</span>
-  if (c.careers.kind === 'page') return <span className="text-muted">Link only</span>
-  const counts = roleCounts(snap, today(), pattern)
+function Roles({ c, snap, vc, pattern }: { c: Company; snap: BoardSnapshot | undefined; vc?: VcRole[]; pattern: RegExp | null }) {
+  const fromVc = vc?.length ? (
+    <span className="text-[var(--introduced)]" title={`New York or remote roles listed on ${[...new Set(vc.map((j) => j.via))].join(' and ')}'s portfolio board`}>
+      {vc.length} via investor board{vc.length === 1 ? '' : 's'}
+      {vc.some((j) => matchesMe(j, pattern)) && <span className="text-[var(--engaged)]"> · {vc.filter((j) => matchesMe(j, pattern)).length} for you</span>}
+    </span>
+  ) : null
+  if (!c.careers || c.careers.kind !== 'ats') {
+    if (fromVc) return fromVc
+    if (!c.careers) return <Dash />
+    return <span className="text-muted">{c.careers.kind === 'none' ? 'No careers page' : 'Link only'}</span>
+  }
+  const counts = roleCounts(snap, today(), pattern, vc)
   if (!counts) return <span className="text-muted">{snap ? 'Board unreadable' : 'Not read yet'}</span>
   return (
     <span>

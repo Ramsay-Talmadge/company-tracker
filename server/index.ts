@@ -8,6 +8,7 @@ import path from 'node:path'
 import type { DataGetResponse, DataPutRequest, DataPutResponse, HealthResponse } from '../shared/storage.ts'
 import { createDataFile } from './dataFile.ts'
 import { createJobs, type BoardRef } from './jobs.ts'
+import { createVcJobs } from './vcBoards.ts'
 
 config({ path: 'server/.env', quiet: true })
 
@@ -80,6 +81,19 @@ app.post('/api/jobs/refresh', async (c) => {
   const result = await jobs.refresh(boards)
   const failed = Object.values(result.boards).filter((b) => !b.ok).length
   console.log(`[jobs] read ${boards.length} board(s), ${failed} failed`)
+  return c.json(result)
+})
+
+// ── Roles from investors' portfolio job boards (research/vc-boards.json) ─────
+
+const vcJobs = createVcJobs(dataFile ? path.join(path.dirname(dataFile.file), 'vc-jobs-cache.json') : null)
+
+app.get('/api/vc', async (c) => c.json(await vcJobs.get()))
+
+app.post('/api/vc/refresh', async (c) => {
+  const result = await vcJobs.refresh()
+  const summary = Object.entries(result.boards).map(([id, b]) => `${id} ${b.ok ? b.jobs.length : 'failed'}`)
+  console.log(`[vc] read ${summary.join(', ')}`)
   return c.json(result)
 })
 

@@ -166,3 +166,34 @@ export interface JobsCache {
   lastRun: string | null
   boards: Record<string, BoardSnapshot>
 }
+
+// ── Roles from investors' portfolio job boards (server/vcBoards.ts) ──
+
+/** An investor's portfolio job board, listed in research/vc-boards.json. */
+export interface VcBoard {
+  id: string
+  /** Shown as "via <name>". */
+  name: string
+  /** getro: jobs.<investor>.com boards. consider: portfoliojobs.<investor>.com boards. */
+  kind: 'getro' | 'consider'
+  url: string
+}
+
+/** A role from a portfolio board. Only New York area or US-remote roles are kept. */
+export interface VcJob extends Job {
+  companyName: string
+  /** The company's web domain, when the board gives it. */
+  companyDomain?: string
+}
+
+export interface VcSnapshot {
+  checkedAt: string
+  ok: boolean
+  error?: string
+  jobs: VcJob[]
+}
+
+export interface VcCache {
+  lastRun: string | null
+  boards: Record<string, VcSnapshot>
+}

@@ -6,7 +6,8 @@
 import { config } from 'dotenv'
 import path from 'node:path'
 import { createJobs, type BoardRef } from '../server/jobs.ts'
-import type { JobsCache } from '../src/data/types.ts'
+import { createVcJobs } from '../server/vcBoards.ts'
+import type { JobsCache, VcCache } from '../src/data/types.ts'
 import { loadResearch } from './check-research.ts'
 
 config({ path: 'server/.env', quiet: true })
@@ -53,6 +54,12 @@ try {
   const today = (cache.lastRun ?? started.toISOString()).slice(0, 10)
   const fresh = snaps.reduce((n, s) => n + s.jobs.filter((j) => j.firstSeen === today).length, 0)
   console.log(`[roles] done: ${snaps.filter((s) => s.ok).length} read, ${snaps.filter((s) => !s.ok).length} failed, ${fresh} role(s) first seen today`)
+
+  // Investors' portfolio boards (research/vc-boards.json): large, so read after the rest.
+  const vc = up
+    ? ((await (await fetch(`${api}/api/vc/refresh`, { method: 'POST', signal: AbortSignal.timeout(30 * 60_000) })).json()) as VcCache)
+    : await createVcJobs(path.join(path.dirname(path.resolve(process.env.DATA_FILE!.trim())), 'vc-jobs-cache.json')).refresh()
+  for (const [id, b] of Object.entries(vc.boards)) console.log(`[roles] investor board ${id}: ${b.ok ? `${b.jobs.length} NYC or remote roles` : `failed (${b.error})`}`)
 } catch (err) {
   console.error(`[roles] failed: ${err instanceof Error ? err.message : String(err)}`)
   process.exit(1)

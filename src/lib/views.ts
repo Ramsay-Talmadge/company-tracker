@@ -1,4 +1,4 @@
-import type { Application, BoardSnapshot, Company, Job, Mine } from '../data/types.ts'
+import type { Application, BoardSnapshot, Company, Job, Mine, VcBoard, VcCache, VcJob } from '../data/types.ts'
 import { daysSince, today } from './util.ts'
 
 // The saved views and the "needs attention" rules. Pure functions, shared with the tests.
@@ -93,39 +93,110 @@ export interface RoleCounts {
   forMe: number
 }
 
-export function roleCounts(snap: BoardSnapshot | undefined, now = today(), pattern: RegExp | null = null): RoleCounts | null {
-  if (!snap?.ok) return null
+/** `vc`: roles for this company found on investors' portfolio boards (already New York or remote). */
+export function roleCounts(snap: BoardSnapshot | undefined, now = today(), pattern: RegExp | null = null, vc: VcRole[] = []): RoleCounts | null {
+  if (!snap?.ok) return vc.length ? { total: 0, nyOrRemote: 0, fresh: 0, freshNyOrRemote: 0, forMe: vc.filter((j) => matchesMe(j, pattern)).length } : null
   const near = snap.jobs.filter(isNyOrRemote)
   return {
     total: snap.jobs.length,
     nyOrRemote: near.length,
     fresh: snap.jobs.filter((j) => isNewRole(j, now)).length,
     freshNyOrRemote: near.filter((j) => isNewRole(j, now)).length,
-    forMe: near.filter((j) => matchesMe(j, pattern)).length,
+    forMe: near.filter((j) => matchesMe(j, pattern)).length + vc.filter((j) => matchesMe(j, pattern)).length,
   }
 }
 
+// ── Roles from investors' portfolio boards ──
+
+/** A portfolio-board role, with the board it came from. */
+export type VcRole = VcJob & { via: string }
+
+const domainOf = (url: string | undefined) => {
+  if (!url) return ''
+  try {
+    return new URL(url.includes('//') ? url : `https://${url}`).hostname.replace(/^www\./, '').toLowerCase()
+  } catch {
+    return ''
+  }
+}
+const nameKey = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[,.]?\s+(inc|llc|corp|corporation|co|ltd|technologies|technology|labs)\.?$/g, '')
+    .replace(/[^a-z0-9]/g, '')
+const titleKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
+
+/**
+ * Splits portfolio-board roles into those at tracked companies (matched by web domain,
+ * then by name) and the rest. A role a tracked company's own job board already lists is
+ * dropped, as is the same role listed by two investors.
+ */
+export function matchVcRoles(rows: { c: Company; snap: BoardSnapshot | undefined }[], cache: VcCache, boards: VcBoard[]) {
+  const byDomain = new Map<string, Company>()
+  const byName = new Map<string, Company>()
+  for (const { c } of rows) {
+    const d = domainOf(c.website)
+    if (d) byDomain.set(d, c)
+    byName.set(nameKey(c.name), c)
+  }
+  const own = new Map(rows.map(({ c, snap }) => [c.id, new Set((snap?.ok ? snap.jobs : []).map((j) => titleKey(j.title)))]))
+  const seen = new Set<string>()
+  const byCompany: Record<string, VcRole[]> = {}
+  const untracked: VcRole[] = []
+  for (const b of boards) {
+    for (const j of cache.boards[b.id]?.jobs ?? []) {
+      const c = byDomain.get(domainOf(j.companyDomain)) ?? byName.get(nameKey(j.companyName))
+      const key = `${c?.id ?? nameKey(j.companyName)}|${titleKey(j.title)}|${j.location}`
+      if (seen.has(key) || (c && own.get(c.id)?.has(titleKey(j.title)))) continue
+      seen.add(key)
+      const role = { ...j, via: b.name }
+      if (c) (byCompany[c.id] ??= []).push(role)
+      else untracked.push(role)
+    }
+  }
+  return { byCompany, untracked }
+}
+
 export interface MyRole {
-  company: Company
+  /** Null for a company not in the tracker (found on a portfolio board). */
+  company: Company | null
+  companyName: string
   job: Job
+  /** The investor board it came from; unset for the company's own job board. */
+  via?: string
   /** In the New York City area (otherwise it is remote). */
   nyc: boolean
   fresh: boolean
 }
 
 /**
- * Roles for the user: New York or remote, title matching their keywords, across the
- * given companies. New roles first, then New York before remote.
+ * Roles for the user: New York or remote, title matching their keywords, across the given
+ * companies (their own boards plus portfolio-board roles matched to them), and optionally
+ * portfolio-board roles at companies not in the tracker. New first, then New York first.
  */
-export function myRoles(rows: { c: Company; snap: BoardSnapshot | undefined }[], pattern: RegExp | null, now = today()): MyRole[] {
+export function myRoles(
+  rows: { c: Company; snap: BoardSnapshot | undefined; vc?: VcRole[] }[],
+  pattern: RegExp | null,
+  now = today(),
+  untracked: VcRole[] = [],
+): MyRole[] {
   if (!pattern) return []
   const out: MyRole[] = []
-  for (const { c, snap } of rows) {
-    if (!snap?.ok) continue
-    for (const job of snap.jobs) if (isNyOrRemote(job) && matchesMe(job, pattern)) out.push({ company: c, job, nyc: isNycArea(job.location), fresh: isNewRole(job, now) })
+  const add = (company: Company | null, companyName: string, job: Job, via?: string) =>
+    out.push({ company, companyName, job, via, nyc: isNycArea(job.location), fresh: isNewRole(job, now) })
+  for (const { c, snap, vc } of rows) {
+    if (snap?.ok) for (const job of snap.jobs) if (isNyOrRemote(job) && matchesMe(job, pattern)) add(c, c.name, job)
+    for (const job of vc ?? []) if (matchesMe(job, pattern)) add(c, c.name, job, job.via)
   }
+  for (const job of untracked) if (matchesMe(job, pattern)) add(null, job.companyName, job, job.via)
+  // Tracked companies first (portfolio boards list thousands of roles elsewhere), then new, then New York.
   return out.sort(
-    (a, b) => Number(b.fresh) - Number(a.fresh) || Number(b.nyc) - Number(a.nyc) || a.company.name.localeCompare(b.company.name) || a.job.title.localeCompare(b.job.title),
+    (a, b) =>
+      Number(!!b.company) - Number(!!a.company) ||
+      Number(b.fresh) - Number(a.fresh) ||
+      Number(b.nyc) - Number(a.nyc) ||
+      a.companyName.localeCompare(b.companyName) ||
+      a.job.title.localeCompare(b.job.title),
   )
 }
 

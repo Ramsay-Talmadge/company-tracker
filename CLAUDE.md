@@ -38,6 +38,7 @@ No code changes are needed.
 
 - A new sector: one entry in `research/sectors.json`.
 - A new source list (e.g. a VC portfolio): one entry in `research/groups.json`, and files under `research/companies/<group-id>/`. Dedupe against existing companies; a company found in a second list gets a second entry in its `groups`, with `relevance` for lists that were filtered.
+- An investor's portfolio job board (role source, not research): one entry in `research/vc-boards.json` with `kind` `getro` (jobs.<investor>.com boards) or `consider` (portfoliojobs.<investor>.com boards; the reader loads the page for its session token, as a browser does). `server/vcBoards.ts` keeps only NYC-area and US-remote roles; the app matches them to tracked companies by domain, then name, and labels the rest "Not in tracker". Index Ventures' board is not read: its search uses a key embedded in the page, which Claude Code's safety check blocks.
 - Research aids: `node scripts/probe-boards.mjs "Name" id1 id2` checks which public job boards answer for candidate ids; `node scripts/merge-research.mjs patch.json` merges researched fields into the files by company id.
 
 ## Privacy
