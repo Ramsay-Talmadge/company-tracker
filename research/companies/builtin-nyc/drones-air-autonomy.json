@@ -1,0 +1,128 @@
+[
+  {
+    "id": "easy-aerial",
+    "name": "Easy Aerial",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://ezaerial.com/",
+    "nameNote": "Also styled EZ Aerial (Easy Aerial Inc.).",
+    "summary": {
+      "value": "Military-grade autonomous drone-in-a-box systems for security on the move and on the ground.",
+      "source": "https://ezaerial.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Brooklyn",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/easy-aerial-inc/offices",
+      "asOf": "2026-10-24",
+      "note": "141 Flushing Ave, Building 77, Suite 610 (Brooklyn Navy Yard), 11205."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/easy-aerial-inc/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://ezaerial.com/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://ezaerial.com/careers",
+      "asOf": "2026-10-24",
+      "note": "Brooklyn Navy Yard headquarters; careers page lists engineering and operations roles in New York City."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$20M",
+        "date": "2026-08"
+      },
+      "source": "https://pulse2.com/easy-aerial-raises-20-million-series-b-to-expand-autonomous-drone-production-and-global-defense-programs/",
+      "asOf": "2026-10-24",
+      "note": "With Insight Partners and Entrée Capital; earlier $6.15M Series A (2020)."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/easy-aerial-inc",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 103 employees."
+    }
+  },
+  {
+    "id": "rain-aero",
+    "name": "Rain",
+    "nameCheck": "confirmed",
+    "sector": "drones-air-autonomy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.rain.aero/",
+    "nameNote": "Rain (rain.aero), the wildfire company; not Rain, the New York stablecoin firm.",
+    "summary": {
+      "value": "Autonomous aircraft that perceive, understand and suppress wildfires early, giving fire agencies a new layer of safety.",
+      "source": "https://www.rain.aero/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/rain-rain-aero/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists HQ New York (no street address) plus Lehi, UT and Seattle; 2023 coverage called it an Alameda, CA startup."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/rain-rain-aero/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.rain.aero/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/rain-rain-aero/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists a New York HQ but no address; confirm before relying on it."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$9.7M",
+        "date": "2023-09"
+      },
+      "source": "https://www.dbl.vc/exclusive-wildfire-startup-rain-raises-9-7m-led-by-dbl/",
+      "asOf": "2026-10-24",
+      "note": "Led by DBL Partners. No later round found."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/rain-rain-aero",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 50 employees."
+    }
+  }
+]

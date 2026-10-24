@@ -1,0 +1,66 @@
+[
+  {
+    "id": "near-space-labs",
+    "name": "Near Space Labs",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.nearspacelabs.com/",
+    "summary": {
+      "value": "Aerial imagery and earth observation from the stratosphere, for insurers, government, utilities and mapping.",
+      "source": "https://www.builtinnyc.com/company/near-space-labs",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Brooklyn",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/near-space-labs/offices",
+      "asOf": "2026-10-24",
+      "note": "141 Flushing Ave, Suite 1008 (Brooklyn Navy Yard), 11251."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/near-space-labs/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "nearspacelabs",
+      "url": "https://job-boards.greenhouse.io/nearspacelabs",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/near-space-labs/offices",
+      "asOf": "2026-10-24",
+      "note": "Brooklyn Navy Yard headquarters."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$20M",
+        "date": "2025-04"
+      },
+      "source": "https://www.satnow.com/news/details/3239-near-space-raises-20m-series-b-round-to-scale-stratospheric-imaging-for-the-ai-age",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Led by Bold Capital Partners (search summary; the page refused to load). Over $40M raised in total."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/near-space-labs",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 65 employees."
+    }
+  }
+]

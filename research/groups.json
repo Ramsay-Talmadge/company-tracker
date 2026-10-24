@@ -46,5 +46,11 @@
     "name": "Shield Capital portfolio",
     "addedOn": "2026-10-22",
     "note": "Read from the Shield Capital portfolio job board. Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company."
+  },
+  {
+    "id": "builtin-nyc",
+    "name": "Built In NYC sweep",
+    "addedOn": "2026-10-24",
+    "note": "Companies Built In NYC lists under defense, aerospace, robotics, quantum and defense-tagged cybersecurity, filtered to defense, national security, space and named deep tech, plus large primes and defense-services firms with NYC-area sites (the user chose all three tiers)."
   }
 ]

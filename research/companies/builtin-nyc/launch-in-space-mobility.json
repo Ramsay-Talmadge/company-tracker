@@ -1,0 +1,60 @@
+[
+  {
+    "id": "bradford-space",
+    "name": "Bradford Space",
+    "nameCheck": "confirmed",
+    "sector": "launch-in-space-mobility",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.bradford-space.com/",
+    "summary": {
+      "value": "Space propulsion and mobility for spacecraft: \"The Future of Deep Space.\"",
+      "source": "https://www.builtinnyc.com/company/bradford-space",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/bradford-space/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ 250 Park Ave, New York, NY 10017. The company site lists only offices in Heerle (Netherlands) and Belvaux (Luxembourg)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/bradford-space/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.bradford-space.com/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/bradford-space/offices",
+      "asOf": "2026-10-24",
+      "note": "Office at 250 Park Ave (Built In); engineering appears to be in Europe."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.cbinsights.com/investor/bradford-space",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No round confirmed; CB Insights shows a 2019 Series A, about $4.5M in total (search summary)."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/bradford-space",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 42 employees."
+    }
+  }
+]

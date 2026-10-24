@@ -1,0 +1,491 @@
+[
+  {
+    "id": "align-precision",
+    "name": "Align Precision",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://alignprecision.com/",
+    "nameNote": "Styled ALIGN PRECISION.",
+    "summary": {
+      "value": "Tight-tolerance manufacturing of complex components and assemblies for aerospace, defense and semiconductor OEMs.",
+      "source": "https://alignprecision.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Tempe",
+        "region": "AZ",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/align-precision/offices",
+      "asOf": "2026-10-24",
+      "note": "730 W 22nd St, Tempe, AZ 85282."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/align-precision/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://alignprecision.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/align-precision/offices",
+      "asOf": "2026-10-24",
+      "note": "No NYC-area site among its plants."
+    }
+  },
+  {
+    "id": "ati",
+    "name": "ATI",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.atimaterials.com/",
+    "summary": {
+      "value": "High-performance materials and components (specialty alloys, forgings, additive manufacturing) for aerospace and defense.",
+      "source": "https://www.atimaterials.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Dallas",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.atimaterials.com/",
+      "asOf": "2026-10-24",
+      "note": "Address in Dallas, TX 75201 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.atimaterials.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://careers.atimaterials.com/us/en",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/ati-inc/offices",
+      "asOf": "2026-10-24",
+      "note": "Its New York sites (Lockport, Rochester) are upstate."
+    }
+  },
+  {
+    "id": "breeze-eastern",
+    "name": "Breeze-Eastern",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.breeze-eastern.com/",
+    "summary": {
+      "value": "Designs and makes helicopter rescue hoists, winches, cargo hooks and weapons-handling systems for military and civilian operators.",
+      "source": "https://www.breeze-eastern.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Whippany",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/breeze-eastern-llc/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ Whippany, NJ."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/breeze-eastern-llc/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.breeze-eastern.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/breeze-eastern-llc/offices",
+      "asOf": "2026-10-24",
+      "note": "Headquarters in Whippany (Morris County, NJ)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.breeze-eastern.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Established manufacturer; not venture-funded."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/breeze-eastern-llc",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 132 employees."
+    }
+  },
+  {
+    "id": "crane-aerospace-electronics",
+    "name": "Crane Aerospace & Electronics",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.craneae.com/",
+    "summary": {
+      "value": "Mission-critical systems and components for aerospace, defense and space.",
+      "source": "https://www.craneae.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Lynnwood",
+        "region": "WA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/crane-aerospace-electronics/offices",
+      "asOf": "2026-10-24",
+      "note": "16700 13th Ave W, Lynnwood, WA 98037."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/crane-aerospace-electronics/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.craneae.com/company/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/crane-aerospace-electronics/offices",
+      "asOf": "2026-10-24",
+      "note": "Site in West Caldwell, NJ (Built In)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.craneae.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Part of a public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/crane-aerospace-electronics",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 2,098 employees."
+    }
+  },
+  {
+    "id": "drawbridge",
+    "name": "Drawbridge",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.drawbridgeusa.com/",
+    "summary": {
+      "value": "Aerospace and defense manufacturer; its Chaska operation makes brushless DC electric motors and actuation.",
+      "source": "https://www.builtinnyc.com/company/drawbridge",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "San Mateo",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/drawbridge/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ San Mateo, offices in New York and San Francisco; the company site did not load."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/drawbridge/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "Company site did not load and no job board found; see https://www.builtinnyc.com/company/drawbridge",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/drawbridge/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists a New York office without an address."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.builtinnyc.com/company/drawbridge",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No funding information found."
+    },
+    "headcount": {
+      "value": "501-1000",
+      "source": "https://www.builtinnyc.com/company/drawbridge",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 821 employees."
+    }
+  },
+  {
+    "id": "enersys",
+    "name": "EnerSys",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.enersys.com/",
+    "summary": {
+      "value": "Stored energy: batteries, chargers and power systems for industrial and mission-critical uses, including aerospace and defense.",
+      "source": "https://www.enersys.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Reading",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/enersys/offices",
+      "asOf": "2026-10-24",
+      "note": "2366 Bernville Rd, Reading, PA 19605."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/enersys/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.enersys.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/enersys/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists New York (no address) and Somerset among its offices."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.enersys.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/enersys",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 5,548 employees."
+    }
+  },
+  {
+    "id": "honeywell",
+    "name": "Honeywell",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.honeywell.com/us/en",
+    "summary": {
+      "value": "Industrial technology company (\"leads the shift from automation to autonomy\"); Built In tags it aerospace, security, energy and industrial.",
+      "source": "https://www.honeywell.com/us/en",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Charlotte",
+        "region": "NC",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/honeywell/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ Charlotte, NC."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/honeywell/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.honeywell.com/us/en/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/honeywell/offices",
+      "asOf": "2026-10-24",
+      "note": "Sites in Morris Plains and Morristown, NJ, and New York (Built In)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.honeywell.com/us/en",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/honeywell",
+      "asOf": "2026-10-24",
+      "note": "Built In lists about 110,000 employees."
+    }
+  },
+  {
+    "id": "inrcore",
+    "name": "iNRCORE",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://inrcore.com/",
+    "summary": {
+      "value": "Magnetic components that carry high-speed, mission-critical data and power in harsh conditions.",
+      "source": "https://www.builtinnyc.com/company/inrcore",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Bristol",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://inrcore.com/",
+      "asOf": "2026-10-24",
+      "note": "311 Sinclair Rd, Bristol, PA 19007."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://inrcore.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://inrcore.com/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://inrcore.com/",
+      "asOf": "2026-10-24",
+      "note": "Only site is Bristol, PA (Philadelphia area)."
+    }
+  },
+  {
+    "id": "whippany-actuation-systems",
+    "name": "Whippany Actuation Systems",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.whipactsys.com/",
+    "summary": {
+      "value": "Flight-control, missile, landing-gear and land-system actuation for military and commercial aircraft; founded 1947.",
+      "source": "https://www.whipactsys.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Whippany",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://www.whipactsys.com/",
+      "asOf": "2026-10-24",
+      "note": "Address in Whippany, NJ 07981; also sites in Newark, Morristown and East Hanover, NJ."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.whipactsys.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.whipactsys.com/careers/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.whipactsys.com/",
+      "asOf": "2026-10-24",
+      "note": "Headquarters in Whippany (Morris County, NJ)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.whipactsys.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Established manufacturer; not venture-funded."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/whippany-actuation-systems",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 88 employees."
+    }
+  }
+]

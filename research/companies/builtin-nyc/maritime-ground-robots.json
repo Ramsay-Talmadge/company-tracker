@@ -1,0 +1,65 @@
+[
+  {
+    "id": "gecko-robotics",
+    "name": "Gecko Robotics",
+    "nameCheck": "confirmed",
+    "sector": "maritime-ground-robots",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.geckorobotics.com/",
+    "summary": {
+      "value": "Robots and AI that inspect and measure critical infrastructure (wall-climbing robots and sensors), including for the US military.",
+      "source": "https://www.geckorobotics.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Pittsburgh",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://www.geckorobotics.com/",
+      "asOf": "2026-10-24",
+      "note": "Address in Pittsburgh, PA 15212 on the site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.geckorobotics.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "gecko-robotics",
+      "url": "https://jobs.ashbyhq.com/gecko-robotics",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/gecko-robotics/offices",
+      "asOf": "2026-10-24",
+      "note": "Office at 470 Park Avenue South, floors 11-12 (Built In); 6 of 21 open roles are in New York City."
+    },
+    "funding": {
+      "value": {
+        "round": "Series D",
+        "amount": "$125M at $1.25B",
+        "date": "2025-06"
+      },
+      "source": "https://www.nbcconnecticut.com/news/business/money-report/gecko-robotics-raises-125-million-in-deal-valuing-critical-infrastructure-startup-over-1-billion/3585242/",
+      "asOf": "2026-10-24",
+      "note": "Led by Cox Enterprises."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/gecko-robotics",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 177 employees."
+    }
+  }
+]

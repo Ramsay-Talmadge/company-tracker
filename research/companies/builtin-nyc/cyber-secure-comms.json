@@ -1,0 +1,130 @@
+[
+  {
+    "id": "dispel",
+    "name": "Dispel",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://dispel.com/",
+    "summary": {
+      "value": "Secure remote access, data streaming, segmentation and threat detection for industrial control (OT) systems.",
+      "source": "https://dispel.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Brooklyn",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/dispel/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ New York, zip 11222 (Greenpoint, Brooklyn)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/dispel/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "dispel",
+      "url": "https://apply.workable.com/dispel/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/dispel/offices",
+      "asOf": "2026-10-24",
+      "note": "Headquarters in Greenpoint, Brooklyn."
+    },
+    "funding": {
+      "value": {
+        "round": "Series A",
+        "amount": "$1.5M",
+        "date": "2015-08"
+      },
+      "source": "https://app.dealroom.co/companies/dispel",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Old aggregator data (search summary); about $3M raised in total."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/dispel",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 61 employees."
+    }
+  },
+  {
+    "id": "trail-of-bits",
+    "name": "Trail of Bits",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://trailofbits.com/",
+    "summary": {
+      "value": "Secures the software, blockchains and AI systems the world relies on: security reviews, research and open-source tools, including defense work.",
+      "source": "https://trailofbits.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://trailofbits.com/",
+      "asOf": "2026-10-24",
+      "note": "Address in New York, NY 10003 on the site; Built In describes its office as in Brooklyn."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://trailofbits.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "trailofbits",
+      "url": "https://apply.workable.com/trailofbits/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://apply.workable.com/trailofbits/",
+      "asOf": "2026-10-24",
+      "note": "New York headquarters; repeated Built In NYC best-places-to-work awards. Much of the team is remote."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$4M",
+        "date": "2023-08"
+      },
+      "source": "https://app.welcometothejungle.com/companies/Trail-of-Bits",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From a search summary; other profiles call it bootstrapped."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/trail-of-bits",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 125 employees."
+    }
+  }
+]

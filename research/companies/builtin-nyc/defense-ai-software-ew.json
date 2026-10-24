@@ -1,0 +1,888 @@
+[
+  {
+    "id": "augustine-consulting",
+    "name": "Augustine Consulting",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.augustineconsulting.com/",
+    "summary": {
+      "value": "Defense and space contractor and NSA-certified Commercial Solutions for Classified integrator, building situational-awareness systems for the DoD (Army, Navy, Missile Defense Agency).",
+      "source": "https://linkedin.com/company/augustine-consulting-inc.",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From search-result summaries; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Hamilton",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "1800 E State St, Hamilton, NJ 08609 per search summaries; the site refused to load."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
+      "asOf": "2026-10-24",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.augustineconsulting.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Hamilton (next to Trenton) is at the outer edge of the NYC commute (about 1h20 by NJ Transit). Counted as level 1; adjust if that's too far."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Private contractor; not venture-funded."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No headcount found."
+    }
+  },
+  {
+    "id": "bae-systems-inc",
+    "name": "BAE Systems, Inc.",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.baesystems.com/en-us/home",
+    "summary": {
+      "value": "Aerospace, defense and security company: products and services for air, land, space and naval forces, electronics and IT. US arm of BAE Systems plc.",
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Falls Church",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc/offices",
+      "asOf": "2026-10-24",
+      "note": "2941 Fairview Park Drive, Falls Church, VA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://jobs.baesystems.com/global/en",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc/offices",
+      "asOf": "2026-10-24",
+      "note": "Sites in Greenlawn (Long Island) and Wayne, NJ among 23 US offices."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Subsidiary of a public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/bae-systems-inc",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 40,000 employees."
+    }
+  },
+  {
+    "id": "cubic",
+    "name": "Cubic",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.cubic.com/",
+    "nameNote": "Cubic Corporation.",
+    "summary": {
+      "value": "Systems for the mass-transit and global defense markets.",
+      "source": "https://www.builtinnyc.com/company/cubic-corporation",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/cubic-corporation/offices",
+      "asOf": "2026-10-24",
+      "note": "9333 Balboa Avenue, San Diego, CA 92123."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/cubic-corporation/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.cubic.com/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/cubic-corporation/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists a New York office (no address); likely its transit business."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.builtinnyc.com/company/cubic-corporation",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Established company; not venture-funded."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/cubic-corporation",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 6,000 employees."
+    }
+  },
+  {
+    "id": "data-systems-analysts",
+    "name": "Data Systems Analysts",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.dsainc.com/",
+    "summary": {
+      "value": "Employee-owned IT and consulting firm for defense and federal government customers for over 50 years: mission support, enterprise IT, data science and critical infrastructure protection.",
+      "source": "https://www.dsainc.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Feasterville-Trevose",
+        "region": "PA",
+        "country": "United States"
+      },
+      "source": "https://www.dsainc.com/",
+      "asOf": "2026-10-24",
+      "note": "Corporate HQ: 8 Neshaminy Interplex, Suite 209, Feasterville-Trevose, PA 19053; offices in Aberdeen MD, Charlottesville and Fairfax VA, and others."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.dsainc.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.dsainc.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.dsainc.com/",
+      "asOf": "2026-10-24",
+      "note": "No NYC-area office among its locations."
+    }
+  },
+  {
+    "id": "eps-corporation",
+    "name": "EPS Corporation",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.epscorp.com/",
+    "summary": {
+      "value": "Woman-owned small business serving the federal government, DoD, civilian agencies and commercial markets: engineering, analysis, fabrication and cybersecurity.",
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Tinton Falls",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24",
+      "note": "78 Apple Street, Tinton Falls, NJ 07724."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.epscorp.com/",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Tinton Falls (Monmouth County) is at the edge of the NYC commute (about 1h20 by NJ Transit). Counted as level 1; adjust if that's too far."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Private contractor; not venture-funded."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://www.epscorp.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No headcount found."
+    }
+  },
+  {
+    "id": "general-dynamics-mission-systems",
+    "name": "General Dynamics Mission Systems",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://gdmissionsystems.com/",
+    "summary": {
+      "value": "Mission-critical C4ISR systems across land, sea, air, space and cyber; a business unit of General Dynamics.",
+      "source": "https://gdmissionsystems.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Chantilly",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://gdmissionsystems.com/",
+      "asOf": "2026-10-24",
+      "note": "Address on Center Drive, Chantilly, VA 20151."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://gdmissionsystems.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://gdmissionsystems.com/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/general-dynamics-mission-systems/offices",
+      "asOf": "2026-10-24",
+      "note": "Office in Florham Park, NJ (Built In)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://gdmissionsystems.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Business unit of a public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/general-dynamics-mission-systems",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 8,438 employees."
+    }
+  },
+  {
+    "id": "govdash",
+    "name": "GovDash",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.govdash.com/",
+    "summary": {
+      "value": "AI platform to win and deliver government contracts: discovery, capture, CRM, pricing, proposals and contracts.",
+      "source": "https://www.govdash.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.govdash.com/blog/press-govdash-raises-30m-series-b-to-help-companies-win-and-manage-government-contracts-with-ai",
+      "asOf": "2026-10-24",
+      "note": "Series B release is datelined New York; Built In lists HQ New York. Expanding in New York and Virginia."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.govdash.com/blog/press-govdash-raises-30m-series-b-to-help-companies-win-and-manage-government-contracts-with-ai",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "govdash",
+      "url": "https://jobs.ashbyhq.com/govdash",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/govdash/offices",
+      "asOf": "2026-10-24",
+      "note": "New York HQ (Built In). Its 3 open roles are in Arlington, VA or remote."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$30M",
+        "date": "2026-01"
+      },
+      "source": "https://www.govdash.com/blog/press-govdash-raises-30m-series-b-to-help-companies-win-and-manage-government-contracts-with-ai",
+      "asOf": "2026-10-24",
+      "note": "Led by Mucker Capital and BCI, with Northzone and Y Combinator."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.govdash.com/blog/press-govdash-raises-30m-series-b-to-help-companies-win-and-manage-government-contracts-with-ai",
+      "asOf": "2026-10-24",
+      "note": "Release says the team grew from three to more than 45."
+    }
+  },
+  {
+    "id": "lis-solutions",
+    "name": "LIS Solutions",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "summary": {
+      "value": "Language, intelligence and cybersecurity services provider (legal name Legal Interpreting Services, Inc.); on GSA OASIS+ for C3ISR intelligence services.",
+      "source": "https://militaryembedded.com/cyber/cybersecurity/intelligence-spot-on-large-gsa-contract-awarded-to-lis-solutions",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From search-result summaries; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Chantilly",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://militaryembedded.com/cyber/cybersecurity/intelligence-spot-on-large-gsa-contract-awarded-to-lis-solutions",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Moved from Herndon to Chantilly, VA in 2023 (search summary)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://builtin.com/company/lis-solutions",
+      "asOf": "2026-10-24",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No website found; see https://builtin.com/company/lis-solutions/jobs",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://builtin.com/company/lis-solutions",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No NYC office found, though Built In NYC lists it."
+    }
+  },
+  {
+    "id": "purvis-systems",
+    "name": "PURVIS Systems",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.purvis.com/",
+    "summary": {
+      "value": "Station alerting systems and technology solutions for federal and local government, including 911 first responders and the DoD; long-running Navy undersea warfare support.",
+      "source": "https://www.purvis.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Middletown",
+        "region": "RI",
+        "country": "United States"
+      },
+      "source": "https://craft.co/purvis-systems",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Middletown, RI per search summaries; open roles are in Middletown and Newport, RI."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.purvis.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "purvis",
+      "url": "https://jobs.lever.co/purvis",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 2,
+      "source": "https://jobs.lever.co/purvis",
+      "asOf": "2026-10-24",
+      "note": "2 of 12 open roles are in New York City (Field Service Technician, Queens Village; Oracle Cloud Architect, Brooklyn), likely for its FDNY work. No NYC office found."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.purvis.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Private defense contractor founded 1973; not venture-funded."
+    },
+    "headcount": {
+      "value": null,
+      "source": "https://www.purvis.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No headcount found."
+    }
+  },
+  {
+    "id": "qbe-llc",
+    "name": "QBE LLC",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "nameNote": "Quality Business Engineering.",
+    "summary": {
+      "value": "Enterprise IT, architecture and cloud consulting for the Army.",
+      "source": "https://www.washingtontechnology.com/2012/03/qbe-wins-50m-bpa-for-army-enterprise-it-engineering-services/337704/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From search-result summaries; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Haymarket",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://fed360.agency/contractors/qbe-llc-FSCVYRKLD455",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Haymarket, VA per federal contractor records (search summary); most coverage is from 2012."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://fed360.agency/contractors/qbe-llc-FSCVYRKLD455",
+      "asOf": "2026-10-24",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No website found; see https://fed360.agency/contractors/qbe-llc-FSCVYRKLD455",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://fed360.agency/contractors/qbe-llc-FSCVYRKLD455",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "No NYC presence found."
+    }
+  },
+  {
+    "id": "rtx",
+    "name": "RTX",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.rtx.com/",
+    "summary": {
+      "value": "Aerospace and defense company (Collins Aerospace, Pratt & Whitney, Raytheon).",
+      "source": "https://www.rtx.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Arlington",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.rtx.com/",
+      "asOf": "2026-10-24",
+      "note": "Address on Wilson Blvd, Arlington, VA 22209."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.rtx.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://careers.rtx.com/global/en",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/rtx/offices",
+      "asOf": "2026-10-24",
+      "note": "None of the offices Built In lists is in the NYC area."
+    }
+  },
+  {
+    "id": "saic",
+    "name": "SAIC",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.saic.com/",
+    "summary": {
+      "value": "Fortune 500 technology integrator for government: mission IT, CJADC2, data and AI, quantum technologies and enterprise IT.",
+      "source": "https://www.saic.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Reston",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/saic/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ Reston, VA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/saic/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.saic.com/careers",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/saic/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In's office list was cut off before the end; no NYC-area site seen."
+    }
+  },
+  {
+    "id": "scitec",
+    "name": "SciTec",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://scitec.com/",
+    "summary": {
+      "value": "Defense company (\"SciTec builds solutions\"); Built In tags it hardware, database and defense.",
+      "source": "https://www.builtinnyc.com/company/scitec",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Princeton",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://scitec.com/",
+      "asOf": "2026-10-24",
+      "note": "100 Wall Street, Princeton, NJ 08540; offices in Boulder, Dayton, El Segundo, Fairborn and Huntsville."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://scitec.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "scitec",
+      "url": "https://apply.workable.com/scitec/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://apply.workable.com/scitec/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Princeton headquarters is at the edge of the NYC commute (about 1h15 by NJ Transit to Penn Station). Counted as level 1; adjust if that's too far."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://scitec.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Private defense contractor; no venture funding found."
+    },
+    "headcount": {
+      "value": "51-200",
+      "source": "https://www.builtinnyc.com/company/scitec",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 194 employees."
+    }
+  },
+  {
+    "id": "solvarus",
+    "name": "SOLVARUS",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "summary": {
+      "value": "Federal consulting firm: systems engineering and program management for Intelligence Community and DoD clients (SIGINT, GEOINT, space indications and warning).",
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From search-result summaries; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "city": "Clifton",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists Clifton, NJ (search summary); other listings say the Washington, DC area."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No website found; see https://builtinnyc.com/company/solvarus",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Clifton, NJ (Passaic County) per Built In; not confirmed."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Private consultancy; not venture-funded."
+    },
+    "headcount": {
+      "value": "1-10",
+      "source": "https://builtinnyc.com/company/solvarus",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists about 10 employees (search summary)."
+    }
+  },
+  {
+    "id": "the-bridge-co",
+    "name": "The Bridge Co.",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "stub",
+    "summary": {
+      "value": "Life-support and logistics contractor (manpower, housing, transport, dining, construction) for the US DoD, contractors and NATO.",
+      "source": "https://stability-operations.org/member/the-bridge-co",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "From search-result summaries; the page was not opened."
+    },
+    "hq": {
+      "value": {
+        "country": "Kuwait"
+      },
+      "source": "https://stability-operations.org/member/the-bridge-co",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Offices in Kuwait and across the Gulf, Germany and Poland (search summary)."
+    },
+    "us": {
+      "value": "none-found",
+      "source": "https://stability-operations.org/member/the-bridge-co",
+      "asOf": "2026-10-24",
+      "note": "No US office or entity found."
+    }
+  },
+  {
+    "id": "valthos",
+    "name": "Valthos",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://valthos.com/",
+    "summary": {
+      "value": "Applied biological intelligence: AI systems that identify biological threats and design medical countermeasures in real time (\"next-generation biodefense\").",
+      "source": "https://jobs.ashbyhq.com/valthos",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/valthos/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ New York; all 8 open roles are in New York."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/valthos/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "ashby",
+      "board": "valthos",
+      "url": "https://jobs.ashbyhq.com/valthos",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://jobs.ashbyhq.com/valthos",
+      "asOf": "2026-10-24",
+      "note": "New York HQ; all 8 open roles are in New York."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$30M",
+        "date": "2025-10"
+      },
+      "source": "https://builtin.com/articles/valthos-secures-30m-seed-funding-ai-biodefense-20251103",
+      "asOf": "2026-10-24",
+      "note": "Led by OpenAI Startup Fund, Lux Capital and Founders Fund."
+    },
+    "headcount": {
+      "value": "1-10",
+      "source": "https://www.builtinnyc.com/company/valthos",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 10 employees; likely growing."
+    }
+  }
+]

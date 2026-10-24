@@ -1,0 +1,286 @@
+[
+  {
+    "id": "applied-physics",
+    "name": "Applied Physics",
+    "nameCheck": "confirmed",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://appliedphysics.org/",
+    "nameNote": "Applied Physics, PBC.",
+    "summary": {
+      "value": "Independent group of scientists and engineers that advises companies and governments on science and technology; runs an Advanced Propulsion Laboratory.",
+      "source": "https://appliedphysics.org/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://appliedphysics.org/",
+      "asOf": "2026-10-24",
+      "note": "Applied Physics, PBC, 477 Madison Avenue, New York, NY 10022 (site footer)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://appliedphysics.org/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://appliedphysics.org/careers-at-applied-physics-2/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://appliedphysics.org/",
+      "asOf": "2026-10-24",
+      "note": "Office at 477 Madison Avenue."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$2.8M",
+        "date": "2026-06"
+      },
+      "source": "https://fundup.ai/recently-funded-startups/company/d36b8a3c2a4e8931dd8d9ebda5f3bd1a422a50dcee020b33d4478d4d9e8fd4e1/applied-physics",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Only an aggregator listing (search summary)."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://www.builtinnyc.com/company/applied-physics",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 37 employees."
+    }
+  },
+  {
+    "id": "emcore",
+    "name": "Emcore",
+    "nameCheck": "confirmed",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.emcore.com/",
+    "summary": {
+      "value": "Inertial navigation: fiber-optic gyroscopes, ring laser gyros and quartz MEMS navigation products for defense and aerospace.",
+      "source": "https://www.emcore.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Alhambra",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/emcore/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ 2015 Chestnut Street, Alhambra, CA; site lists Tinley Park, IL and Concord, CA."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/emcore/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.emcore.com/company/careers/",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.builtinnyc.com/company/emcore/offices",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Built In lists a \"Newark\" office without a state; probably Newark, CA. No confirmed NYC-area site."
+    }
+  },
+  {
+    "id": "ibm",
+    "name": "IBM",
+    "nameCheck": "confirmed",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.ibm.com/",
+    "summary": {
+      "value": "Technology company; Built In tags it information technology, quantum computing, cloud infrastructure and big data analytics.",
+      "source": "https://www.builtinnyc.com/company/ibm",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Armonk",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.ibm.com/careers",
+      "asOf": "2026-10-24",
+      "note": "Corporate address: 1 New Orchard Road, Armonk, NY 10504 (Westchester)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.ibm.com/careers",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.ibm.com/careers",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.ibm.com/careers",
+      "asOf": "2026-10-24",
+      "note": "Headquarters in Armonk, Westchester; Built In also lists a New York City office."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.ibm.com/careers",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Public company (not venture-funded)."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/ibm",
+      "asOf": "2026-10-24",
+      "note": "Built In lists about 534,000 employees."
+    }
+  },
+  {
+    "id": "kearfott",
+    "name": "Kearfott",
+    "nameCheck": "confirmed",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.kearfott.com/",
+    "summary": {
+      "value": "Assured PNT, guidance, navigation and motion-control products for demanding defense and aerospace uses.",
+      "source": "https://www.kearfott.com/",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Pine Brook",
+        "region": "NJ",
+        "country": "United States"
+      },
+      "source": "https://www.kearfott.com/",
+      "asOf": "2026-10-24",
+      "note": "Address in Pine Brook, NJ 07058; also Little Falls, NJ and Black Mountain, NC."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.kearfott.com/",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://myjobs.adp.com/kearfott",
+      "checkedOn": "2026-10-24"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.kearfott.com/",
+      "asOf": "2026-10-24",
+      "note": "Headquarters in Pine Brook (Morris County), within commuting range of NYC."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.kearfott.com/",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Established private manufacturer; not venture-funded."
+    },
+    "headcount": {
+      "value": "501-1000",
+      "source": "https://www.builtinnyc.com/company/kearfott-corporation",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 597 employees."
+    }
+  },
+  {
+    "id": "mirion-technologies",
+    "name": "Mirion Technologies",
+    "nameCheck": "confirmed",
+    "sector": "quantum-photonics-sensing",
+    "groups": [
+      {
+        "id": "builtin-nyc",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.mirion.com/",
+    "summary": {
+      "value": "Radiation safety and science technologies for science, industry, medicine and defense.",
+      "source": "https://www.builtinnyc.com/company/mirion-technologies",
+      "asOf": "2026-10-24"
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://www.builtinnyc.com/company/mirion-technologies/offices",
+      "asOf": "2026-10-24",
+      "note": "Built In: HQ Atlanta."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.builtinnyc.com/company/mirion-technologies/offices",
+      "asOf": "2026-10-24"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.mirion.com/careers",
+      "checkedOn": "2026-10-24",
+      "unverified": true
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.builtinnyc.com/company/mirion-technologies/offices",
+      "asOf": "2026-10-24",
+      "note": "Office in Florham Park, NJ (Built In)."
+    },
+    "funding": {
+      "value": null,
+      "source": "https://www.builtinnyc.com/company/mirion-technologies",
+      "asOf": "2026-10-24",
+      "unverified": true,
+      "note": "Public company."
+    },
+    "headcount": {
+      "value": "1000+",
+      "source": "https://www.builtinnyc.com/company/mirion-technologies",
+      "asOf": "2026-10-24",
+      "note": "Built In lists 3,281 employees."
+    }
+  }
+]
