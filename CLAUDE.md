@@ -10,6 +10,7 @@ A personal, local web app for running a job search across defense-tech and deep-
 | `npm run build` | Type-check everything, then production build |
 | `npm run lint` | oxlint |
 | `npm run check:research` | Checks the research files against the rules below |
+| `npm run roles:refresh` | Re-reads every job board. Goes through the app's server if it is running, otherwise updates `jobs-cache.json` beside `DATA_FILE` itself. Run weekly by the Windows scheduled task `CompanyTrackerRoles` (Mondays 8:00, catches up if the PC was off; log in `%LOCALAPPDATA%\company-tracker\roles-refresh.log`). Remove it with `Unregister-ScheduledTask CompanyTrackerRoles` |
 | `npm run test:e2e` | Playwright tests in the installed Edge, on their own ports (5184 / 8798) |
 
 Before committing: build, lint, `check:research` and `test:e2e` must pass. For a UI change, look at it rendered (a screenshot), not just the test result.

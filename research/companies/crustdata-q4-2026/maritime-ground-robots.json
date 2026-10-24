@@ -387,10 +387,10 @@
     },
     "careers": {
       "kind": "ats",
-      "ats": "greenhouse",
-      "board": "scoutai",
-      "url": "https://job-boards.greenhouse.io/scoutai",
-      "checkedOn": "2026-10-08"
+      "ats": "ashby",
+      "board": "scout-ai",
+      "url": "https://jobs.ashbyhq.com/scout-ai",
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,

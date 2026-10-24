@@ -74,7 +74,7 @@ app.get('/api/jobs', async (c) => c.json(await jobs.get()))
 app.post('/api/jobs/refresh', async (c) => {
   const req = (await c.req.json().catch(() => null)) as { boards?: BoardRef[] } | null
   const boards = (req?.boards ?? []).filter(
-    (b) => typeof b?.id === 'string' && ATS.includes(b.ats) && typeof b.board === 'string' && /^[\w.-]+$/.test(b.board),
+    (b) => typeof b?.id === 'string' && ATS.includes(b.ats) && typeof b.board === 'string' && /^[\w. -]+$/.test(b.board),
   )
   if (!boards.length) return c.json(await jobs.get())
   const result = await jobs.refresh(boards)

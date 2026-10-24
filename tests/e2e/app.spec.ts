@@ -169,3 +169,28 @@ test('roles for me: New York or remote roles whose titles match your keywords, w
   await reload(page)
   expect((await saved(page)).state).toMatchObject({ roleKeywords: ['engineer'] })
 })
+
+test('a banner says how many new roles for you appeared this week, opens them, and can be hidden until next week', async ({ page, jobs }) => {
+  for (const c of RESEARCH.companies) if (c.careers?.kind === 'ats') jobs.cache.boards[c.id] = { checkedAt: '2026-10-08T09:00:00.000Z', ok: true, jobs: [] }
+  jobs.cache.boards[ds.id] = {
+    checkedAt: '2026-10-08T09:00:00.000Z',
+    ok: true,
+    jobs: [
+      { id: '1', title: 'Business Development Lead', location: 'New York City', remote: false, url: 'https://example.com/1', firstSeen: '2026-10-07' },
+      { id: '2', title: 'Product Manager', location: 'New York City', remote: false, url: 'https://example.com/2', firstSeen: '2026-08-01' },
+      { id: '3', title: 'Software Engineer', location: 'New York City', remote: false, url: 'https://example.com/3', firstSeen: '2026-10-07' },
+    ],
+  }
+  await openApp(page)
+  const banner = page.getByRole('status', { name: 'New roles for you' })
+  await expect(banner).toContainText('1 new role for you this week')
+  await banner.getByRole('button', { name: 'Show them' }).click()
+  const list = page.getByRole('region', { name: 'Roles for me' })
+  await expect(list.getByRole('link')).toHaveCount(1)
+  await expect(list.getByRole('link', { name: 'Business Development Lead' })).toBeVisible()
+
+  await banner.getByRole('button', { name: 'Hide until next week' }).click()
+  await expect(banner).toHaveCount(0)
+  await reload(page)
+  await expect(page.getByRole('status', { name: 'New roles for you' })).toHaveCount(0)
+})

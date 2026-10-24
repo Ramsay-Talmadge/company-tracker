@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Board } from './components/Board.tsx'
 import { CompanyPanel } from './components/CompanyPanel.tsx'
 import { CompanyTable, type Row, type SortKey } from './components/CompanyTable.tsx'
+import { NewRolesBanner } from './components/NewRolesBanner.tsx'
 import { RolesList } from './components/RolesList.tsx'
 import { SaveBanner } from './components/SaveBanner.tsx'
 import { fundingText, hqText } from './data/labels.ts'
@@ -74,6 +75,16 @@ export default function App() {
   return (
     <div className="flex h-full flex-col">
       <SaveBanner />
+      <NewRolesBanner
+        rows={all}
+        onShow={() => {
+          setView('us')
+          setSectors([])
+          setSearch('')
+          setLayout('roles')
+          setNewRolesOnly(true)
+        }}
+      />
       <header className="border-b border-line bg-surface">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2.5">
           <div className="mr-2">

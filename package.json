@@ -10,6 +10,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "check:research": "tsx scripts/check-research.ts",
+    "roles:refresh": "tsx scripts/refresh-roles.ts",
     "test:e2e": "playwright test"
   },
   "dependencies": {
