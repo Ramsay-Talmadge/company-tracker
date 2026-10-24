@@ -125,6 +125,8 @@ const nameKey = (s: string) =>
     .replace(/[,.]?\s+(inc|llc|corp|corporation|co|ltd|technologies|technology|labs)\.?$/g, '')
     .replace(/[^a-z0-9]/g, '')
 const titleKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
+const stem = (domain: string) => domain.split('.')[0].replace(/[^a-z0-9]/g, '')
+const unrelatedDomains = (a: string, b: string) => a !== b && !stem(a).includes(stem(b)) && !stem(b).includes(stem(a))
 
 /** "ats:board" for a posting on a public job board, e.g. "ashby:rain"; '' otherwise. */
 export function boardOf(url: string): string {
@@ -168,11 +170,12 @@ export function matchVcRoles(rows: { c: Company; snap: BoardSnapshot | undefined
   const untracked: VcRole[] = []
   for (const b of boards) {
     for (const j of cache.boards[b.id]?.jobs ?? []) {
-      // A name match doesn't count when both sides have a web domain and they differ: two
-      // companies called "Rain" are different companies.
+      // A name match doesn't count when both sides have a web domain and the domains are
+      // unrelated (flyzipline.com and zipline.com are related). Look-alikes that share a name
+      // and a related domain are caught by careers.notBoards below.
       const jd = domainOf(j.companyDomain)
       const named = byName.get(nameKey(j.companyName))
-      const matched = byDomain.get(jd) ?? (named && !(jd && domainOf(named.website) && domainOf(named.website) !== jd) ? named : undefined)
+      const matched = byDomain.get(jd) ?? (named && !(jd && domainOf(named.website) && unrelatedDomains(domainOf(named.website), jd)) ? named : undefined)
       const c = matched && !otherCompanysBoard(matched, j.url) ? matched : undefined
       const key = `${c?.id ?? nameKey(j.companyName)}|${titleKey(j.title)}|${j.location}`
       if (seen.has(key) || (c && own.get(c.id)?.has(titleKey(j.title)))) continue
