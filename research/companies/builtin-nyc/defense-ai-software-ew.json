@@ -46,8 +46,7 @@
       "value": 1,
       "source": "https://www.sweetspot.so/markets/federal/contractors/augustine-consulting-inc-vajjs229pmw7/",
       "asOf": "2026-10-24",
-      "unverified": true,
-      "note": "Hamilton (next to Trenton) is at the outer edge of the NYC commute (about 1h20 by NJ Transit). Counted as level 1; adjust if that's too far."
+      "note": "Headquarters in Hamilton, NJ, next to Trenton. Counted as the NYC area: you include NJ Transit commuter towns up to about 1h30 from Penn Station (decided 2026-10-24). The address itself is from search summaries."
     },
     "funding": {
       "value": null,
@@ -271,8 +270,7 @@
       "value": 1,
       "source": "https://www.epscorp.com/",
       "asOf": "2026-10-24",
-      "unverified": true,
-      "note": "Tinton Falls (Monmouth County) is at the edge of the NYC commute (about 1h20 by NJ Transit). Counted as level 1; adjust if that's too far."
+      "note": "Headquarters at 78 Apple Street, Tinton Falls, NJ (Monmouth County). Counted as the NYC area: you include NJ Transit commuter towns up to about 1h30 from Penn Station (decided 2026-10-24)."
     },
     "funding": {
       "value": null,
@@ -707,8 +705,7 @@
       "value": 1,
       "source": "https://apply.workable.com/scitec/",
       "asOf": "2026-10-24",
-      "unverified": true,
-      "note": "Princeton headquarters is at the edge of the NYC commute (about 1h15 by NJ Transit to Penn Station). Counted as level 1; adjust if that's too far."
+      "note": "Headquarters at 100 Wall Street, Princeton, NJ. Counted as the NYC area: you include NJ Transit commuter towns up to about 1h30 from Penn Station (decided 2026-10-24)."
     },
     "funding": {
       "value": null,
