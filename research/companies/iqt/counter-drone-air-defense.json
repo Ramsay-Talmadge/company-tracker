@@ -78,10 +78,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://www.cbinsights.com/company/skysafe",
-      "asOf": "2026-10-22",
-      "unverified": true,
-      "note": "From search-result summaries of CB Insights and the San Diego Business Journal, not opened; the company page names no city."
+      "source": "https://www.skysafe.io/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "9630 Aero Drive, San Diego, CA 92123 (privacy policy)."
     },
     "us": {
       "value": "us-hq",

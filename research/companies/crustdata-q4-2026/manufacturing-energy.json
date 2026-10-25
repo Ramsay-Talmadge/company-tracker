@@ -24,10 +24,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://www.builtinla.com/company/cambium",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://cambium-usa.com/",
+      "asOf": "2026-10-24",
+      "note": "\"Founded in 2019 and headquartered in El Segundo, California.\""
     },
     "us": {
       "value": "us-hq",
@@ -38,8 +37,7 @@
     "careers": {
       "kind": "page",
       "url": "https://cambium-usa.com/",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -67,11 +65,14 @@
       "asOf": "2026-10-08"
     },
     "hq": {
-      "value": null,
-      "source": "https://hypercraft.systems/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Not stated on the pages read."
+      "value": {
+        "city": "Provo",
+        "region": "UT",
+        "country": "United States"
+      },
+      "source": "https://hypercraft.systems/contact",
+      "asOf": "2026-10-24",
+      "note": "1200 Towne Centre Blvd., Suite D, Provo, UT 84601 (contact page)."
     },
     "us": {
       "value": "us-hq",
@@ -531,10 +532,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://job-boards.greenhouse.io/chariotdefense",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where roles are listed in San Bruno, CA."
+      "source": "https://www.chariotdefense.com/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "1178 Cherry Ave, San Bruno, CA 94066 (privacy policy); roles are onsite at the San Bruno office."
     },
     "us": {
       "value": "us-hq",
@@ -581,10 +581,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://www.citybiz.co/article/858659/volund-manufacturing-raises-12-million-seed-round-to-scale-defense-propulsion-production/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://www.volundmfg.com/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "15171 Pipeline Ln, Huntington Beach, CA 92649 (privacy policy)."
     },
     "us": {
       "value": "us-hq",

@@ -70,10 +70,9 @@
         "region": "WA",
         "country": "United States"
       },
-      "source": "https://www.kymetacorp.com/partner-contact",
-      "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Per a search summary of this page: HQ at 12277 134th Ct NE, Redmond; manufacturing in Woodinville; government office in McLean, VA. The page text itself did not render."
+      "source": "https://www.kymetacorp.com/legal",
+      "asOf": "2026-10-24",
+      "note": "Kymeta Corporation, 12277 134th Ct NE, Suite 100, Redmond, WA 98052 (legal page); also Woodinville and McLean."
     },
     "us": {
       "value": "us-hq",

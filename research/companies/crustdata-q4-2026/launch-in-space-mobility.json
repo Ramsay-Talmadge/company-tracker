@@ -35,8 +35,7 @@
     "careers": {
       "kind": "page",
       "url": "https://www.stokespace.com/careers",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -81,8 +80,7 @@
     "careers": {
       "kind": "page",
       "url": "https://agilespaceindustries.com/careers",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -113,10 +111,9 @@
         "city": "Christchurch",
         "country": "New Zealand"
       },
-      "source": "https://job-boards.greenhouse.io/dawnaerospace",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from the job board, where most roles are in Christchurch."
+      "source": "https://www.dawnaerospace.com/legal",
+      "asOf": "2026-10-24",
+      "note": "\"Dawn is based in New Zealand\" (legal page); job posts: \"Based in Christchurch\"."
     },
     "us": {
       "value": "us-entity",
@@ -326,9 +323,9 @@
     },
     "us": {
       "value": "us-entity",
-      "source": "https://www.spaceforge.com/",
-      "asOf": "2026-10-08",
-      "note": "\"Space Forge Inc. is a US company headquartered in Florida, incorporated in Delaware.\""
+      "source": "https://www.spaceforge.com/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "\"Space Forge Inc. is a US company headquartered in Florida, incorporated in Delaware\" (privacy policy)."
     },
     "careers": {
       "kind": "page",
@@ -756,14 +753,13 @@
     },
     "hq": {
       "value": {
-        "city": "El Segundo",
+        "city": "Redondo Beach",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://dealroom.co/companies/impulse-space/",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://www.impulsespace.com/privacy",
+      "asOf": "2026-10-24",
+      "note": "2651 Manhattan Beach Blvd, Redondo Beach, CA 90278 (privacy page)."
     },
     "us": {
       "value": "us-hq",
@@ -773,8 +769,7 @@
     "careers": {
       "kind": "page",
       "url": "https://www.impulsespace.com/careers",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -1223,8 +1218,7 @@
     "careers": {
       "kind": "page",
       "url": "https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -1443,10 +1437,9 @@
         "region": "MA",
         "country": "United States"
       },
-      "source": "https://craft.co/revolution-space",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://revolutionspace.com/contact",
+      "asOf": "2026-10-24",
+      "note": "529 Main Street, Suite 114, Boston, MA 02129 (contact page)."
     },
     "us": {
       "value": "us-hq",
@@ -1457,8 +1450,7 @@
     "careers": {
       "kind": "page",
       "url": "https://revolutionspace.com/",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,

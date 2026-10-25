@@ -895,10 +895,9 @@
         "region": "MA",
         "country": "United States"
       },
-      "source": "https://www.employbl.com/companies/Enigma-Aerospace",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "From a search result that was not opened."
+      "source": "https://enigma.aero/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "145 S. Bedford St., Ste. 232, Burlington, MA 01803 (privacy policy)."
     },
     "us": {
       "value": "us-hq",
@@ -1094,8 +1093,7 @@
     "careers": {
       "kind": "page",
       "url": "https://grid.aero/",
-      "checkedOn": "2026-10-08",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,

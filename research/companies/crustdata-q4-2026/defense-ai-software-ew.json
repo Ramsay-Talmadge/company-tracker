@@ -862,14 +862,13 @@
     },
     "hq": {
       "value": {
-        "city": "El Segundo",
+        "city": "Hawthorne",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://job-boards.greenhouse.io/chaosindustries",
-      "asOf": "2026-10-08",
-      "unverified": true,
-      "note": "Inferred from where most roles are listed; not stated on the pages read."
+      "source": "https://www.chaosinc.com/privacy-policy",
+      "asOf": "2026-10-24",
+      "note": "Job posts: \"headquartered in Los Angeles\"; privacy policy address 12831 Weber Way, Hawthorne, CA 90250."
     },
     "us": {
       "value": "us-hq",

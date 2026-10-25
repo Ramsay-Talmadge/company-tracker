@@ -252,10 +252,9 @@
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://exa.ai/websets/directory/ayar-labs-offices",
-      "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "From directory search summaries; the site did not answer."
+      "source": "https://ayarlabs.com/about",
+      "asOf": "2026-10-24",
+      "note": "\"Headquartered in California\"; 695 River Oaks Parkway, San Jose, CA 95134 (terms page)."
     },
     "us": {
       "value": "us-hq",
@@ -266,8 +265,7 @@
     "careers": {
       "kind": "page",
       "url": "https://ayarlabs.com/careers",
-      "checkedOn": "2026-10-23",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -859,8 +857,7 @@
     "careers": {
       "kind": "page",
       "url": "https://groq.com/careers",
-      "checkedOn": "2026-10-23",
-      "unverified": true
+      "checkedOn": "2026-10-24"
     },
     "ny": {
       "value": 3,
@@ -1172,14 +1169,13 @@
     },
     "hq": {
       "value": {
-        "city": "Palo Alto",
+        "city": "Sunnyvale",
         "region": "CA",
         "country": "United States"
       },
-      "source": "https://jobs.spacetalent.org/companies/onenav",
-      "asOf": "2026-10-23",
-      "unverified": true,
-      "note": "Palo Alto or Sunnyvale per search summaries; the site did not answer."
+      "source": "https://onenav.ai/about",
+      "asOf": "2026-10-24",
+      "note": "1290 Hammerwood Ave, Ste D, Sunnyvale, CA 94089 (about page)."
     },
     "us": {
       "value": "us-hq",
