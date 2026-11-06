@@ -345,6 +345,10 @@
       {
         "id": "shield-capital",
         "relevance": "high"
+      },
+      {
+        "id": "squadra",
+        "relevance": "high"
       }
     ],
     "depth": "core",

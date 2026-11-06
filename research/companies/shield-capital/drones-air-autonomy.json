@@ -8,6 +8,10 @@
       {
         "id": "shield-capital",
         "relevance": "medium"
+      },
+      {
+        "id": "squadra",
+        "relevance": "medium"
       }
     ],
     "depth": "core",

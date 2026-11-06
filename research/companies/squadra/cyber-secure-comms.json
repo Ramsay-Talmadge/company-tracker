@@ -1,0 +1,249 @@
+[
+  {
+    "id": "airbase-spectrum",
+    "name": "Airbase",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.airbase.us/",
+    "summary": {
+      "value": "Software for radio-frequency spectrum licensing, coordination and intelligence.",
+      "source": "https://www.airbase.us/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.airbase.us/",
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "Site footer reads 'New York, NY' (Airbase Intelligence, Inc.); no street address published."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.airbase.us/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://jobs.deel.com/airbase",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.airbase.us/",
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "Site footer places the company in New York, NY; no street address found, so the office itself is unconfirmed."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$5M",
+        "date": "2026-03"
+      },
+      "source": "https://payloadspace.com/airbase-emerges-from-stealth-with-5m-to-automate-spectrum-allocation/",
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "Payload headline: 'Airbase Emerges From Stealth With $5M' (2026-03-25); round type not stated in what could be read."
+    },
+    "headcount": {
+      "value": null,
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "No headcount source found (not on Built In NYC)."
+    }
+  },
+  {
+    "id": "falcomm",
+    "name": "Falcomm",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.falcomm.com/",
+    "summary": {
+      "value": "Fabless RF semiconductor company; its Dual-Drive power amplifiers serve satcom, telecom, defense and consumer markets.",
+      "source": "https://www.falcomm.com/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "United States"
+      },
+      "source": "https://www.falcomm.com/",
+      "asOf": "2026-11-06",
+      "note": "Headquartered in Midtown Atlanta (GA 30309)."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.falcomm.com/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "workable",
+      "board": "falcomm",
+      "url": "https://apply.workable.com/falcomm/",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://apply.workable.com/falcomm/",
+      "asOf": "2026-11-06",
+      "note": "No New York roles on its Workable board (19 roles, all Atlanta, 2026-11-06)."
+    }
+  },
+  {
+    "id": "netrise",
+    "name": "NetRise",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.netrise.io/",
+    "summary": {
+      "value": "Firmware and software supply-chain security for connected (XIoT) devices.",
+      "source": "https://www.netrise.io/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States"
+      },
+      "source": "https://www.netrise.io/company/careers",
+      "asOf": "2026-11-06",
+      "note": "Careers page: 'Based in Austin, Texas'."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.netrise.io/company/careers",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.netrise.io/company/careers",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.netrise.io/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention; careers page shows no open roles (2026-11-06)."
+    }
+  },
+  {
+    "id": "sicura",
+    "name": "Sicura",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.sicura.us/",
+    "summary": {
+      "value": "Security control management and STIG automation that enforces and remediates OS and stack configuration; originally developed at the NSA.",
+      "source": "https://www.squadra.vc/portcos/sicura",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Baltimore",
+        "region": "MD",
+        "country": "United States"
+      },
+      "source": "https://www.sicura.us/",
+      "asOf": "2026-11-06",
+      "note": "Baltimore, Maryland 21210 address on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.sicura.us/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; LinkedIn https://www.linkedin.com/company/sicura-us",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.sicura.us/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "tidal-cyber",
+    "name": "Tidal Cyber",
+    "nameCheck": "confirmed",
+    "sector": "cyber-secure-comms",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "low"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.tidalcyber.com/",
+    "summary": {
+      "value": "Threat-informed defense platform for detection engineering, CTI, SOC and red/purple teams.",
+      "source": "https://www.tidalcyber.com/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Reston",
+        "region": "VA",
+        "country": "United States"
+      },
+      "source": "https://technical.ly/startups/tidal-cyber-raise-cybersecurity/",
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "Technical.ly (2023) calls it 'Reston's Tidal Cyber'; not stated on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://technical.ly/startups/tidal-cyber-raise-cybersecurity/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.tidalcyber.com/careers",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.tidalcyber.com/careers",
+      "asOf": "2026-11-06",
+      "note": "Open roles are full-time remote with travel to the DC area."
+    }
+  }
+]

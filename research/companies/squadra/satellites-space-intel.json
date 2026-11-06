@@ -1,0 +1,93 @@
+[
+  {
+    "id": "citra-space",
+    "name": "Citra Space Corporation",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://citra.space/",
+    "summary": {
+      "value": "Space domain awareness: sensors, software and infrastructure to detect, track and identify objects in orbit.",
+      "source": "https://citra.space/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Colorado Springs",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://citra.space/",
+      "asOf": "2026-11-06",
+      "note": "4815 List Drive, Suite 102, Colorado Springs, CO 80919 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://citra.space/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; LinkedIn https://www.linkedin.com/company/citra-space/ or the contact email on citra.space",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://citra.space/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention."
+    }
+  },
+  {
+    "id": "wyvern",
+    "name": "Wyvern",
+    "nameCheck": "confirmed",
+    "sector": "satellites-space-intel",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.wyvern.space/",
+    "summary": {
+      "value": "High-resolution hyperspectral imagery from its own satellites, for uses from agriculture and mining to defense.",
+      "source": "https://www.wyvern.space/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Edmonton",
+        "region": "AB",
+        "country": "Canada"
+      },
+      "source": "https://www.wyvern.space/",
+      "asOf": "2026-11-06",
+      "note": "Site: 'Wyvern is based in Edmonton, Alberta.'"
+    },
+    "us": {
+      "value": "us-entity",
+      "source": "https://techcrunch.com/2024/10/17/hyperspectral-imagery-startup-wyvern-looks-to-raise-us-presence-with-6m-raise/",
+      "asOf": "2026-11-06",
+      "note": "TechCrunch (2024): 'Wyvern has already established an American subsidiary.'"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.wyvern.space/company/join-us",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.wyvern.space/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention; roles listed as Remote or Edmonton."
+    }
+  }
+]

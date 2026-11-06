@@ -1,0 +1,109 @@
+[
+  {
+    "id": "primordial-labs",
+    "name": "Primordial Labs",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "high"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.primordial-labs.com/",
+    "summary": {
+      "value": "Anura, a tactical AI assistant that lets operators command drones and other robots by natural-language voice; a distributed team, hybrid and remote friendly.",
+      "source": "https://www.primordial-labs.com/careers",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "New Haven",
+        "region": "CT",
+        "country": "United States"
+      },
+      "source": "https://www.primordial-labs.com/",
+      "asOf": "2026-11-06",
+      "note": "157 Church St Fl 19, New Haven, CT 06510 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.primordial-labs.com/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "page",
+      "url": "https://www.primordial-labs.com/careers",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.primordial-labs.com/",
+      "asOf": "2026-11-06",
+      "note": "Office in New Haven, CT (about 1h50 to Grand Central by Metro-North), beyond the ~1h30 commute rule, so level 3 for now; the user can decide whether New Haven counts. Careers page says the team is distributed and hybrid/remote friendly."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "about $4M",
+        "date": "2022-10"
+      },
+      "source": "https://www.vcbacked.co/company/primordial-labs",
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "From aggregator listings only (VCBacked, Remote Rocketship, AI Ecosystem say $4M seed, Oct 2022; Bouncewatch says $2.5M). Investors listed include Squadra Ventures and Stony Lonesome Group. No press release found."
+    },
+    "headcount": {
+      "value": "11-50",
+      "source": "https://builtin.com/company/primordial-labs",
+      "asOf": "2026-11-06",
+      "note": "Built In lists 15 employees."
+    }
+  },
+  {
+    "id": "sysgit",
+    "name": "SysGit",
+    "nameCheck": "confirmed",
+    "sector": "defense-ai-software-ew",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "high"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.sysgit.io/",
+    "summary": {
+      "value": "Digital requirements and systems-engineering software for teams building defense vehicles and weapons systems (formerly Prewitt Ridge).",
+      "source": "https://www.squadra.vc/portcos/sysgit",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "United States"
+      },
+      "source": "https://www.sysgit.io/",
+      "asOf": "2026-11-06",
+      "note": "Los Angeles HQ at 360 E. 2nd Street; offices in Washington, DC and Albuquerque, NM."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.sysgit.io/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact page https://www.sysgit.io/contact or LinkedIn https://www.linkedin.com/company/prewitt-ridge/",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.sysgit.io/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention."
+    }
+  }
+]

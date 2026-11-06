@@ -52,5 +52,11 @@
     "name": "Built In NYC sweep",
     "addedOn": "2026-10-24",
     "note": "Companies Built In NYC lists under defense, aerospace, robotics, quantum and defense-tagged cybersecurity, filtered to defense, national security, space and named deep tech, plus large primes and defense-services firms with NYC-area sites (the user chose all three tiers)."
+  },
+  {
+    "id": "squadra",
+    "name": "Squadra Ventures portfolio",
+    "addedOn": "2026-11-06",
+    "note": "Read from Squadra's companies page (28 companies). Filtered to defense, national security, space, and quantum, sensing, photonics and materials; relevance is set per company. Dropped: Nudge Security, Phin Security, Datalogz, Instant Teams, ReSupply, CareAdvisors, VirgilHR, Launchpad (no defense or deep-tech angle found), Pinkaloo and Privva (acquired)."
   }
 ]

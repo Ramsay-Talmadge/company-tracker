@@ -1,0 +1,110 @@
+[
+  {
+    "id": "copia-automation",
+    "name": "Copia Automation",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "low"
+      }
+    ],
+    "depth": "full",
+    "website": "https://copia.io/",
+    "summary": {
+      "value": "Backup, recovery, version control and change visibility for industrial automation (OT) device code across vendors.",
+      "source": "https://copia.io/",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://copia.io/company/careers/",
+      "asOf": "2026-11-06",
+      "note": "Careers page: 'a vibrant, fully-loaded HQ in the center of New York City'."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://copia.io/company/careers/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "lever",
+      "board": "copia",
+      "url": "https://jobs.lever.co/copia",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://copia.io/company/careers/",
+      "asOf": "2026-11-06",
+      "note": "HQ in New York City; all 4 open roles on its Lever board are in New York City (2026-11-06)."
+    },
+    "funding": {
+      "value": {
+        "round": "Series B",
+        "amount": "$26M ($55M total)",
+        "date": "2026-06"
+      },
+      "source": "https://pulse2.com/copia-automation-raises-26-million-to-expand-industrial-code-management-and-recovery-platform/amp/",
+      "asOf": "2026-11-06",
+      "note": "Co-led by AE Ventures and Squadra Ventures. Some coverage calls it a Series B; part may be venture debt."
+    },
+    "headcount": {
+      "value": null,
+      "asOf": "2026-11-06",
+      "unverified": true,
+      "note": "Built In NYC page has no readable employee count."
+    }
+  },
+  {
+    "id": "endolith",
+    "name": "Endolith",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "squadra",
+        "relevance": "low"
+      }
+    ],
+    "depth": "core",
+    "website": "https://www.endolithmining.com/",
+    "summary": {
+      "value": "Engineered microbes plus machine learning to recover copper and other critical minerals from low-grade ore.",
+      "source": "https://www.squadra.vc/portcos/endolith",
+      "asOf": "2026-11-06"
+    },
+    "hq": {
+      "value": {
+        "city": "Arvada",
+        "region": "CO",
+        "country": "United States"
+      },
+      "source": "https://www.endolithmining.com/",
+      "asOf": "2026-11-06",
+      "note": "Arvada, CO 80004 address on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.endolithmining.com/",
+      "asOf": "2026-11-06"
+    },
+    "careers": {
+      "kind": "none",
+      "contact": "No careers page found; contact page https://www.endolithmining.com/contact",
+      "checkedOn": "2026-11-06"
+    },
+    "ny": {
+      "value": 3,
+      "source": "https://www.endolithmining.com/",
+      "asOf": "2026-11-06",
+      "note": "No New York mention."
+    }
+  }
+]

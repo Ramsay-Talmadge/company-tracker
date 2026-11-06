@@ -563,6 +563,10 @@
     "groups": [
       {
         "id": "crustdata-q4-2026"
+      },
+      {
+        "id": "squadra",
+        "relevance": "medium"
       }
     ],
     "depth": "core",
