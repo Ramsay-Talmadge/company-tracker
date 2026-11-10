@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dirac",
+    "name": "Dirac",
+    "nameCheck": "confirmed",
+    "sector": "manufacturing-energy",
+    "groups": [
+      {
+        "id": "founders-fund",
+        "relevance": "medium"
+      }
+    ],
+    "depth": "full",
+    "website": "https://www.diracinc.com/",
+    "summary": {
+      "value": "BuildOS, an AI build platform that turns CAD into work instructions, manufacturing bills of materials (MBOM) and bills of process (BOP), for aerospace, defense and maritime manufacturers.",
+      "source": "https://www.diracinc.com/",
+      "asOf": "2026-11-10"
+    },
+    "hq": {
+      "value": {
+        "city": "New York",
+        "region": "NY",
+        "country": "United States"
+      },
+      "source": "https://www.diracinc.com/",
+      "asOf": "2026-11-10",
+      "note": "350 5th Ave Ste 4720, New York, NY 10118 on the company site."
+    },
+    "us": {
+      "value": "us-hq",
+      "source": "https://www.diracinc.com/",
+      "asOf": "2026-11-10"
+    },
+    "careers": {
+      "kind": "ats",
+      "ats": "greenhouse",
+      "board": "diracinc",
+      "url": "https://job-boards.greenhouse.io/diracinc",
+      "checkedOn": "2026-11-10"
+    },
+    "ny": {
+      "value": 1,
+      "source": "https://www.diracinc.com/",
+      "asOf": "2026-11-10",
+      "note": "HQ at 350 5th Ave, Manhattan; all 5 roles on its Greenhouse board are in New York City (2026-11-10)."
+    },
+    "funding": {
+      "value": {
+        "round": "Seed",
+        "amount": "$10.7M",
+        "date": "2025-08"
+      },
+      "source": "https://pulse2.com/dirac-10-7-million-funding-raised-and-siemens-partnership/amp/",
+      "asOf": "2026-11-10",
+      "unverified": true,
+      "note": "Pulse 2.0 (2025-08-26): $10.7M raised alongside a Siemens strategic partnership, with a quote from Trae Stephens of Founders Fund. Round type (seed) and the Founders Fund and Coatue lead come from search results only."
+    },
+    "headcount": {
+      "value": null,
+      "asOf": "2026-11-10",
+      "unverified": true,
+      "note": "No headcount source found (no Built In NYC page)."
+    }
+  }
+]
