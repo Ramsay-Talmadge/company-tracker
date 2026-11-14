@@ -7,6 +7,7 @@ A personal, local web app for running a job search across defense-tech and deep-
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Web app (5183) and local server (8797), with reload |
+| `scripts/launch.ps1` | What the user's desktop shortcut "Company Tracker" runs: opens the app if both ports are up, otherwise starts `npm run dev` in a minimized cmd window (closing it stops the app cleanly) and then opens it. This is how the user normally runs the app |
 | `npm run build` | Type-check everything, then production build |
 | `npm run lint` | oxlint |
 | `npm run check:research` | Checks the research files against the rules below |

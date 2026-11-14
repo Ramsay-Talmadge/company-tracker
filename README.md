@@ -28,7 +28,9 @@ Not every company gets the same depth. Foreign companies with no US entity or of
 
 Requires Node.js 20+.
 
-In VS Code: **Terminal → New Terminal**, then paste
+**Easiest:** double-click **Company Tracker** on the desktop. It starts the app if it isn't already running and opens it in your browser. The app runs in a minimized "cmd.exe" window on the taskbar; close that window to stop it. (The shortcut runs `scripts/launch.ps1`.)
+
+Or in VS Code: **Terminal → New Terminal**, then paste
 
 ```
 cd "C:\Users\romeo\OneDrive\Desktop\Projects\company-tracker"; npm run dev
