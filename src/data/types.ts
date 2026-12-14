@@ -37,11 +37,30 @@ export type Depth = 'pending' | 'stub' | 'core' | 'full'
 export type UsPresence = 'us-hq' | 'us-entity' | 'none-found'
 
 /**
- * Presence in the New York City area (the five boroughs plus commutable New Jersey, Long
- * Island, Westchester and southern Connecticut; upstate New York does not count):
+ * Presence in the home area (home-area.json; New York City area by default):
  * 1 = confirmed office, 2 = employees or open roles but no office, 3 = none found.
  */
 export type NyLevel = 1 | 2 | 3
+
+/**
+ * The area the user is searching from, set in home-area.json at the project root.
+ * `places` match as whole words anywhere in a job location; `cityNames` match only at the
+ * start of a location part, so "New York" counts but "Rochester, New York" doesn't.
+ */
+export interface HomeArea {
+  /** "nyc" uses each company's researched `ny` level; any other id uses `areas.<id>`. */
+  id: string
+  /** e.g. "New York City area" */
+  name: string
+  /** e.g. "NYC" */
+  short: string
+  /** What the area covers, in words. */
+  description: string
+  places: string[]
+  cityNames: string[]
+  /** Location filters sent to Consider-hosted investor boards, e.g. "New York, New York". */
+  considerLocations: string[]
+}
 
 export type Ats = 'greenhouse' | 'lever' | 'ashby' | 'workable'
 
@@ -106,7 +125,10 @@ export interface Company {
   summary?: Sourced<string>
   hq?: Sourced<Hq>
   us?: Sourced<UsPresence>
+  /** Level in the New York City area (home area id "nyc"). */
   ny?: Sourced<NyLevel>
+  /** Levels for other home areas, by home-area id. */
+  areas?: Record<string, Sourced<NyLevel>>
   careers?: Careers
   funding?: Sourced<Funding>
   headcount?: Sourced<HeadcountBand>
@@ -181,7 +203,7 @@ export interface VcBoard {
   url: string
 }
 
-/** A role from a portfolio board. Only New York area or US-remote roles are kept. */
+/** A role from a portfolio board. Only home-area or US-remote roles are kept. */
 export interface VcJob extends Job {
   companyName: string
   /** The company's web domain, when the board gives it. */
@@ -197,5 +219,7 @@ export interface VcSnapshot {
 
 export interface VcCache {
   lastRun: string | null
+  /** The home-area id the roles were kept for (missing in older caches, which were New York). */
+  area?: string
   boards: Record<string, VcSnapshot>
 }

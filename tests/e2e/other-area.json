@@ -1,0 +1,9 @@
+{
+  "id": "dc",
+  "name": "Washington, DC area",
+  "short": "DC",
+  "description": "Washington, DC plus Northern Virginia and suburban Maryland",
+  "places": ["washington, dc", "washington dc", "district of columbia", "arlington", "alexandria", "reston", "herndon", "tysons", "mclean", "chantilly", "bethesda", "rockville", "silver spring"],
+  "cityNames": ["washington"],
+  "considerLocations": ["Washington, District of Columbia"]
+}

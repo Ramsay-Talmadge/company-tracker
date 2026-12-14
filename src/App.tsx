@@ -11,6 +11,7 @@ import { COMPANIES, SECTORS, sectorName } from './data/research.ts'
 import { readableBoards, useJobs, useVcJobs, VC_BOARDS } from './lib/jobs.ts'
 import { storageInfo } from './lib/storage.ts'
 import { cx, formatDate, today } from './lib/util.ts'
+import { AREA, areaLevel } from './lib/area.ts'
 import { BLANK_MINE, inView, matchVcRoles, roleCounts, VIEWS, type ViewId } from './lib/views.ts'
 import { useStore } from './store.ts'
 
@@ -20,11 +21,11 @@ const SORTS: Record<SortKey, (a: Row, b: Row) => number> = {
   name: (a, b) => a.c.name.localeCompare(b.c.name),
   sector: (a, b) => (sectorOrder.get(a.c.sector) ?? 99) - (sectorOrder.get(b.c.sector) ?? 99) || a.c.name.localeCompare(b.c.name),
   // Level 1 first; companies with no level yet go last.
-  ny: (a, b) => (a.c.ny?.value ?? 9) - (b.c.ny?.value ?? 9) || a.c.name.localeCompare(b.c.name),
-  // Most new New York or remote roles first, then most New York or remote roles.
+  level: (a, b) => (areaLevel(a.c)?.value ?? 9) - (areaLevel(b.c)?.value ?? 9) || a.c.name.localeCompare(b.c.name),
+  // Most new home-area or remote roles first, then most home-area or remote roles.
   roles: (a, b) => {
     const [x, y] = [roleCounts(a.snap), roleCounts(b.snap)]
-    return (y?.freshNyOrRemote ?? -1) - (x?.freshNyOrRemote ?? -1) || (y?.nyOrRemote ?? -1) - (x?.nyOrRemote ?? -1) || a.c.name.localeCompare(b.c.name)
+    return (y?.freshLocalOrRemote ?? -1) - (x?.freshLocalOrRemote ?? -1) || (y?.localOrRemote ?? -1) - (x?.localOrRemote ?? -1) || a.c.name.localeCompare(b.c.name)
   },
 }
 
@@ -41,7 +42,7 @@ export default function App() {
     return m
   }, [applications])
 
-  const [view, setView] = useState<ViewId>('nyc')
+  const [view, setView] = useState<ViewId>('targets')
   const [sectors, setSectors] = useState<string[]>([])
   const [search, setSearch] = useState('')
   const [layout, setLayout] = useState<'table' | 'board' | 'roles' | 'applications'>('table')
@@ -235,21 +236,22 @@ function RolesStatus({ jobs, vcBusy, onRefreshVc }: { jobs: ReturnType<typeof us
 
 function exportCsv(rows: Row[]) {
   const cell = (v: unknown) => `"${String(v ?? '').replace(/"/g, '""')}"`
-  const header = ['Company', 'Sector', 'HQ', 'US', 'NY level', 'NY source', 'NY checked', 'Careers link', 'Careers checked', 'Open roles', 'NY or remote roles', 'Funding', 'Headcount', 'Website', 'Status', 'Roles that fit', 'Warm connections', 'Next step', 'Notes']
+  const header = ['Company', 'Sector', 'HQ', 'US', `${AREA.short} level`, `${AREA.short} source`, `${AREA.short} checked`, 'Careers link', 'Careers checked', 'Open roles', `${AREA.short} or remote roles`, 'Funding', 'Headcount', 'Website', 'Status', 'Roles that fit', 'Warm connections', 'Next step', 'Notes']
   const lines = rows.map(({ c, mine, snap }) => {
     const counts = roleCounts(snap)
+    const level = areaLevel(c)
     return [
       c.name,
       sectorName(c.sector),
       c.hq?.value ? hqText(c.hq.value) : '',
       c.us?.value ?? '',
-      c.ny?.value ?? '',
-      c.ny?.source ?? '',
-      c.ny?.asOf ?? '',
+      level?.value ?? '',
+      level?.source ?? '',
+      level?.asOf ?? '',
       c.careers?.url ?? (c.careers?.kind === 'none' ? `No careers page. ${c.careers.contact ?? ''}` : ''),
       c.careers?.checkedOn ?? '',
       counts?.total ?? '',
-      counts?.nyOrRemote ?? '',
+      counts?.localOrRemote ?? '',
       c.funding?.value ? fundingText(c.funding.value) : '',
       c.headcount?.value ?? '',
       c.website ?? '',

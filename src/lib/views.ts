@@ -1,4 +1,5 @@
 import type { Application, BoardSnapshot, Company, Job, Mine, VcBoard, VcCache, VcJob } from '../data/types.ts'
+import { AREA, areaLevel, isHomeArea } from './area.ts'
 import { daysSince, today } from './util.ts'
 
 // The saved views and the "needs attention" rules. Pure functions, shared with the tests.
@@ -6,12 +7,23 @@ import { daysSince, today } from './util.ts'
 export const BLANK_MINE: Mine = { status: '', rolesThatFit: '', warmConnections: '', nextStep: '', notes: '', flagged: false }
 
 export const isUs = (c: Company) => c.us?.value === 'us-hq' || c.us?.value === 'us-entity'
-export const isNyTarget = (c: Company) => isUs(c) && (c.ny?.value === 1 || c.ny?.value === 2)
 
-export type ViewId = 'nyc' | 'us' | 'pipeline' | 'flagged' | 'attention' | 'no-us' | 'pending' | 'all'
+/**
+ * A target: a US company with a home-area level of 1 or 2. Where the home area has no
+ * researched level for a company (any area other than New York, until it's researched),
+ * an open role in the area on the company's own job board counts instead.
+ */
+export function isTarget(c: Company, snap?: BoardSnapshot): boolean {
+  if (!isUs(c)) return false
+  const level = areaLevel(c)?.value
+  if (level) return level === 1 || level === 2
+  return !!snap?.ok && snap.jobs.some((j) => isHomeArea(j.location))
+}
+
+export type ViewId = 'targets' | 'us' | 'pipeline' | 'flagged' | 'attention' | 'no-us' | 'pending' | 'all'
 
 export const VIEWS: { id: ViewId; label: string; hint: string }[] = [
-  { id: 'nyc', label: 'NYC targets', hint: 'US entity and a New York presence of level 1 or 2' },
+  { id: 'targets', label: `${AREA.short} targets`, hint: `US entity and a presence in the ${AREA.name} (level 1 or 2, or open roles there)` },
   { id: 'us', label: 'All US', hint: 'Headquartered in the US, or foreign with a US entity or office' },
   { id: 'pipeline', label: 'My pipeline', hint: 'Companies you have given a status or applied to' },
   { id: 'flagged', label: 'Flagged', hint: 'Companies you flagged for funding and headcount research' },
@@ -20,18 +32,6 @@ export const VIEWS: { id: ViewId; label: string; hint: string }[] = [
   { id: 'pending', label: 'Not yet researched', hint: 'On the list but not looked at yet' },
   { id: 'all', label: 'Everything', hint: 'Every company on the list' },
 ]
-
-const NYC_PLACES =
-  /\bnyc\b|\bnew york city\b|\bbrooklyn\b|\bmanhattan\b|\bqueens\b|\bbronx\b|\bstaten island\b|\blong island\b|\bjersey city\b|\bhoboken\b|\bnewark\b|\bhackensack\b|\bwhite plains\b|\byonkers\b|\bstamford\b/i
-
-/**
- * Whether a job-board location is in the New York City area. "New York" counts when it
- * names the city ("New York", "New York, NY"), not when it only names the state
- * ("Rome, NY", "Syracuse, New York"), since upstate is outside the area.
- */
-export function isNycArea(location: string): boolean {
-  return location.split(/;|\||\bor\b|\//i).some((part) => NYC_PLACES.test(part) || /^\s*(?:hybrid|onsite|on-site|remote)?[\s\-–:(]*new york\b/i.test(part))
-}
 
 const FOREIGN =
   /\b(?:canada|toronto|montreal|vancouver|mexico|uruguay|brazil|uk|united kingdom|england|london|bristol|oxford|scotland|ireland|dublin|europe|emea|apac|germany|munich|berlin|frankfurt|hamburg|france|paris|grenoble|netherlands|delft|amsterdam|belgium|denmark|copenhagen|sweden|stockholm|norway|oslo|finland|espoo|helsinki|tampere|poland|warsaw|krak[oó]w|spain|valencia|madrid|italy|turin|rome, italy|switzerland|zurich|austria|vienna|ukraine|kyiv|lviv|israel|tel aviv|india|bengaluru|bangalore|hyderabad|singapore|japan|tokyo|korea|seoul|taiwan|taipei|china|shanghai|australia|sydney|melbourne|adelaide|new zealand|uae|dubai|saudi|riyadh)\b/i
@@ -43,10 +43,10 @@ const US_STATES =
 export const isAbroadOnly = (location: string) => FOREIGN.test(location) && !US_WORDS.test(location) && !US_STATES.test(location)
 
 /**
- * Roles in the New York City area, or remote from the US, judged from the location text the
- * job board gives. Remote roles placed only abroad (e.g. "Remote, Tokyo") don't count.
+ * Roles in the home area, or remote from the US, judged from the location text the job
+ * board gives. Remote roles placed only abroad (e.g. "Remote, Tokyo") don't count.
  */
-export const isNyOrRemote = (j: Job) => isNycArea(j.location) || ((j.remote || /\bremote\b/i.test(j.location)) && !isAbroadOnly(j.location))
+export const isLocalOrRemote = (j: Job) => isHomeArea(j.location) || ((j.remote || /\bremote\b/i.test(j.location)) && !isAbroadOnly(j.location))
 
 export const NEW_ROLE_DAYS = 7
 export const isNewRole = (j: Job, now = today()) => daysSince(j.firstSeen, now) <= NEW_ROLE_DAYS
@@ -86,22 +86,22 @@ export const matchesMe = (j: Job, pattern: RegExp | null) => !!pattern && patter
 
 export interface RoleCounts {
   total: number
-  nyOrRemote: number
+  localOrRemote: number
   fresh: number
-  freshNyOrRemote: number
-  /** New York or remote roles whose title matches the user's keywords. */
+  freshLocalOrRemote: number
+  /** Home-area or remote roles whose title matches the user's keywords. */
   forMe: number
 }
 
-/** `vc`: roles for this company found on investors' portfolio boards (already New York or remote). */
+/** `vc`: roles for this company found on investors' portfolio boards (already home-area or remote). */
 export function roleCounts(snap: BoardSnapshot | undefined, now = today(), pattern: RegExp | null = null, vc: VcRole[] = []): RoleCounts | null {
-  if (!snap?.ok) return vc.length ? { total: 0, nyOrRemote: 0, fresh: 0, freshNyOrRemote: 0, forMe: vc.filter((j) => matchesMe(j, pattern)).length } : null
-  const near = snap.jobs.filter(isNyOrRemote)
+  if (!snap?.ok) return vc.length ? { total: 0, localOrRemote: 0, fresh: 0, freshLocalOrRemote: 0, forMe: vc.filter((j) => matchesMe(j, pattern)).length } : null
+  const near = snap.jobs.filter(isLocalOrRemote)
   return {
     total: snap.jobs.length,
-    nyOrRemote: near.length,
+    localOrRemote: near.length,
     fresh: snap.jobs.filter((j) => isNewRole(j, now)).length,
-    freshNyOrRemote: near.filter((j) => isNewRole(j, now)).length,
+    freshLocalOrRemote: near.filter((j) => isNewRole(j, now)).length,
     forMe: near.filter((j) => matchesMe(j, pattern)).length + vc.filter((j) => matchesMe(j, pattern)).length,
   }
 }
@@ -195,15 +195,15 @@ export interface MyRole {
   job: Job
   /** The investor board it came from; unset for the company's own job board. */
   via?: string
-  /** In the New York City area (otherwise it is remote). */
-  nyc: boolean
+  /** In the home area (otherwise it is remote). */
+  local: boolean
   fresh: boolean
 }
 
 /**
- * Roles for the user: New York or remote, title matching their keywords, across the given
+ * Roles for the user: home area or remote, title matching their keywords, across the given
  * companies (their own boards plus portfolio-board roles matched to them), and optionally
- * portfolio-board roles at companies not in the tracker. New first, then New York first.
+ * portfolio-board roles at companies not in the tracker. New first, then home area first.
  */
 export function myRoles(
   rows: { c: Company; snap: BoardSnapshot | undefined; vc?: VcRole[] }[],
@@ -214,18 +214,18 @@ export function myRoles(
   if (!pattern) return []
   const out: MyRole[] = []
   const add = (company: Company | null, companyName: string, job: Job, via?: string) =>
-    out.push({ company, companyName, job, via, nyc: isNycArea(job.location), fresh: isNewRole(job, now) })
+    out.push({ company, companyName, job, via, local: isHomeArea(job.location), fresh: isNewRole(job, now) })
   for (const { c, snap, vc } of rows) {
-    if (snap?.ok) for (const job of snap.jobs) if (isNyOrRemote(job) && matchesMe(job, pattern)) add(c, c.name, job)
+    if (snap?.ok) for (const job of snap.jobs) if (isLocalOrRemote(job) && matchesMe(job, pattern)) add(c, c.name, job)
     for (const job of vc ?? []) if (matchesMe(job, pattern)) add(c, c.name, job, job.via)
   }
   for (const job of untracked) if (matchesMe(job, pattern)) add(null, job.companyName, job, job.via)
-  // Tracked companies first (portfolio boards list thousands of roles elsewhere), then new, then New York.
+  // Tracked companies first (portfolio boards list thousands of roles elsewhere), then new, then home area.
   return out.sort(
     (a, b) =>
       Number(!!b.company) - Number(!!a.company) ||
       Number(b.fresh) - Number(a.fresh) ||
-      Number(b.nyc) - Number(a.nyc) ||
+      Number(b.local) - Number(a.local) ||
       a.companyName.localeCompare(b.companyName) ||
       a.job.title.localeCompare(b.job.title),
   )
@@ -253,7 +253,7 @@ export function attention(c: Company, mine: Mine, snap: BoardSnapshot | undefine
     if (days >= STALLED_DAYS) out.push(`${mine.status} ${days} days ago with no update`)
   }
   const counts = roleCounts(snap, now)
-  if (counts?.freshNyOrRemote) out.push(`${counts.freshNyOrRemote} new New York or remote role${counts.freshNyOrRemote === 1 ? '' : 's'}`)
+  if (counts?.freshLocalOrRemote) out.push(`${counts.freshLocalOrRemote} new ${AREA.short} or remote role${counts.freshLocalOrRemote === 1 ? '' : 's'}`)
   if (c.careers && c.careers.kind !== 'ats' && daysSince(c.careers.checkedOn, now) >= STALE_LINK_DAYS) {
     out.push(`Careers link last checked ${daysSince(c.careers.checkedOn, now)} days ago`)
   }
@@ -262,8 +262,8 @@ export function attention(c: Company, mine: Mine, snap: BoardSnapshot | undefine
 
 export function inView(view: ViewId, c: Company, mine: Mine, snap: BoardSnapshot | undefined, now = today(), apps: Application[] = []): boolean {
   switch (view) {
-    case 'nyc':
-      return isNyTarget(c)
+    case 'targets':
+      return isTarget(c, snap)
     case 'us':
       return isUs(c)
     case 'pipeline':
@@ -284,7 +284,7 @@ export function inView(view: ViewId, c: Company, mine: Mine, snap: BoardSnapshot
 /** Researched facts on a company that are marked unverified. */
 export function unverifiedFields(c: Company): string[] {
   const out: string[] = []
-  const facts = { summary: c.summary, HQ: c.hq, 'US presence': c.us, 'New York level': c.ny, funding: c.funding, headcount: c.headcount }
+  const facts = { summary: c.summary, HQ: c.hq, 'US presence': c.us, [`${AREA.short} level`]: areaLevel(c), funding: c.funding, headcount: c.headcount }
   for (const [label, fact] of Object.entries(facts)) if (fact?.unverified) out.push(label)
   if (c.careers?.unverified) out.push('careers link')
   return out

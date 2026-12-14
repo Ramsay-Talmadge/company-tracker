@@ -1,17 +1,18 @@
 import { useMemo, useState } from 'react'
-import { NY_LABEL } from '../data/labels.ts'
+import { LEVEL_LABEL } from '../data/labels.ts'
+import { AREA, areaLevel } from '../lib/area.ts'
 import { cx, formatDate } from '../lib/util.ts'
 import { keywordPattern, myRoles, type VcRole } from '../lib/views.ts'
 import { useStore } from '../store.ts'
 import { TrackButton } from './Applications.tsx'
 import type { Row } from './CompanyTable.tsx'
 
-type Where = 'all' | 'nyc' | 'remote'
+type Where = 'all' | 'local' | 'remote'
 
 const PAGE = 300
 
 /**
- * Roles for the user across the companies in the current view: New York or remote, with a
+ * Roles for the user across the companies in the current view: home area or remote, with a
  * title that matches their keywords. The keywords are theirs to edit and are saved with
  * their other data.
  */
@@ -39,7 +40,7 @@ export function RolesList({
   const [draft, setDraft] = useState('')
 
   const all = useMemo(() => myRoles(rows, keywordPattern(keywords), undefined, withUntracked ? untracked : []), [rows, keywords, untracked, withUntracked])
-  const shown = all.filter((r) => (where === 'all' || (where === 'nyc') === r.nyc) && (!newOnly || r.fresh))
+  const shown = all.filter((r) => (where === 'all' || (where === 'local') === r.local) && (!newOnly || r.fresh))
   const boardsRead = rows.filter((r) => r.snap?.ok).length
 
   const startEdit = () => {
@@ -62,8 +63,8 @@ export function RolesList({
         <div className="flex gap-1" role="group" aria-label="Where">
           {(
             [
-              ['all', 'NYC or remote'],
-              ['nyc', 'NYC only'],
+              ['all', `${AREA.short} or remote`],
+              ['local', `${AREA.short} only`],
               ['remote', 'Remote only'],
             ] as const
           ).map(([id, label]) => (
@@ -123,7 +124,7 @@ export function RolesList({
         <table className="w-full border-collapse">
           <thead className="sticky top-0 z-[1] bg-surface-2 text-left text-xs tracking-wide text-muted uppercase">
             <tr>
-              {['Role', 'Company', 'Where', 'First seen', 'Company in NY'].map((h) => (
+              {['Role', 'Company', 'Where', 'First seen', `Company in ${AREA.short}`].map((h) => (
                 <th key={h} className="border-b border-line px-3 py-2 font-medium whitespace-nowrap">
                   {h}
                 </th>
@@ -131,7 +132,7 @@ export function RolesList({
             </tr>
           </thead>
           <tbody>
-            {shown.slice(0, limit).map(({ company: c, companyName, job, via, nyc, fresh }) => (
+            {shown.slice(0, limit).map(({ company: c, companyName, job, via, local, fresh }) => (
               <tr key={`${c?.id ?? companyName}:${via ?? ''}:${job.id}`} className="border-b border-line align-top">
                 <td className="px-3 py-2">
                   <a className="font-medium text-accent hover:underline" href={job.url} target="_blank" rel="noreferrer">
@@ -154,11 +155,11 @@ export function RolesList({
                   )}
                 </td>
                 <td className="px-3 py-2 text-xs">
-                  <span className={cx('chip mr-1', nyc ? 'status-champion' : 'status-introduced')}>{nyc ? 'NYC' : 'Remote'}</span>
+                  <span className={cx('chip mr-1', local ? 'status-champion' : 'status-introduced')}>{local ? AREA.short : 'Remote'}</span>
                   <span className="text-muted">{job.location}</span>
                 </td>
                 <td className="px-3 py-2 text-xs whitespace-nowrap text-muted">{formatDate(job.firstSeen)}</td>
-                <td className="px-3 py-2 text-xs whitespace-nowrap">{c?.ny?.value ? <span title={NY_LABEL[c.ny.value].long}>{NY_LABEL[c.ny.value].short}</span> : '—'}</td>
+                <td className="px-3 py-2 text-xs whitespace-nowrap">{c && areaLevel(c)?.value ? <span title={LEVEL_LABEL[areaLevel(c)!.value!].long}>{LEVEL_LABEL[areaLevel(c)!.value!].short}</span> : '—'}</td>
               </tr>
             ))}
           </tbody>

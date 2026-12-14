@@ -1,3 +1,4 @@
+import { AREA } from '../lib/area.ts'
 import type { Ats, Depth, Funding, Hq, NameCheck, NyLevel, UsPresence } from './types.ts'
 
 export const US_LABEL: Record<UsPresence, { short: string; long: string }> = {
@@ -6,16 +7,17 @@ export const US_LABEL: Record<UsPresence, { short: string; long: string }> = {
   'none-found': { short: 'None found', long: 'No US entity or office found' },
 }
 
-export const NY_LABEL: Record<NyLevel, { short: string; long: string }> = {
-  1: { short: '1 · Office', long: 'Level 1: confirmed office in the New York City area' },
-  2: { short: '2 · People or roles', long: 'Level 2: employees or open roles in the New York City area, but no office' },
-  3: { short: '3 · None', long: 'Level 3: no New York City area presence found' },
+/** Home-area levels, worded for the area in home-area.json. */
+export const LEVEL_LABEL: Record<NyLevel, { short: string; long: string }> = {
+  1: { short: '1 · Office', long: `Level 1: confirmed office in the ${AREA.name}` },
+  2: { short: '2 · People or roles', long: `Level 2: employees or open roles in the ${AREA.name}, but no office` },
+  3: { short: '3 · None', long: `Level 3: no ${AREA.name} presence found` },
 }
 
 export const DEPTH_LABEL: Record<Depth, string> = {
   pending: 'Not yet researched',
   stub: 'Stub: no US footprint, nothing more gathered',
-  core: 'Careers link and New York level researched',
+  core: `Careers link and ${AREA.short} level researched`,
   full: 'Fully researched, including funding and headcount',
 }
 

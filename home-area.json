@@ -1,0 +1,25 @@
+{
+  "id": "nyc",
+  "name": "New York City area",
+  "short": "NYC",
+  "description": "the five boroughs plus commutable New Jersey, Long Island, Westchester and southern Connecticut",
+  "places": [
+    "nyc",
+    "new york city",
+    "brooklyn",
+    "manhattan",
+    "queens",
+    "bronx",
+    "staten island",
+    "long island",
+    "jersey city",
+    "hoboken",
+    "newark",
+    "hackensack",
+    "white plains",
+    "yonkers",
+    "stamford"
+  ],
+  "cityNames": ["new york"],
+  "considerLocations": ["New York, New York"]
+}

@@ -1,7 +1,7 @@
 // Reads open roles from investors' portfolio job boards (research/vc-boards.json). These
 // list roles at every portfolio company, including ones whose own job system the tracker
-// can't read, and ones not in the tracker at all. Only New York area and US-remote roles
-// are kept, which keeps the cache small (the boards list thousands of roles).
+// can't read, and ones not in the tracker at all. Only home-area (home-area.json) and
+// US-remote roles are kept, which keeps the cache small (the boards list thousands of roles).
 //   getro:    jobs.<investor>.com boards. The page names a collection id; jobs come from
 //             Getro's public search feed.
 //   consider: portfoliojobs.<investor>.com boards. The page sets a session cookie and a
@@ -9,7 +9,8 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import type { VcBoard, VcCache, VcJob, VcSnapshot } from '../src/data/types.ts'
-import { isNyOrRemote } from '../src/lib/views.ts'
+import { AREA } from '../src/lib/area.ts'
+import { isLocalOrRemote } from '../src/lib/views.ts'
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
@@ -79,8 +80,9 @@ async function readConsider(board: VcBoard): Promise<Raw[]> {
   if (!token || !boardRef) throw new Error('No board data found on the page')
   const origin = new URL(board.url).origin
   const byId = new Map<string, Raw>()
-  // Two passes keep this to the roles that matter: New York, and remote.
-  for (const query of [{ locations: ['New York, New York'] }, { remoteOnly: true }]) {
+  // Two passes keep this to the roles that matter: the home area, and remote.
+  const local = AREA.considerLocations.length ? [{ locations: AREA.considerLocations }] : []
+  for (const query of [...local, { remoteOnly: true }]) {
     let sequence: string | undefined
     for (let n = 0; n < 150; n++) {
       const res = await request(`${origin}/api-boards/search-jobs`, {
@@ -174,7 +176,7 @@ async function readBoard(board: VcBoard, previous: VcSnapshot | undefined, now: 
     const firstRead = !previous?.ok
     const today = checkedAt.slice(0, 10)
     const jobs: VcJob[] = raw
-      .filter((j) => j.id && j.title && j.companyName && isNyOrRemote({ ...j, firstSeen: today }))
+      .filter((j) => j.id && j.title && j.companyName && isLocalOrRemote({ ...j, firstSeen: today }))
       .map(({ postedAt, ...j }) => ({ ...j, firstSeen: seen.get(j.id) ?? (firstRead ? (postedAt ?? today) : today) }))
     return { checkedAt, ok: true, jobs }
   } catch (err) {
@@ -195,7 +197,9 @@ export function createVcJobs(cacheFile: string | null) {
     if (loaded || !cacheFile) return
     loaded = true
     try {
-      cache = JSON.parse(await fs.readFile(cacheFile, 'utf8')) as VcCache
+      const saved = JSON.parse(await fs.readFile(cacheFile, 'utf8')) as VcCache
+      // Roles kept for another home area don't count; the app reads the boards again.
+      if ((saved.area ?? 'nyc') === AREA.id) cache = saved
     } catch {
       // no cache yet
     }
@@ -214,7 +218,7 @@ export function createVcJobs(cacheFile: string | null) {
         const now = new Date()
         const boards: VcCache['boards'] = {}
         for (const b of only ?? (await loadVcBoards())) boards[b.id] = await readBoard(b, cache.boards[b.id], now)
-        cache = { lastRun: now.toISOString(), boards }
+        cache = { lastRun: now.toISOString(), area: AREA.id, boards }
         if (cacheFile) {
           await fs.mkdir(path.dirname(cacheFile), { recursive: true })
           await fs.writeFile(cacheFile, JSON.stringify(cache), 'utf8')

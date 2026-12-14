@@ -1,4 +1,5 @@
-import { hqText, NY_LABEL, US_LABEL } from '../data/labels.ts'
+import { AREA, areaLevel } from '../lib/area.ts'
+import { hqText, LEVEL_LABEL, US_LABEL } from '../data/labels.ts'
 import { sectorName } from '../data/research.ts'
 import type { BoardSnapshot, Company, Mine } from '../data/types.ts'
 import { cx, today } from '../lib/util.ts'
@@ -13,14 +14,14 @@ export interface Row {
   vc?: VcRole[]
 }
 
-export type SortKey = 'name' | 'sector' | 'ny' | 'roles'
+export type SortKey = 'name' | 'sector' | 'level' | 'roles'
 
 const COLUMNS: { key?: SortKey; label: string; className?: string }[] = [
   { key: 'name', label: 'Company' },
   { key: 'sector', label: 'Sector' },
   { label: 'HQ' },
   { label: 'US' },
-  { key: 'ny', label: 'New York' },
+  { key: 'level', label: AREA.short },
   { key: 'roles', label: 'Open roles' },
   { label: 'Status' },
   { label: 'Next step' },
@@ -60,7 +61,9 @@ export function CompanyTable({
         </tr>
       </thead>
       <tbody>
-        {rows.map(({ c, mine, snap, vc }) => (
+        {rows.map(({ c, mine, snap, vc }) => {
+          const level = areaLevel(c)?.value
+          return (
           <tr
             key={c.id}
             className={cx('cursor-pointer border-b border-line align-top hover:bg-surface-2/60', selectedId === c.id && 'bg-surface-2')}
@@ -84,9 +87,9 @@ export function CompanyTable({
               {c.us?.value ? <span title={US_LABEL[c.us.value].long}>{US_LABEL[c.us.value].short}</span> : <Dash />}
             </td>
             <td className="px-3 py-2 text-xs whitespace-nowrap">
-              {c.ny?.value ? (
-                <span className={cx('chip', c.ny.value === 1 ? 'status-champion' : c.ny.value === 2 ? 'status-introduced' : 'text-muted')} title={NY_LABEL[c.ny.value].long}>
-                  {NY_LABEL[c.ny.value].short}
+              {level ? (
+                <span className={cx('chip', level === 1 ? 'status-champion' : level === 2 ? 'status-introduced' : 'text-muted')} title={LEVEL_LABEL[level].long}>
+                  {LEVEL_LABEL[level].short}
                 </span>
               ) : (
                 <Dash />
@@ -98,7 +101,8 @@ export function CompanyTable({
             <td className="px-3 py-2 text-xs whitespace-nowrap">{mine.status ? <span className="chip text-ink">{mine.status}</span> : <Dash />}</td>
             <td className="max-w-56 px-3 py-2 text-xs">{mine.nextStep ? <span className="line-clamp-2">{mine.nextStep}</span> : <Dash />}</td>
           </tr>
-        ))}
+          )
+        })}
       </tbody>
     </table>
   )
@@ -107,12 +111,12 @@ export function CompanyTable({
 const Dash = () => <span className="text-muted">—</span>
 
 /**
- * Open roles from the job board: total, how many are in New York or remote, how many are
- * new this week, and how many New York or remote roles match the user's keywords.
+ * Open roles from the job board: total, how many are in the home area or remote, how many are
+ * new this week, and how many home-area or remote roles match the user's keywords.
  */
 function Roles({ c, snap, vc, pattern }: { c: Company; snap: BoardSnapshot | undefined; vc?: VcRole[]; pattern: RegExp | null }) {
   const fromVc = vc?.length ? (
-    <span className="text-[var(--introduced)]" title={`New York or remote roles listed on ${[...new Set(vc.map((j) => j.via))].join(' and ')}'s portfolio board`}>
+    <span className="text-[var(--introduced)]" title={`${AREA.short} or remote roles listed on ${[...new Set(vc.map((j) => j.via))].join(' and ')}'s portfolio board`}>
       {vc.length} via investor board{vc.length === 1 ? '' : 's'}
       {vc.some((j) => matchesMe(j, pattern)) && <span className="text-[var(--engaged)]"> · {vc.filter((j) => matchesMe(j, pattern)).length} for you</span>}
     </span>
@@ -127,10 +131,10 @@ function Roles({ c, snap, vc, pattern }: { c: Company; snap: BoardSnapshot | und
   return (
     <span>
       <b>{counts.total}</b> open
-      {counts.nyOrRemote > 0 && <span className="text-[var(--introduced)]"> · {counts.nyOrRemote} NY/remote</span>}
+      {counts.localOrRemote > 0 && <span className="text-[var(--introduced)]"> · {counts.localOrRemote} {AREA.short}/remote</span>}
       {counts.fresh > 0 && <span className="text-[var(--champion)]"> · {counts.fresh} new</span>}
       {counts.forMe > 0 && (
-        <span className="text-[var(--engaged)]" title="New York or remote roles whose title matches your keywords">
+        <span className="text-[var(--engaged)]" title={`${AREA.short} or remote roles whose title matches your keywords`}>
           {' '}
           · {counts.forMe} for you
         </span>

@@ -49,6 +49,10 @@ export function checkResearch(): string[] {
     fact('HQ', c.hq)
     fact('US presence', c.us)
     fact('New York level', c.ny)
+    for (const [id, f] of Object.entries(c.areas ?? {})) {
+      if (id === 'nyc') bad('the New York level goes in `ny`, not `areas.nyc`')
+      fact(`${id} level`, f)
+    }
     fact('funding', c.funding)
     fact('headcount', c.headcount)
 
@@ -63,7 +67,7 @@ export function checkResearch(): string[] {
 
     const us = c.us?.value
     if (c.depth === 'pending') {
-      if (c.us || c.ny || c.careers) bad('marked not yet researched but has researched facts')
+      if (c.us || c.ny || c.areas || c.careers) bad('marked not yet researched but has researched facts')
     } else {
       if (!c.hq) bad('researched company has no HQ fact')
       if (!c.us) bad('researched company has no US presence fact')
@@ -72,7 +76,7 @@ export function checkResearch(): string[] {
     if (c.depth === 'stub' && us !== 'none-found') bad('a stub must be a company with no US footprint found')
     if (c.depth === 'core' || c.depth === 'full') {
       if (us !== 'us-hq' && us !== 'us-entity') bad('researched beyond a stub but has no US entity')
-      if (!c.ny) bad('US company has no New York level')
+      if (!c.ny && !Object.keys(c.areas ?? {}).length) bad('US company has no home-area level (`ny` or `areas.<id>`)')
       if (!c.careers) bad('US company has no careers entry')
     }
     if (c.depth === 'full' && !(c.funding && c.headcount)) bad('marked fully researched but lacks funding or headcount')

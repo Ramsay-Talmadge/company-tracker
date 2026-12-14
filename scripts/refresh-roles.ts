@@ -7,6 +7,7 @@ import { config } from 'dotenv'
 import path from 'node:path'
 import { createJobs, type BoardRef } from '../server/jobs.ts'
 import { createVcJobs } from '../server/vcBoards.ts'
+import { AREA } from '../src/lib/area.ts'
 import type { JobsCache, VcCache } from '../src/data/types.ts'
 import { loadResearch } from './check-research.ts'
 
@@ -59,7 +60,7 @@ try {
   const vc = up
     ? ((await (await fetch(`${api}/api/vc/refresh`, { method: 'POST', signal: AbortSignal.timeout(60 * 60_000) })).json()) as VcCache)
     : await createVcJobs(path.join(path.dirname(path.resolve(process.env.DATA_FILE!.trim())), 'vc-jobs-cache.json')).refresh()
-  for (const [id, b] of Object.entries(vc.boards)) console.log(`[roles] investor board ${id}: ${b.ok ? `${b.jobs.length} NYC or remote roles` : `failed (${b.error})`}`)
+  for (const [id, b] of Object.entries(vc.boards)) console.log(`[roles] investor board ${id}: ${b.ok ? `${b.jobs.length} ${AREA.short} or remote roles` : `failed (${b.error})`}`)
 } catch (err) {
   console.error(`[roles] failed: ${err instanceof Error ? err.message : String(err)}`)
   process.exit(1)

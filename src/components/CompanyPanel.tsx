@@ -1,9 +1,10 @@
+import { AREA, areaLevel } from '../lib/area.ts'
 import { useState } from 'react'
-import { ATS_LABEL, DEPTH_LABEL, fundingText, hqText, NAME_CHECK_LABEL, NY_LABEL, US_LABEL } from '../data/labels.ts'
+import { ATS_LABEL, DEPTH_LABEL, fundingText, hqText, LEVEL_LABEL, NAME_CHECK_LABEL, US_LABEL } from '../data/labels.ts'
 import { groupName, sectorName } from '../data/research.ts'
 import type { BoardSnapshot, Company, Mine, Sourced } from '../data/types.ts'
 import { cx, formatDate } from '../lib/util.ts'
-import { attention, isNewRole, isNyOrRemote, isUs } from '../lib/views.ts'
+import { attention, isNewRole, isLocalOrRemote, isUs } from '../lib/views.ts'
 import { useMine, useStore } from '../store.ts'
 import { CompanyApplications, TrackButton } from './Applications.tsx'
 
@@ -61,11 +62,11 @@ export function CompanyPanel({ c, snap, onClose }: { c: Company; snap: BoardSnap
             {c.summary && <Fact label="What they do" fact={c.summary} show={(v) => v} />}
             {c.hq && <Fact label="Headquarters" fact={c.hq} show={hqText} />}
             {c.us && <Fact label="US entity or office" fact={c.us} show={(v) => US_LABEL[v].long} />}
-            {c.ny && <Fact label="New York presence" fact={c.ny} show={(v) => NY_LABEL[v].long} />}
+            {areaLevel(c) && <Fact label={`${AREA.short} presence`} fact={areaLevel(c)!} show={(v) => LEVEL_LABEL[v].long} />}
             {c.funding && <Fact label="Latest funding" fact={c.funding} show={fundingText} />}
             {c.headcount && <Fact label="Headcount (rough)" fact={c.headcount} show={(v) => `${v} people`} />}
             {isUs(c) && !c.funding && !c.headcount && (
-              <p className="text-xs text-muted">Funding and headcount are researched for NYC targets and for companies you flag.</p>
+              <p className="text-xs text-muted">Funding and headcount are researched for {AREA.short} targets and for companies you flag.</p>
             )}
           </dl>
         )}
@@ -160,8 +161,8 @@ function Careers({ c, snap }: { c: Company; snap: BoardSnapshot | undefined }) {
   const [nearOnly, setNearOnly] = useState(false)
   const careers = c.careers
   if (!careers) return null
-  const jobs = (snap?.jobs ?? []).filter((j) => !nearOnly || isNyOrRemote(j))
-  const nearCount = (snap?.jobs ?? []).filter(isNyOrRemote).length
+  const jobs = (snap?.jobs ?? []).filter((j) => !nearOnly || isLocalOrRemote(j))
+  const nearCount = (snap?.jobs ?? []).filter(isLocalOrRemote).length
 
   return (
     <>
@@ -193,7 +194,7 @@ function Careers({ c, snap }: { c: Company; snap: BoardSnapshot | undefined }) {
                 {nearCount > 0 && (
                   <label className="flex items-center gap-1.5">
                     <input type="checkbox" checked={nearOnly} onChange={(e) => setNearOnly(e.target.checked)} />
-                    New York or remote only ({nearCount})
+                    {AREA.short} or remote only ({nearCount})
                   </label>
                 )}
               </div>
@@ -205,7 +206,7 @@ function Careers({ c, snap }: { c: Company; snap: BoardSnapshot | undefined }) {
                     </a>
                     {isNewRole(j) && <span className="chip status-champion ml-2">new</span>}
                     <TrackButton companyId={c.id} companyName={c.name} title={j.title} url={j.url} />
-                    <div className={cx('text-xs', isNyOrRemote(j) ? 'text-[var(--introduced)]' : 'text-muted')}>{j.location || 'Location not given'}</div>
+                    <div className={cx('text-xs', isLocalOrRemote(j) ? 'text-[var(--introduced)]' : 'text-muted')}>{j.location || 'Location not given'}</div>
                   </li>
                 ))}
                 {jobs.length === 0 && <li className="px-3 py-2 text-xs text-muted">No open roles listed.</li>}

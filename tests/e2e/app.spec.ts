@@ -89,14 +89,14 @@ test('open roles from the job board show counts, New York or remote, and what is
   await openApp(page)
   const row = rows(page).filter({ hasText: ds.name })
   await expect(row).toContainText('3 open')
-  await expect(row).toContainText('2 NY/remote')
+  await expect(row).toContainText('2 NYC/remote')
   await expect(row).toContainText('1 new')
   expect(jobs.refreshes).toBe(0) // read today already, so no re-read on open
 
   await row.click()
   const panel = page.getByRole('complementary', { name: ds.name })
   await expect(panel.getByRole('link', { name: 'RF Engineer' })).toBeVisible()
-  await panel.getByLabel(/New York or remote only/).check()
+  await panel.getByLabel(/NYC or remote only/).check()
   await expect(panel.getByRole('link', { name: 'RF Engineer' })).toHaveCount(0)
   await expect(panel.getByRole('link', { name: 'Mission Operations' })).toBeVisible()
 

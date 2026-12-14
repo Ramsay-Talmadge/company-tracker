@@ -1,3 +1,4 @@
+import { AREA } from '../lib/area.ts'
 import { useMemo, useState } from 'react'
 import type { BoardSnapshot, Company } from '../data/types.ts'
 import { daysSince, today } from '../lib/util.ts'
@@ -22,7 +23,7 @@ function readDismissed(): string | null {
 }
 
 /**
- * Says how many roles for the user (their keywords, New York or remote, at US companies)
+ * Says how many roles for the user (their keywords, home area or remote, at US companies)
  * were first seen in the last week, after the weekly refresh or any other read. Dismissing
  * hides it until next week; this is remembered per browser only.
  */
@@ -75,7 +76,7 @@ export function NewRolesBanner({
               {inside.length} new role{inside.length === 1 ? '' : 's'} for you this week
             </b>{' '}
             <span className="text-muted">
-              at {companies} compan{companies === 1 ? 'y' : 'ies'} in your tracker, NYC or remote
+              at {companies} compan{companies === 1 ? 'y' : 'ies'} in your tracker, {AREA.short} or remote
               {latest && daysSince(latest, now) === 0 ? ', some first seen today' : ''}
               {outside > 0 && `. Plus ${outside} at other portfolio companies on investor boards.`}
             </span>

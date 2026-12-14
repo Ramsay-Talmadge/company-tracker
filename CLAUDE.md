@@ -2,6 +2,8 @@
 
 A personal, local web app for running a job search across defense-tech and deep-tech companies. One user, no auth. React + TypeScript + Vite, Zustand store, and a small Hono server. Researched facts live in `research/*.json`; the user's own fields are saved separately, to a file on disk through the server when `DATA_FILE` is set, otherwise to browser localStorage.
 
+The **home area** (the city the search is run from) is set in `home-area.json`: its name, the place names that match job locations, and the location filter for Consider-hosted investor boards. It defaults to the New York City area. Code reads it through `src/lib/area.ts` (`AREA`, `areaLevel`, `isHomeArea`); never hard-code a city.
+
 ## Commands
 
 | Command | What it does |
@@ -25,8 +27,9 @@ These matter more than any code convention here.
 - **Depth is tiered** (`depth` on each company):
   - `pending`: on the list, not yet looked at.
   - `stub`: foreign with no US entity or office found. Name, sector, website, HQ, and the source for "none found". Nothing more is researched or refreshed.
-  - `core`: has a US entity. Adds the careers link, New York level and (where readable) the job board.
-  - `full`: adds latest funding round and a headcount band. Only for NYC targets (US entity and New York level 1 or 2) and companies the user flags.
+  - `core`: has a US entity. Adds the careers link, home-area level and (where readable) the job board.
+  - `full`: adds latest funding round and a headcount band. Only for targets (US entity and home-area level 1 or 2) and companies the user flags.
+- **Home-area level**: the researched level for New York lives in `ny`; a level for any other home area lives in `areas.<home-area id>` (same shape, same rules). Where a company has no level for the current area, the targets view counts it when its own job board lists a role in the area.
 - **New York level** means the New York City area: the five boroughs plus commutable New Jersey, Long Island, Westchester and southern Connecticut. Commutable New Jersey reaches NJ Transit commuter towns up to about 1h30 from Penn Station, such as Princeton, Monmouth County and Trenton/Hamilton (the user's decision, 2026-10-24). 1 = confirmed office, 2 = employees or open roles there but no office, 3 = none found. An upstate office (Syracuse, Rome, Buffalo) is level 3, with the office mentioned in the note. Always with a source and date.
 - **Careers link**: prefer the job-board system (Greenhouse, Lever, Ashby, Workable) and record its board id, which is what lets the app read open roles. Link to the whole board; never filter or deep-link by team or location. If there is no careers page, say so and give the best contact path. Record when the link was checked.
 - **Names**: the seed list was read from a low-resolution image. Check each name against the company's own site; keep the list's spelling in `mapName` when it differs and set `nameCheck`.
@@ -50,10 +53,11 @@ No code changes are needed.
 ## Code map
 
 ```
+home-area.json   the home area (name, place names, investor-board location filter)
 research/        sectors.json, groups.json, companies/<group>/<sector>.json
 src/data/        types, labels, research.ts (loads every research file)
 src/store.ts     the user's own data (fields per company, status list, theme)
-src/lib/         views (saved views, needs-attention rules), jobs (open-roles client),
+src/lib/         area (home area), views (saved views, needs-attention rules), jobs (open-roles client),
                  storage (localStorage or the data file via /api/data)
 src/components/  CompanyTable, Board, CompanyPanel, StartupScreen, SaveBanner
 server/          index.ts (/api/data, /api/jobs), jobs.ts (job-board readers), dataFile.ts
@@ -64,7 +68,7 @@ tests/e2e/       Playwright specs; helpers.ts derives expected counts from the r
 ## Things that will bite you
 
 - **Storage starts before the store.** `src/main.tsx` awaits `initStorage()` and only then imports `App`. Nothing loaded before that may import `src/store.ts`.
-- **Tests never touch the data file or the real job boards.** The fixture reports browser mode, blocks `/api/data`, and stands in for `/api/jobs`. Tests also run on their own ports, so an app the user has open is untouched.
+- **Tests never touch the data file or the real job boards.** The fixture reports browser mode, blocks `/api/data`, and stands in for `/api/jobs`. Tests also run on their own ports, so an app the user has open is untouched. `other-area.spec.ts` runs against a second web server (5185) started with `HOME_AREA_FILE=tests/e2e/other-area.json` (Washington, DC).
 - **Stopping a dev server on this machine**: stopping the command leaves child processes running. Stop them by port and confirm the ports are free. For a manual check, use spare ports (`WEB_PORT`, `API_PORT`) and a throwaway `DATA_FILE`, never 5183 / 8797.
 - **Job-board ids collide.** A short id such as `apex` or `mach` may belong to a different company. Confirm a board against the company's own site or the roles it lists before recording it.
 - **The local server answers only to localhost** (bound to 127.0.0.1, `Host` checked). Don't loosen it.
